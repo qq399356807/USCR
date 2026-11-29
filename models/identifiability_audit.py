@@ -6,6 +6,7 @@ Run: python -m models.identifiability_audit --out outputs/identifiability_audit.
 from __future__ import annotations
 
 import argparse
+import math
 import json
 from pathlib import Path
 
@@ -25,11 +26,16 @@ def minimum(c: float, s: float, a: float) -> float:
 def scale_equivalent_triplet(c: float, s: float, a: float,
                              scale_c: float, scale_s: float):
     """Return a distinct in-range triplet with exactly the same product."""
+    inputs = (c, s, a, scale_c, scale_s)
+    if not all(math.isfinite(x) for x in inputs):
+        raise ValueError("factors and scales must be finite")
+    if not all(0.0 <= x <= 1.0 for x in (c, s, a)):
+        raise ValueError("input factors must be in [0, 1]")
     if scale_c <= 0 or scale_s <= 0:
         raise ValueError("scales must be positive")
     candidate = (c * scale_c, s * scale_s, a / (scale_c * scale_s))
-    if not all(0.0 <= x <= 1.0 for x in candidate):
-        raise ValueError("transformed factors must remain in [0, 1]")
+    if not all(math.isfinite(x) and 0.0 <= x <= 1.0 for x in candidate):
+        raise ValueError("transformed factors must remain finite and in [0, 1]")
     return candidate
 
 
