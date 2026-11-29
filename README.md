@@ -93,6 +93,7 @@ python -m unittest discover -s tests -v
 - [v0.9 筛选决策日志模板](docs/literature/screening-decision-log-template-v0.9.csv)
 - [v1.0 内部批判性审查](docs/publication/internal-critical-review-v1.0.md)
 - [v1.0 投稿准备清单](docs/publication/submission-readiness-checklist-v1.0.md)
+- [v1.1 投稿准备清单（含 AI 政策）](docs/publication/submission-readiness-checklist-v1.1.md)
 - [v1.1 AI使用溯源记录](docs/publication/ai-use-provenance-v1.1.md)
 - [v1.1 期刊政策与适配审查](docs/publication/journal-policy-audit-v1.1.md)
 - [v0.5 聚合结构比较](docs/analysis/aggregation-structure-comparison-v0.5.md)
