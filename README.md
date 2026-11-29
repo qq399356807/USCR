@@ -8,10 +8,10 @@ USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构
 
 ## 当前状态
 
-- 当前研究文档阶段：1.1.0（AI使用溯源与期刊政策审查开发分支，尚非正式发布）
+- 当前研究文档阶段：1.2.0（文献证据审查与研究问题收敛开发分支，尚非正式发布）
 - 可执行模型与 Python 包：沿用 0.3.0 模型接口；本阶段不改变模型运行行为
 - 研究状态：概念与计算框架探索；尚无本项目自己的经验验证数据
-- 当前重点：测量操作化、理论比较、预注册规范、模型可识别性、数学审计与可复现性
+- 当前重点：功能模型的可检验性、证据层级审查、理论竞争预测、文献综述可复现性与出版合规
 
 ## 核心研究问题
 
@@ -96,6 +96,9 @@ python -m unittest discover -s tests -v
 - [v1.0 投稿准备清单](docs/publication/submission-readiness-checklist-v1.0.md)
 - [v1.1 投稿准备清单（含 AI 政策）](docs/publication/submission-readiness-checklist-v1.1.md)
 - [v1.1 AI使用溯源记录](docs/publication/ai-use-provenance-v1.1.md)
+- [v1.2 文献证据审查](docs/literature/evidence-audit-v1.2.md)
+- [v1.2 研究问题登记表](docs/analysis/research-question-register-v1.2.md)
+- [v1.2 定向文献检索日志](docs/literature/search-log-v1.2.md)
 - [v1.1 期刊政策与适配审查](docs/publication/journal-policy-audit-v1.1.md)
 - [v0.5 聚合结构比较](docs/analysis/aggregation-structure-comparison-v0.5.md)
 - [理论比较协议](docs/methodology/theory-comparison-protocol-v0.4.md)
