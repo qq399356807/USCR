@@ -11,6 +11,7 @@
 - Added validation for nonpositive step counts and invalid model parameter ranges.
 - Added source revision field and explicit aggregation rule to the run manifest.
 - Aligned project metadata and README with the 0.3.0 development version.
+- Added source/wheel package build and installed-wheel smoke checks to CI.
 - Expanded CI pull-request branch filters and smoke tests for aggregation comparison.
 
 ## 0.2.0 — development
