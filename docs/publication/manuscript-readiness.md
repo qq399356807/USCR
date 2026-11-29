@@ -13,7 +13,8 @@
 - [x] Falsifiability and operationalization requirements stated.
 - [x] Initial bibliographic details checked against scholarly records and publisher/reference pages.
 - [x] v0.5–v0.7 mathematical audits integrated into the manuscript, with explicit limits on latent-factor identifiability, local-rank interpretation, and synthetic sensitivity screening.
-- [x] v0.8 ontological comparison matrix and bridge-principle/falsifiability audit integrated into the manuscript and Chinese abstract.\n- [x] v1.3 decomposes the umbrella ontology into H1-A–H1-D and bridge candidates into H2-A–H2-C; the manuscript and Chinese abstract distinguish these from functional claims H3–H5.
+- [x] v0.8 ontological comparison matrix and bridge-principle/falsifiability audit integrated into the manuscript and Chinese abstract.
+- [x] v1.3 decomposes the umbrella ontology into H1-A–H1-D and bridge candidates into H2-A–H2-C; the manuscript and Chinese abstract distinguish these from functional claims H3–H5.
 - [x] Added publisher-verified references covering Russellian monism, neutral monism, and comparative non-physicalist theories.
 - [x] Prepared a scoping-review protocol with eligibility criteria, search strategy, screening/extraction templates, and PRISMA-ScR/PRISMA-S reporting requirements.
 - [x] Completed an internal critical review and journal-neutral submission checklist; these identify unresolved issues and do not constitute external peer review.
