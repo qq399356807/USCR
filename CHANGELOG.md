@@ -4,7 +4,8 @@
 
 - Added an internal critical review that identifies unresolved ontology, bridge-principle, novelty, measurement, and literature-review issues.
 - Added a journal-neutral submission-readiness checklist covering scientific content, review methods, software, ethics, rights, authorship, and release authorization.
-- Recommended positioning the manuscript as a conceptual framework/research agenda rather than a validated theory.
+- Repositioned the manuscript title, article type, and abstract as a conceptual framework/research agenda rather than a validated theory.
+- Clarified that the literature set is preliminary and that the v0.9 scoping-review protocol has not yet been executed.
 - Explicitly distinguishes internal review from external peer review and keeps submission/release actions unauthorized.
 
 
