@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.6.0 — development (journal venue-fit ranking; no model/API change)
+
+- Added a ranked, conditional journal-fit assessment covering Philosophical Psychology, New Ideas in Psychology, Phenomenology and the Cognitive Sciences, Theory & Psychology, and Imprint Academic venues.
+- Rechecked official Taylor & Francis, Elsevier, Springer Nature, SAGE, and Imprint Academic AI policies and distinguished publisher-level rules from journal-specific restrictions.
+- Identified Philosophical Psychology as the strongest provisional scope match, subject to rigorous human revision, genuine author intellectual contribution, disclosure, and exact journal instructions.
+- No journal selected, editor contacted, or manuscript submitted.
+
 ## 1.5.0 — development (v0.4.0 access output; no equation change)
 
 - Added dimension-level access A to trajectory results, time-series CSV, summary JSON, and sensitivity/aggregation analysis outputs.

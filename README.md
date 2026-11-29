@@ -8,7 +8,7 @@ USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构
 
 ## 当前状态
 
-- 当前研究文档阶段：1.5.0（模型可及性输出与发布准备开发分支，尚非正式发布）
+- 当前研究文档阶段：1.6.0（期刊适配与投稿路线审查开发分支，尚非正式发布）
 - 可执行模型与 Python 包：0.4.0；新增每个维度的可及性 A 输出，方程与默认参数不变
 - 研究状态：概念与计算框架探索；尚无本项目自己的经验验证数据
 - 当前重点：功能模型的可检验性、证据层级审查、理论竞争预测、文献综述可复现性与出版合规
@@ -105,6 +105,7 @@ python -m unittest discover -s tests -v
 - [v1.3 期刊政策与适配审查](docs/publication/journal-policy-audit-v1.3.md)
 - [v1.4 发布阻塞项审计](docs/governance/release-blocker-audit-v1.4.md)
 - [v1.5 v0.4.0 可及性输出审计](docs/analysis/model-output-audit-v1.5.md)
+- [v1.6 期刊适配排序](docs/publication/venue-fit-ranking-v1.6.md)
 - [v1.1 期刊政策与适配审查](docs/publication/journal-policy-audit-v1.1.md)
 - [v0.5 聚合结构比较](docs/analysis/aggregation-structure-comparison-v0.5.md)
 - [理论比较协议](docs/methodology/theory-comparison-protocol-v0.4.md)
