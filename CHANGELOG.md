@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.0 — development (ontology comparison and bridge audit; model API unchanged)
+
+- Added a comparative matrix covering major metaphysical positions and the current H1 overlap with them.
+- Added a bridge-principle and falsifiability audit that identifies the missing commitments between a universe-level basis and local individual expression.
+- Updated the conceptual manuscript and Chinese abstract to state that H1 is not yet a distinct or empirically discriminating ontology.
+- Added publisher-verified philosophical references and updated the research roadmap.
+
+
 ## 0.7.0 — development (randomized sensitivity screen; model API unchanged)
 
 - Added seeded randomized one-factor-at-a-time trajectories through the illustrative seven-parameter region.
