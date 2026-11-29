@@ -49,6 +49,17 @@ Deliverables:
 
 Gate: specify an independent observation operator and known-input/initial-condition assumptions before claiming C, S, or A is estimable. Synthetic self-generated trajectories do not satisfy this gate.
 
+## Stage 2B — Measurement-scheme local-rank audit
+**Status:** v0.6 analytic Jacobian design audit completed at synthetic interior points; full dynamic observability remains open.
+
+Deliverables:
+- local rank comparison for P alone, P plus one independent factor indicator, and P plus two independent factor indicators;
+- explicit bottleneck-branch and tie behavior for minimum aggregation;
+- deterministic audit script, tests, and CI smoke checks;
+- distinction between a mathematical information condition and validated real-world measurement.
+
+Gate: a full-rank observation map is only a necessary local condition. The empirical gate still requires independently justified indicators, reliability/validity evidence, a measurement-error model, and held-out evaluation.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 
