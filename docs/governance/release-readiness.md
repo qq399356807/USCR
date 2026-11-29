@@ -1,9 +1,19 @@
 # Release readiness register
 
-**Current target:** 0.9.0 development snapshot (scoping-review protocol and screening templates; executable model lineage remains 0.3.0)  
+**Current target:** 1.0.0 development snapshot (internal publication review and submission checklist; executable model lineage remains 0.3.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v1.0 latest-head CI passed on `9fd9a900c5b70197008fc78c751c284b6271ca89` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46242394070
+- [x] v0.9 latest-head CI passed on `61c7635bb5760b9ea507fc088ae8cf0eeb2bfb89` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46242182657
+- [x] v0.8 latest-head CI passed on `bc7f46ea970159c8d338c9b76c3cff645d75de9a` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46242049188
+- [x] Checked all 43 relative Markdown links in the v1.0 README against the repository tree; no missing targets were found.
+- [x] Reframed the manuscript title, article type, and abstract as a conceptual framework/research agenda, and explicitly stated that the scoping review is not yet completed.
+
+- [x] v1.0 internal critical review identifies the remaining conceptual, empirical, and literature-review blockers.
+- [x] v1.0 journal-neutral submission checklist covers scientific, methods, ethics, rights, authorship, software, and authorization requirements.
+- [x] Manuscript positioning recommendation: conceptual framework/research agenda, not a validated theory. External peer review remains pending.
 
 - [x] v0.9 prepares a scoping-review protocol, eligibility criteria, search strings, extraction template, and screening log template.
 - [x] PRISMA-ScR and PRISMA-S reporting requirements are documented; the protocol is explicitly unregistered and review execution remains incomplete.
@@ -82,5 +92,6 @@ The development history is intentionally stacked:
 7. PR #7 builds on the v0.6 branch and introduces v0.7 randomized parameter-sensitivity screening.
 8. PR #8 builds on the v0.7 branch and introduces v0.8 ontology comparison and bridge-principle analysis.
 9. PR #9 builds on the v0.8 branch and introduces v0.9 literature review protocol and templates.
+10. PR #10 builds on the v0.9 branch and introduces v1.0 internal publication review and submission checklist.
 
 The PRs remain open drafts. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.

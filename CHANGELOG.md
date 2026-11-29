@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.0 — development (internal publication review; model API unchanged)
+
+- Added an internal critical review that identifies unresolved ontology, bridge-principle, novelty, measurement, and literature-review issues.
+- Added a journal-neutral submission-readiness checklist covering scientific content, review methods, software, ethics, rights, authorship, and release authorization.
+- Repositioned the manuscript title, article type, and abstract as a conceptual framework/research agenda rather than a validated theory.
+- Clarified that the literature set is preliminary and that the v0.9 scoping-review protocol has not yet been executed.
+- Explicitly distinguishes internal review from external peer review and keeps submission/release actions unauthorized.
+
+
 ## 0.9.0 — development (scoping-review protocol; model API unchanged)
 
 - Added a transparent scoping-review protocol covering metaphysical ontology, bridge principles, and related empirical measurement literature.

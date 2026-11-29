@@ -1,6 +1,6 @@
 # Conceptual manuscript readiness checklist
 
-**Current manuscript:** [A layered hypothesis of consciousness and system-dependent expression](conceptual-framework-manuscript.md)  
+**Current manuscript:** [A layered research framework for consciousness: separating ontology, function, and phenomenal experience](conceptual-framework-manuscript.md)  
 **Status:** internal conceptual draft; not ready for journal submission.
 
 ## Completed editorial work
@@ -16,6 +16,7 @@
 - [x] v0.8 ontological comparison matrix and bridge-principle/falsifiability audit integrated into the manuscript and Chinese abstract.
 - [x] Added publisher-verified references covering Russellian monism, neutral monism, and comparative non-physicalist theories.
 - [x] Prepared a scoping-review protocol with eligibility criteria, search strategy, screening/extraction templates, and PRISMA-ScR/PRISMA-S reporting requirements.
+- [x] Completed an internal critical review and journal-neutral submission checklist; these identify unresolved issues and do not constitute external peer review.
 - [x] Added general methods references on structural/practical identifiability and observability; bibliographic metadata checked against publisher pages.
 - [x] No unsupported claim that the central hypothesis is empirically confirmed.
 
@@ -35,7 +36,7 @@
 
 ## Publication positioning
 
-The defensible current positioning is a **conceptual hypothesis proposal and research framework**, not an empirical neuroscience article and not a validated theory of consciousness. The paper should invite critical analysis and specify what would be needed to make the central ontological claim empirically discriminating.
+The defensible current positioning is a **conceptual framework and research agenda**, not an empirical neuroscience article, a distinct new ontology, or a validated theory of consciousness. The paper should invite critical analysis and specify what would be needed to make the central ontological claim empirically discriminating.
 
 ## Non-negotiable scientific boundary
 

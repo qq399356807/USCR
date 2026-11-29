@@ -1,16 +1,16 @@
-# A layered hypothesis of consciousness and system-dependent expression
+# A layered research framework for consciousness: separating ontology, function, and phenomenal experience
 
-**Manuscript type:** conceptual hypothesis paper  
+**Manuscript type:** conceptual framework and research agenda  
 **Status:** internal working draft; not submitted or peer reviewed  
 **Author metadata:** intentionally left for the responsible author(s) to complete.
 
 ## Abstract
 
-This paper develops a layered hypothesis about the relation between consciousness, foundational reality, and organized physical systems. The proposal begins from the possibility that a consciousness-related aspect may belong to the universe's foundational description, while the distinctive forms of individual experience and function depend on the organization of local systems. The proposal is decomposed into separate claims about ontology, system-dependent realization, functional differentiation, state-dependent access, and multiple regulatory influences. This decomposition is intended to prevent a metaphysical thesis from being conflated with measurable behavioral or neural variables.
+This paper develops a layered conceptual framework for evaluating a hypothesis family about the relation between consciousness, foundational reality, and organized physical systems. The framework examines the possibility that a consciousness-related aspect may belong to the universe's foundational description, while the distinctive forms of individual experience and function depend on the organization of local systems. The proposal is decomposed into separate claims about ontology, system-dependent realization, functional differentiation, state-dependent access, and multiple regulatory influences. This decomposition is intended to prevent a metaphysical thesis from being conflated with measurable behavioral or neural variables.
 
-The paper distinguishes this proposal from micropsychism, cosmopsychism, panprotopsychism, dualism, neutral monism, and physicalist emergence. It argues that the central universe-level claim is currently underdetermined: without a specified bridge principle and discriminating predictions, it should be treated as a philosophical hypothesis rather than an empirically established scientific theory. A companion computational model illustrates how momentary access, task-related capacity, and supporting structure might be represented as separate functional layers. The model uses synthetic scenarios and illustrative parameters; it does not measure phenomenal experience or test the universe-level thesis. The paper concludes with requirements for operationalization, adversarial comparison, falsifiability, and ethically responsible empirical research. The v0.4 operationalization matrix, preregistration template, and theory-comparison protocol separate observed indicators from constructs and model states. Subsequent v0.5–v0.7 audits examine latent-factor identifiability, local information in candidate measurement schemes, and synthetic parameter sensitivity; none supplies empirical validation.
+The paper maps the proposal's overlap with micropsychism, cosmopsychism, panprotopsychism, Russellian monism, neutral monism, dualism, and physicalist emergence. It concludes that the central universe-level claim is currently underdetermined: without a specified bridge principle and discriminating predictions, it should be treated as a philosophical hypothesis rather than an empirically established scientific theory. A companion computational model illustrates how momentary access, task-related capacity, and supporting structure might be represented as separate functional layers. The model uses synthetic scenarios and illustrative parameters; it does not measure phenomenal experience or test the universe-level thesis. The paper's contribution is not a new ontology or an empirical theory, but a structured separation of ontological, functional, and phenomenal claims, together with explicit mathematical limits and a research agenda for operationalization, adversarial comparison, falsifiability, and ethically responsible empirical research. The v0.4 operationalization matrix, preregistration template, and theory-comparison protocol separate observed indicators from constructs and model states. Subsequent v0.5–v0.7 audits examine latent-factor identifiability, local information in candidate measurement schemes, and synthetic parameter sensitivity; the v0.8 ontology and bridge audit shows that H1 remains underdetermined; and the v0.9 scoping-review protocol sets out a future review without claiming that screening has been completed. None of these steps supplies empirical validation.
 
-**Keywords:** consciousness; phenomenal experience; cosmopsychism; panpsychism; emergence; functional organization; measurement; falsifiability
+**Keywords:** consciousness; phenomenal experience; cosmopsychism; panpsychism; panprotopsychism; Russellian monism; neutral monism; functional organization; conceptual framework; research agenda
 
 ## 1. Introduction
 
@@ -19,6 +19,8 @@ Consciousness research spans at least two connected but distinct questions. The 
 The proposal developed here begins with a metaphysical possibility: a consciousness-related aspect may be fundamental to the universe, while individual systems do not necessarily create that aspect from nothing. Instead, the organization of a local system may constrain how consciousness-related properties are expressed, differentiated, or made available to the system.
 
 This idea is not presented as a discovery. It is a hypothesis family requiring conceptual clarification and, where possible, discriminating empirical predictions. Its scientific value depends on whether it can be made more precise than existing alternatives and whether any proposed empirical consequences can be tested without changing the hypothesis after results are known.
+
+The paper makes four deliberately limited contributions: (1) it separates ontological, functional, and phenomenal claims that are often conflated; (2) it maps the current hypothesis family against established metaphysical positions and identifies the missing bridge to individual experience; (3) it provides a transparent functional proxy model together with mathematical audits of its information limits; and (4) it specifies a research agenda and review protocol. It does not claim a new metaphysical doctrine, a validated measure of consciousness, or an empirical test of a universe-level consciousness basis.
 
 ## 2. Conceptual distinctions
 
@@ -125,7 +127,7 @@ If no discriminating prediction can be formulated, the universe-level proposal s
 
 This framework is conceptual and preliminary. It does not establish that consciousness is fundamental, that the universe is a subject, that the brain is a passive receiver, or that consciousness persists after biological death. The companion simulator is not a consciousness detector, clinical instrument, validated psychological model, or empirical test of the ontological proposal.
 
-The literature cited here is a starting set, not a comprehensive systematic review. The philosophical taxonomy clarifies possible positions; it does not provide empirical evidence for any one of them. The empirical comparison of selected neural theories illustrates rigorous theory testing but does not settle all theories of consciousness.
+The literature cited here is a starting set, not a comprehensive systematic or completed scoping review. A scoping-review protocol and extraction/screening templates have been prepared, but full database searches, deduplication, independent two-reviewer screening, and extraction have not been completed. If the review is executed, reporting should follow PRISMA-ScR and PRISMA-S guidance (Tricco et al., 2018; Rethlefsen et al., 2021). The philosophical taxonomy clarifies possible positions; it does not provide empirical evidence for any one of them. The empirical comparison of selected neural theories illustrates rigorous theory testing but does not settle all theories of consciousness.
 
 ## 9. Conclusion
 
@@ -165,6 +167,8 @@ Mudrik, L., Boly, M., Dehaene, S., Fleming, S. M., Lamme, V., Seth, A., & Mellon
 
 Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4), 435–450. https://doi.org/10.2307/2183914
 
+Rethlefsen, M. L., Kirtley, S., Waffenschmidt, S., et al. (2021). PRISMA-S: An extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews. *Systematic Reviews, 10*, 39. https://doi.org/10.1186/s13643-020-01542-z
+
 Rouleau, N., & Cimino, N. (2022). A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness. *NeuroSci, 3*(3), 440–456. https://doi.org/10.3390/neurosci3030032
 
 Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
@@ -176,5 +180,7 @@ Simpson, M. J., & Baker, R. E. (2026). Parameter identifiability, parameter esti
 Stubenberg, L., & Wishon, D. (2023). Neutral Monism. In *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/win2023/entries/neutral-monism/
 
 Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience, 5*, 42. https://doi.org/10.1186/1471-2202-5-42
+
+Tricco, A. C., Lillie, E., Zarin, W., et al. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. *Annals of Internal Medicine, 169*(7), 467–473. https://doi.org/10.7326/M18-0850
 
 Villaverde, A. F. (2025). Employing observability rank conditions for taking into account experimental information a priori. *Bulletin of Mathematical Biology, 87*, 39. https://doi.org/10.1007/s11538-025-01415-3

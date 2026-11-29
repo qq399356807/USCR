@@ -8,7 +8,7 @@ USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构
 
 ## 当前状态
 
-- 当前研究文档阶段：0.9.0（文献综述协议与筛选模板开发分支，尚非正式发布）
+- 当前研究文档阶段：1.0.0（内部出版审查与投稿清单开发分支，尚非正式发布）
 - 可执行模型与 Python 包：沿用 0.3.0 模型接口；本阶段不改变模型运行行为
 - 研究状态：概念与计算框架探索；尚无本项目自己的经验验证数据
 - 当前重点：测量操作化、理论比较、预注册规范、模型可识别性、数学审计与可复现性
@@ -91,6 +91,8 @@ python -m unittest discover -s tests -v
 - [v0.9 文献综述协议](docs/literature/scoping-review-protocol-v0.9.md)
 - [v0.9 文献提取模板](docs/literature/record-extraction-template-v0.9.csv)
 - [v0.9 筛选决策日志模板](docs/literature/screening-decision-log-template-v0.9.csv)
+- [v1.0 内部批判性审查](docs/publication/internal-critical-review-v1.0.md)
+- [v1.0 投稿准备清单](docs/publication/submission-readiness-checklist-v1.0.md)
 - [v0.5 聚合结构比较](docs/analysis/aggregation-structure-comparison-v0.5.md)
 - [理论比较协议](docs/methodology/theory-comparison-protocol-v0.4.md)
 - [预注册模板](docs/methodology/preregistration-template-v0.4.md)
