@@ -8,7 +8,7 @@
 
 This paper develops a layered hypothesis about the relation between consciousness, foundational reality, and organized physical systems. The proposal begins from the possibility that a consciousness-related aspect may belong to the universe's foundational description, while the distinctive forms of individual experience and function depend on the organization of local systems. The proposal is decomposed into separate claims about ontology, system-dependent realization, functional differentiation, state-dependent access, and multiple regulatory influences. This decomposition is intended to prevent a metaphysical thesis from being conflated with measurable behavioral or neural variables.
 
-The paper distinguishes this proposal from micropsychism, cosmopsychism, panprotopsychism, dualism, neutral monism, and physicalist emergence. It argues that the central universe-level claim is currently underdetermined: without a specified bridge principle and discriminating predictions, it should be treated as a philosophical hypothesis rather than an empirically established scientific theory. A companion computational model illustrates how momentary access, task-related capacity, and supporting structure might be represented as separate functional layers. The model uses synthetic scenarios and illustrative parameters; it does not measure phenomenal experience or test the universe-level thesis. The paper concludes with requirements for operationalization, adversarial comparison, falsifiability, and ethically responsible empirical research.
+The paper distinguishes this proposal from micropsychism, cosmopsychism, panprotopsychism, dualism, neutral monism, and physicalist emergence. It argues that the central universe-level claim is currently underdetermined: without a specified bridge principle and discriminating predictions, it should be treated as a philosophical hypothesis rather than an empirically established scientific theory. A companion computational model illustrates how momentary access, task-related capacity, and supporting structure might be represented as separate functional layers. The model uses synthetic scenarios and illustrative parameters; it does not measure phenomenal experience or test the universe-level thesis. The paper concludes with requirements for operationalization, adversarial comparison, falsifiability, and ethically responsible empirical research. The v0.4 companion protocol further separates observed indicators from constructs and model states, and requires preregistered failure criteria before any empirical pilot.
 
 **Keywords:** consciousness; phenomenal experience; cosmopsychism; panpsychism; emergence; functional organization; measurement; falsifiability
 
@@ -26,7 +26,7 @@ This idea is not presented as a discovery. It is a hypothesis family requiring c
 
 Phenomenal consciousness refers to subjective experience: what it is like for a subject (Nagel, 1974; Chalmers, 1995). Access consciousness concerns information being available for reasoning, report, decision, or flexible control. These notions are related but not interchangeable.
 
-Empirical measures commonly rely on subjective reports, objective task performance, or physiological and neural indicators. Each method has limitations. Reports may be affected by memory, language, introspective access, and response criteria; performance may reflect task sensitivity without fully capturing subjective experience. No single behavioral or physiological measure should be treated as a transparent readout of phenomenal experience (Jimenez et al., 2025; Kronemer et al., 2025).
+Empirical measures commonly rely on subjective reports, objective task performance, or physiological and neural indicators. Each method has limitations. Reports may be affected by memory, language, introspective access, and response criteria; performance may reflect task sensitivity without fully capturing subjective experience. No single behavioral or physiological measure should be treated as a transparent readout of phenomenal experience (Jimenez et al., 2025; Kronemer et al., 2025). Recent methodological work also emphasizes that theories may disagree about their explananda and that empirical evidence must be independently audited before it is used to adjudicate between theories (Mudrik et al., 2025; Kirkeby-Hinrup et al., 2025).
 
 Accordingly, this paper uses **functional proxy** for observable performance, behavior, report, or physiological indicators. It reserves **phenomenal experience** for the first-person target that these proxies do not directly establish.
 
@@ -125,6 +125,8 @@ Chalmers, D. J. (1995). Facing up to the problem of consciousness. *Journal of C
 
 Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature, 642*, 133–142. https://doi.org/10.1038/s41586-025-08888-1
 
+Corcoran, A. W., Haun, A. M., Dorman, R., Tononi, G., Friston, K. J., Pennartz, C. M. A., & INTREPID Consortium. (2026). Integrated information and predictive processing theories of consciousness: An adversarial collaborative review. *Neuroscience & Biobehavioral Reviews, 187*, 106742. https://doi.org/10.1016/j.neubiorev.2026.106742
+
 Dehaene, S., & Changeux, J.-P. (2011). Experimental and theoretical approaches to conscious processing. *Neuron, 70*(2), 200–227. https://doi.org/10.1016/j.neuron.2011.03.018
 
 Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
@@ -135,7 +137,11 @@ Jimenez, M., Prieto, A., Hinojosa, J. A., & Montoro, P. R. (2025). Consciousness
 
 Kronemer, S. I., Bandettini, P. A., & Gonzalez-Castillo, J. (2025). Sleuthing subjectivity: a review of covert measures of consciousness. *Nature Reviews Neuroscience, 26*, 476–496. https://doi.org/10.1038/s41583-025-00934-1
 
+Kirkeby-Hinrup, A., Stephens, A., Balogh Sjöstrand, A., & Overgaard, M. (2025). Methodological issues in consciousness research: theory comparison, the role of empirical evidence, and a replication crisis. *Frontiers in Psychology, 16*, 1633907. https://doi.org/10.3389/fpsyg.2025.1633907
+
 Lamme, V. A. F. (2006). Towards a true neural stance on consciousness. *Trends in Cognitive Sciences, 10*(11), 494–501. https://doi.org/10.1016/j.tics.2006.09.001
+
+Mudrik, L., Boly, M., Dehaene, S., Fleming, S. M., Lamme, V., Seth, A., & Melloni, L. (2025). Unpacking the complexities of consciousness: Theories and reflections. *Neuroscience & Biobehavioral Reviews, 170*, 106053. https://doi.org/10.1016/j.neubiorev.2025.106053
 
 Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4), 435–450. https://doi.org/10.2307/2183914
 
