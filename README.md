@@ -51,10 +51,10 @@ v0.3 提供三种可选呈现聚合规则：乘法、加法平均、最小值瓶
 Python 3.10+，运行时仅使用标准库：
 
 ~~~bash
-python -m models.presentation_model --outdir outputs --replicates 100 --steps 120 --seed 20261129 --revision <commit-or-tag>
-python -m models.aggregation_analysis --out outputs/aggregation_comparison.csv --steps 120
-python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 120
-python -m models.model_comparison --out outputs/model_comparison.csv --steps 120
+python -m models.presentation_model --outdir outputs --replicates 100 --steps 120 --seed 20261129 --revision "$(git rev-parse HEAD)"
+python -m models.aggregation_analysis --out outputs/aggregation_comparison.csv --steps 120 --revision "$(git rev-parse HEAD)"
+python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 120 --revision "$(git rev-parse HEAD)"
+python -m models.model_comparison --out outputs/model_comparison.csv --steps 120 --revision "$(git rev-parse HEAD)"
 python -m unittest discover -s tests -v
 ~~~
 
