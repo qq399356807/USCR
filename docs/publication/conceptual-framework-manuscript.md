@@ -82,7 +82,7 @@ The product form is a strong bottleneck assumption. The v0.3 implementation comp
 
 All coefficients are illustrative, all state values are normalized, and time is an abstract discrete step. The model's threat input is not a direct measure of subjective fear, and its smoothed stress variable is not a clinical stress measure. The six dimensions—perception, memory, emotion, relation, self-model, and abstraction—are provisional. The simulator contains no empirical participant data and does not model phenomenal experience.
 
-The model's legitimate role is narrow: expose the consequences of selected functional assumptions, test software reproducibility, and identify structural sensitivity. It cannot confirm or refute H1.
+The model's legitimate role is narrow: expose the consequences of selected functional assumptions, test software reproducibility, and identify structural sensitivity. It cannot confirm or refute H1. Recent adversarial collaborative work has extended beyond GNWT and IIT to compare IIT, neurorepresentationalism, and active inference, while explicitly discussing how evidence across experiments could be integrated (Corcoran et al., 2026). This is a methodological programme and review, not a completed result establishing any of these theories.
 
 ## 6. Requirements for empirical operationalization
 
