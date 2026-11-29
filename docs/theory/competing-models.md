@@ -25,7 +25,7 @@ The philosophical literature distinguishes micropsychism from cosmopsychism, pan
 | Higher-Order theories | Higher-order representations or awareness of first-order states. | Metacognitive and higher-order representation predictions. | That access, report, and phenomenal experience are identical. |
 | Predictive-processing approaches | Prediction, inference, and hierarchical model updating. | Perceptual inference and related functional mechanisms. | A unique solution to the hard problem or universal substrate claim. |
 
-These frameworks are families of theories, not one interchangeable model. Their predictions and scope differ, and their empirical implementations may be revised independently of their philosophical interpretations.
+These frameworks are families of theories, not one interchangeable model. Seth and Bayne (2022) review higher-order, global workspace, re-entry/predictive-processing, and integrated-information approaches, emphasizing that theories differ in what aspect of consciousness they explain and in their empirical commitments. Their predictions and scope differ, and their empirical implementations may be revised independently of their philosophical interpretations.
 
 ## 3. Evidence should not be treated as a simple winner-take-all verdict
 
