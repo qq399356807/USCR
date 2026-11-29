@@ -14,7 +14,7 @@
 - [x] Initial literature evidence matrix created with verified bibliographic metadata.
 - [x] Release policy and limitations register created.
 - [x] CI workflow configured for Python 3.10–3.12.
-- [x] Latest-head CI passed on `2c0014b7840eb44cc3362ad09074314b216439ff` for Python 3.10, 3.11, and 3.12; unit tests, schema-version assertions, package builds, installed-wheel smoke tests, and all analysis smoke checks succeeded. Run: https://github.com/qq399356807/USCR/actions/runs/46240163895
+- [x] Latest code-and-workflow CI passed on `2c0014b7840eb44cc3362ad09074314b216439ff` for Python 3.10, 3.11, and 3.12; unit tests, schema-version assertions, package builds, installed-wheel smoke tests, and all analysis smoke checks succeeded. Run: https://github.com/qq399356807/USCR/actions/runs/46240163895
 - [x] Source distribution and wheel built successfully; the wheel was installed and smoke-tested outside the source tree on Python 3.10–3.12.
 - [x] Each CI matrix job archived the built distribution and reproducibility outputs as downloadable workflow artifacts.
 - [x] All internal Markdown links in the README were checked against the development branch.
