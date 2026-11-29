@@ -28,6 +28,8 @@ class GlobalSensitivityScreenTests(unittest.TestCase):
             analyze(steps=12, trajectories=1)
         with self.assertRaises(ValueError):
             analyze(steps=12, trajectories=2, relative_range=1.0)
+        with self.assertRaises(ValueError):
+            analyze(steps=12, trajectories=2, relative_range=0.5)
 
 
 if __name__ == "__main__":
