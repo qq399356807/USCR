@@ -1,9 +1,14 @@
 # Release readiness register
 
-**Current target:** 0.4.0 development snapshot (research-methodology increment; executable model lineage remains 0.3.0)  
+**Current target:** 0.5.0 development snapshot (mathematical identifiability audit; executable model lineage remains 0.3.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v0.5 algebraic audit demonstrates exact product-rule scale symmetry: distinct C/S/A triplets can produce the same scalar P.
+- [x] v0.5 documents the one-output/three-factor information limit under product, additive-mean, and minimum aggregation.
+- [x] Added deterministic synthetic audit script and tests; these are mathematical/software diagnostics, not empirical validation.
+- [x] Confirmed v0.4 latest-head CI run `46240898580` succeeded on commit `3ea1d28c29f738e364acdca5f8ffa25a4c6b100f` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46240898580
 
 - [x] Version labels aligned across package metadata, README, changelog, and run manifest.
 - [x] Model aggregation alternatives implemented and documented.
@@ -49,5 +54,6 @@ The development history is intentionally stacked:
 2. PR #2 builds on the v0.1 branch and introduces v0.2.
 3. PR #3 builds on the v0.2 branch and introduces v0.3.
 4. PR #4 builds on the v0.3 branch and introduces v0.4 research-methodology documents.
+5. PR #5 builds on the v0.4 branch and introduces v0.5 identifiability and mathematical audit documents.
 
 The PRs remain open drafts. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.
