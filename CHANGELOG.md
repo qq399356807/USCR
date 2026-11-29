@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.0 — development (measurement-scheme audit; model API unchanged)
+
+- Added an analytic local-Jacobian rank audit for observation schemes involving composite P and independently observed C/S/A factors.
+- Documented that P alone has insufficient local rank for three unrestricted factors, while P plus two independent factor indicators can reach full local rank under stated conditions.
+- Added branch-specific minimum-aggregation analysis, including ties and locally invisible non-bottleneck factors.
+- Added deterministic tests and CI smoke checks; no empirical indicators are validated and no dynamic global observability claim is made.
+
+
 ## 0.5.0 — development (mathematical audit; model API unchanged)
 
 - Added a deterministic synthetic algebraic audit showing exact scale-equivalent C/S/A decompositions under product aggregation.
