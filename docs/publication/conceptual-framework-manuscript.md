@@ -8,7 +8,7 @@
 
 This paper develops a layered conceptual framework for evaluating a hypothesis family about the relation between consciousness, foundational reality, and organized physical systems. The framework examines the possibility that a consciousness-related aspect may belong to the universe's foundational description, while the distinctive forms of individual experience and function depend on the organization of local systems. The proposal is decomposed into separate claims about ontology, system-dependent realization, functional differentiation, state-dependent access, and multiple regulatory influences. This decomposition is intended to prevent a metaphysical thesis from being conflated with measurable behavioral or neural variables.
 
-The paper maps the proposal's overlap with micropsychism, cosmopsychism, panprotopsychism, Russellian monism, neutral monism, dualism, and physicalist emergence. It concludes that the central universe-level claim is currently underdetermined: without a specified bridge principle and discriminating predictions, it should be treated as a philosophical hypothesis rather than an empirically established scientific theory. A companion computational model illustrates how momentary access, task-related capacity, and supporting structure might be represented as separate functional layers. The model uses synthetic scenarios and illustrative parameters; it does not measure phenomenal experience or test the universe-level thesis. The paper's contribution is not a new ontology or an empirical theory, but a structured separation of ontological, functional, and phenomenal claims, together with explicit mathematical limits and a research agenda for operationalization, adversarial comparison, falsifiability, and ethically responsible empirical research. The v0.4 operationalization matrix, preregistration template, and theory-comparison protocol separate observed indicators from constructs and model states. Subsequent v0.5–v0.7 audits examine latent-factor identifiability, local information in candidate measurement schemes, and synthetic parameter sensitivity; the v0.8 ontology and bridge audit shows that H1 remains underdetermined; and the v0.9 scoping-review protocol sets out a future review without claiming that screening has been completed. None of these steps supplies empirical validation.
+The paper maps the proposal's overlap with micropsychism, cosmopsychism, panprotopsychism, Russellian monism, neutral monism, dualism, and physicalist emergence. It concludes that the central universe-level claim is currently underdetermined: without a specified bridge principle and discriminating predictions, it should be treated as a philosophical hypothesis rather than an empirically established scientific theory. A companion computational model illustrates how momentary access, task-related capacity, and supporting structure might be represented as separate functional layers. The model uses synthetic scenarios and illustrative parameters; it does not measure phenomenal experience or test the universe-level thesis. The paper's contribution is not a new ontology or an empirical theory, but a structured separation of ontological, functional, and phenomenal claims, together with explicit mathematical limits and a research agenda for operationalization, adversarial comparison, falsifiability, and ethically responsible empirical research. The v0.4 operationalization matrix, preregistration template, and theory-comparison protocol separate observed indicators from constructs and model states. Subsequent v0.5–v0.7 audits examine latent-factor identifiability, local information in candidate measurement schemes, and synthetic parameter sensitivity; the v0.8 comparison and v1.3 bridge audit show that the ontology remains underdetermined; and the v1.2 targeted evidence audit and v0.9 review protocol explicitly distinguish selected-source analysis from a completed scoping review. None of these steps supplies empirical validation.
 
 **Keywords:** consciousness; phenomenal experience; cosmopsychism; panpsychism; panprotopsychism; Russellian monism; neutral monism; functional organization; conceptual framework; research agenda
 
@@ -40,23 +40,39 @@ The proposal here does not yet choose among these options. It does not assert th
 
 At its present level of abstraction, H1 is not yet a distinct metaphysical position. It is best treated as an umbrella hypothesis family whose central question is whether a consciousness-related or proto-phenomenal aspect belongs to foundational reality and how local organization relates to individual forms of experience. This formulation overlaps with parts of cosmopsychism, panprotopsychism, neutral monism, and filter/realization proposals. Its potentially distinctive contribution is the explicit separation of a universe-level ontological claim from a system-level account of differentiation and functional access. That separation is a framework for comparison, not proof of theoretical novelty. A defensible novelty claim requires a broader review and a clearer set of commitments that distinguish H1 from existing positions.
 
-## 3. The layered proposal
+## 3. Decomposing the ontological and functional claims
 
-The framework separates five claims.
+The umbrella proposal is not one indivisible hypothesis. Its components have different truth conditions and require different kinds of evidence. The v1.3 claim register separates the following candidate propositions.
 
-**H1 — Universe-level ontological basis.** A consciousness-related or proto-phenomenal aspect may belong to foundational reality. This is currently a metaphysical proposal without an operational variable.
+**H1-A — Fundamental phenomenal property.** Some fundamental bearer instantiates phenomenal properties. This does not entail that the universe as a whole is one unified subject.
 
-**H2 — System-dependent manifestation.** Local system organization may constrain the form, range, stability, and accessibility of consciousness-related functions. Two interpretations must remain distinct: a causal enabling account, in which organization creates or enables experience, and a filter/realization account, in which a more fundamental property is expressed through local organization.
+**H1-B — Fundamental proto-phenomenal or categorical property.** Some fundamental property is not itself an experience but is proposed to ground or be relevant to experience. This differs from H1-A and requires a substantive bridge principle.
 
-A filter/transmission interpretation has historical analogues in William James's discussions of permissive or transmissive brain function (Hawkins, 2011), and modern papers have proposed more specific transmissive brain-function hypotheses (Rouleau & Cimino, 2022). These sources document a history of ideas and a contemporary hypothesis; they do not establish that a nonlocal consciousness signal is received by the brain. This interpretation is distinct from the ontological claim that the universe itself is a conscious subject.
+**H1-C — Cosmic subject.** The universe as a whole is a unified phenomenal subject. This is a stronger cosmopsychist claim and requires an account of phenomenal unity and of how bounded individual subjects arise from the cosmic level.
 
-**H3 — Functional differentiation.** Different organizations may support different functional profiles rather than one undifferentiated scalar. Any proposed dimensions must be operationalized and validated rather than assumed.
+**H1-D — Neutral or dual-aspect base.** Physical and phenomenal domains derive from, or are aspects of, a more basic reality. Neutral monism and dual-aspect monism are distinct versions and must not be collapsed into a vague "unknown basis".
 
-**H4 — State-dependent access.** Current conditions may change which capacities are accessible or expressed, while longer-term capacities and supporting structures may change on different timescales.
+These are alternative or partially overlapping ontological candidates, not a cumulative ladder. None is selected or supported by the current model.
 
-**H5 — Multiple regulators.** Threat and stress may be among the factors affecting functional expression, alongside curiosity, motivation, social support, learning, bodily state, and context. Fear is not proposed as the sole or universal driver.
+The proposed relation between a fundamental base and local experience must also be decomposed:
 
-These claims are logically separable. Evidence for a functional effect under H4 would not by itself establish H1. A successful measure of system organization under H2 would not decide whether organization is causally generative or merely constraining.
+- **H2-A — Constitutive realization:** local organization constitutes or realizes phenomenal experience from a specified fundamental base.
+- **H2-B — Filter/transmission:** local organization constrains access to a source not generated by the local system. This requires a separately specified source and channel; the filter metaphor is not a mechanism.
+- **H2-C — Cosmic individuation:** bounded local subjects are aspects or partitions of a cosmic-level subject. This requires a principled account of boundaries, unity, and persistence.
+
+H2-A, H2-B, and H2-C are different bridge proposals. A constitutive relation is not a transmission relation, and neither follows merely from the fact that neural or functional organization covaries with reported experience.
+
+The functional claims are separate:
+
+**H3 — Functional organization.** Measurable functional expression may depend on capacities, supporting structure, access conditions, and context. The C/S/A/P model is a provisional representation of this functional claim only.
+
+**H4 — Functional dimensions.** Perception, memory, emotion, relation, self-model, and abstraction are candidate dimensions. They remain a design taxonomy until construct validation establishes whether they are empirically separable.
+
+**H5 — Multiple regulators.** Threat, accumulated stress, exploration, social support, learning, bodily state, and context may influence functional access or development. Current model coefficients are illustrative and are not fitted causal effects.
+
+These claims can vary independently. Evidence for H3–H5 would not establish H1-A through H1-D or H2-A through H2-C. A successful functional model does not demonstrate a cosmic consciousness substrate, a cosmic subject, or a transmission channel.
+
+Historical discussions of permissive or transmissive brain function (Hawkins, 2011) and modern transmissive hypotheses (Rouleau & Cimino, 2022) document positions that can be examined. They do not establish that a nonlocal consciousness signal is received by the brain.
 
 ## 4. Relation to competing explanations
 
@@ -108,18 +124,23 @@ The proposed distinction between state, capacity, and structure also requires re
 
 Any human-participant work should begin with low-risk observational or benign task-based designs, independent ethics review, informed consent, privacy safeguards, and adverse-event protections. This framework does not justify inducing severe fear or trauma.
 
-## 7. Falsifiability and the ontological bridge
+## 7. Falsifiability, bridge principles, and novelty
 
-H1 is not currently a scientific hypothesis because it lacks a defined bridge principle and a prediction that differs from named alternatives. A v0.8 comparison against physicalist emergence, micropsychism, cosmopsychism, panprotopsychism/Russellian monism, neutral monism, dual-aspect monism, dualism, and filter/transmission hypotheses shows that the current wording overlaps with several existing positions. It is not yet a distinct ontology. The companion bridge audit further distinguishes possible constitutive, cosmic-individuation, filter/transmission, neutral-base, and dual-aspect relations; none is adopted because each adds substantive commitments that require separate argument. These distinctions are consistent with contemporary philosophical taxonomies of non-physicalist theories, Russellian monism, and neutral monism (Mørch, 2024; Alter & Pereboom, 2023; Stubenberg & Wishon, 2023).
+The v1.3 ontology and bridge audit finds that the umbrella statement does not yet specify a distinct metaphysical theory. It must identify the fundamental bearer, the property attributed to that bearer, the dependence relation connecting it to local experience, and an account of individual subject boundaries. These are separate questions.
 
-To become empirically discriminating, H1 must specify:
+The candidate families overlap with physicalist emergence, micropsychism/panpsychism, cosmopsychism, panprotopsychism, Russellian monism, neutral monism, dual-aspect monism, dualism, and filter/transmission proposals. The comparison is not evidence that any one family is true. It identifies the explanatory work that a future USCR proposal would have to perform. In particular, micropsychist constitutive views face a subject-combination problem, while constitutive cosmopsychism faces a corresponding decombination or individuation problem (Goff et al., 2026; Miller, 2017).
 
-1. exactly what is claimed to be fundamental;
-2. how that basis relates to local physical organization;
-3. an observable prediction more expected under the proposal than under competing accounts;
-4. a result that would count against the empirical version of the proposal.
+A distinct candidate must provide:
+1. a precise ontology and fundamental bearer;
+2. a defined property type (phenomenal, proto-phenomenal, neutral, or dual-aspect);
+3. an explicit relation to local systems (identity, grounding, constitution, emergence, realization, filtering, or transmission);
+4. an account of how bounded individual subjects arise and persist;
+5. at least one consequence that differs from the closest competitors;
+6. a predeclared result or argument that would count against the candidate.
 
-A residual that a current model fails to explain is not evidence for a cosmic basis. It may reflect measurement error, omitted variables, model misspecification, or a better alternative theory. Nor should an arbitrary "cosmic consciousness" scalar be inserted into the simulator: without an independent measurement rule and unique predictions, it would create false precision.
+A prediction shared by all competitors does not discriminate among them. Compatibility with existing neural or behavioral observations is not evidence for a distinctive ontology. A residual that a current model fails to explain may reflect measurement error, omitted variables, model misspecification, or a better alternative theory. Nor should an arbitrary "cosmic consciousness" scalar be inserted into the simulator: without an independent measurement rule and unique predictions, it would create false precision.
+
+The v1.3 claim register separates H1-A through H1-D (ontological candidates), H2-A through H2-C (bridge candidates), and H3–H5 (functional and construct claims). Programme A can be evaluated using independent indicators, construct validation, identifiability analysis, preregistered held-out prediction, and replication. Programme B remains philosophical and underdetermined until one ontology and bridge are defended and a genuinely discriminating consequence is derived.
 
 If no discriminating prediction can be formulated, the universe-level proposal should remain a philosophical interpretation. That is not a dismissal of its philosophical interest; it is a boundary on what empirical claims can honestly be made.
 
