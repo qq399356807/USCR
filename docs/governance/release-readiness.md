@@ -2,16 +2,18 @@
 
 ## Latest verification correction (2026-11-29)
 
-- [x] The two subsequent documentation-only corrections are integrated into `main`: historical audit snapshot clarification (`3468925cd4ec18d2015b277dbb10e8c76f7c8fed`) and manuscript-readiness line-break correction (`24cb0528b75c52704674e098730a8af9096e253e`).
-- [x] Both corresponding Python 3.10, 3.11, and 3.12 CI runs passed: [46249581188](https://github.com/qq399356807/USCR/actions/runs/46249581188) and [46249583592](https://github.com/qq399356807/USCR/actions/runs/46249583592). The latter validates the current `main` head recorded at this correction.
+- [x] PR #20 merged to `main` as `ee0576df2d2c0e2d8f8ad77b408e5e13e28733dc`; it adds finite-value and unit-interval validation to the synthetic identifiability audit, with regression tests.
+- [x] PR #20 CI passed on Python 3.10, 3.11, and 3.12: https://github.com/qq399356807/USCR/actions/runs/46252478816
+- [x] Post-merge `main` CI passed on Python 3.10, 3.11, and 3.12, including source/wheel builds, installed-wheel smoke tests, unit tests, all analysis smoke checks, and reproducibility-manifest checks: https://github.com/qq399356807/USCR/actions/runs/46252834029
+- [x] Latest verified `main` head: `ee0576df2d2c0e2d8f8ad77b408e5e13e28733dc`.
+- [x] Package metadata remains `0.4.0` and classifies the project as `Pre-Alpha`; research documentation is at v1.9.0. These are separate version tracks.
+- [x] MIT has been selected by the maintainer, and one author (Bai Yunpeng) has been confirmed. Selection is not a signed license grant or proof of rights ownership.
+- [ ] Copyright ownership and provenance of all repository code, prose, figures, data, and third-party materials remain to be verified by the rights holder.
+- [ ] No `LICENSE` or `CITATION.cff` is present on `main`; do not add an operative MIT license or copyright notice until rights are verified and the responsible person signs off.
+- [ ] No GitHub Release or release tag has been created. Formal public release remains unauthorized pending the rights/attribution gate.
 
-- [x] Verified that PR #1–#19 are integrated into `main`.
-- [x] Verified the latest main head `4b62dc3f316aa1c29fa1795f43b5a20fa1be7891` passed the Python 3.10, 3.11, and 3.12 matrix in CI run [46248909700](https://github.com/qq399356807/USCR/actions/runs/46248909700).
-- [x] Rechecked repository contents: neither `LICENSE` nor `CITATION.cff` exists on `main`. The maintainer has selected MIT License and confirmed a single author (Bai Yunpeng), but formal license application remains blocked on rights/third-party-material checks; citation metadata has not yet been added.
-- [x] Confirmed package metadata remains `0.4.0` and classifies the project as `Pre-Alpha`; this is an exploratory development snapshot, not a stable release.
-- [x] The release-readiness register's prior verification corrections also passed their respective Python 3.10, 3.11, and 3.12 CI matrices. The latest run above validates the current main head.
-- [x] Confirmed that the repository currently has no GitHub Releases. No release tag or release artifact has been created.
-
+**Current target:** Pre-Alpha software snapshot (package 0.4.0; research documentation v1.9.0)  
+**Status:** technically validated on the current main head; not yet cleared for formal public release.
 
 **Current target:** 1.9.0 development snapshot (falsifiability and empirical-validation plan; executable model version 0.4.0)  
 **Status:** not yet approved for formal publication.
