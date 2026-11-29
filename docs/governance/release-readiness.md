@@ -23,7 +23,8 @@
 
 ## Remaining release gates
 
-- [ ] Confirm all latest-head CI jobs pass on the final candidate commit, including v0.4 documentation and packaging checks.
+- [x] v0.4 latest-head CI passed on `ce54258410d39f12be20a908cce4e37d008813ab` across Python 3.10, 3.11, and 3.12; build, wheel installation/smoke test, unit tests, simulation/analysis smoke checks, manifest verification, and artifact upload succeeded. Run: https://github.com/qq399356807/USCR/actions/runs/46240856907
+- [ ] Re-run and confirm all latest-head CI jobs on the final candidate commit after any subsequent changes.
 - [ ] Conduct a complete code review of the final diff, including output schema and backward compatibility.
 - [ ] Verify every README/document link and command from a clean checkout.
 - [ ] Run all documented commands with a fixed seed and archive the resulting outputs and manifest.
