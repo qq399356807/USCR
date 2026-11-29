@@ -70,6 +70,7 @@ python -m unittest discover -s tests -v
 ## 理论、文献与操作化
 
 - [概念框架论文草稿（内部审阅版）](docs/publication/conceptual-framework-manuscript.md)
+- [论文投稿准备清单](docs/publication/manuscript-readiness.md)
 - [宇宙层级假说的可检验性与反证规则](docs/falsification/universe-level-hypothesis.md)
 - [术语定义](docs/theory/definitions.md)
 - [核心假说与边界](docs/theory/core-hypotheses.md)
@@ -87,6 +88,7 @@ python -m unittest discover -s tests -v
 - [限制与风险](docs/governance/limitations-and-risks.md)
 - [发布政策](docs/governance/release-policy.md)
 - [发布就绪清单](docs/governance/release-readiness.md)
+- [许可与署名待决事项](docs/governance/license-and-attribution-decision.md)
 - [验证清单](docs/experiments/validation-checklist.md)
 - [贡献规范](CONTRIBUTING.md)
 - [版本记录](CHANGELOG.md)
