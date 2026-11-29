@@ -79,6 +79,7 @@ python -m unittest discover -s tests -v
 - [操作化与候选指标](docs/theory/operationalization.md)
 - [研究路线与阶段门槛](docs/experiments/research-roadmap.md)
 - [文献综述方法](docs/literature/review-methodology.md)
+- [初始文献检索记录](docs/literature/initial-search-log.md)
 - [初始证据矩阵与核验书目](docs/literature/evidence-matrix.md)
 
 ## 假设、治理与发布
