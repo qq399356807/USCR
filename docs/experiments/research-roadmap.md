@@ -178,6 +178,18 @@ Deliverables:
 
 Gate: no submission until a human author has independently authored the final manuscript and checked the exact journal instructions.
 
+## Stage 2N — Human-authorship handoff
+**Status:** v1.8 workbook prepared; all substantive authoring, verification, and declarations remain for the responsible human author.
+
+Deliverables:
+- blank argument-ownership and source-verification matrices;
+- human-led manuscript outline prompts rather than AI-written replacement prose;
+- software reproduction checklist for model v0.4.0;
+- AI-use disclosure and author-declaration record templates;
+- explicit venue-specific stop conditions.
+
+Gate: a human author must independently write/approve the manuscript, verify every claim, confirm authorship and rights, and approve the exact journal and final submission files.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 

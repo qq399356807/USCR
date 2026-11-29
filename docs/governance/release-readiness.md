@@ -1,16 +1,24 @@
 # Release readiness register
 
-**Current target:** 1.7.0 development snapshot (corrective venue-policy review; executable model version 0.4.0)  
+**Current target:** 1.8.0 development snapshot (human authorship handoff; executable model version 0.4.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v1.8 latest-head CI passed on `417119aa97ec866b1c2faacda7962e541d7f957b` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46244752010
+- [x] v1.7 latest-head CI passed on `062230cdaedb04440fb96cf00a423ac7c628e795` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46244644332
+- [x] v1.6 latest-head CI passed on `11e5b4076f619cde6efdc6aad0c6b29c2c3ff754` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46244522030
+- [x] v1.4 latest-head CI passed on `fb848c2206fd34d2d9b33c302301e56c09e3a872` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46243972414
+- [x] v1.3 latest-head CI passed on `5357e57afa846a18a784d991c33dbe7913843b18` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46243826938
+
+- [x] v1.8 provides a blank human-authorship and submission workbook; no human re-authorship is claimed complete.
 
 - [x] v1.7 corrects the Taylor & Francis policy interpretation: the current AI-drafted manuscript is not eligible as-is for Philosophical Psychology; human first-drafting/re-authorship is required.
 
 - [x] v1.6 ranks conditional journal venues and rechecks current publisher AI policies; no journal is selected and human re-authorship remains mandatory.
 
 - [x] v1.5 adds per-dimension access A to model trajectories, CSV, summary JSON, and analysis outputs; package/model version is 0.4.0.
-- [x] v1.5 adds boundedness and output-schema tests; exact-head CI for this branch is pending.
+- [x] v1.5 adds boundedness, aggregation-invariance, output-schema, and analysis regression tests. Latest-head CI passed on `95e0a2109f0efc653d40441af61e160ea56d0c81` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46244392116
 
 - [x] v1.4 distinguishes software reproducibility from scientific publication readiness and records the unresolved rights, authorship, integration, and review gates.
 
@@ -114,5 +122,10 @@ The development history is intentionally stacked:
 11. PR #11 builds on the v1.0 branch and introduces v1.1 AI-use provenance and venue-policy audit.
 12. PR #12 builds on the v1.1 branch and introduces v1.2 evidence audit and research-question register.
 13. PR #13 builds on the v1.2 branch and introduces v1.3 ontology bridge audit and claim decomposition.
+14. PR #14 builds on the v1.3 branch and introduces v1.4 release blocker audit.
+15. PR #15 builds on the v1.4 branch and introduces v0.4.0 access output schema.
+16. PR #16 builds on the v1.5 branch and introduces v1.6 journal venue-fit ranking.
+17. PR #17 builds on the v1.6 branch and corrects the v1.7 Taylor & Francis AI-drafting policy assessment.
+18. PR #18 builds on the v1.7 branch and introduces v1.8 human-authorship handoff workbook.
 
-The PRs remain open drafts. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.
+PRs #1–#18 remain open drafts and are unmerged. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.

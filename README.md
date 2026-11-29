@@ -107,6 +107,7 @@ python -m unittest discover -s tests -v
 - [v1.5 v0.4.0 可及性输出审计](docs/analysis/model-output-audit-v1.5.md)
 - [v1.6 期刊适配排序](docs/publication/venue-fit-ranking-v1.6.md)
 - [v1.7 期刊政策纠正与投稿条件](docs/publication/venue-fit-correction-v1.7.md)
+- [v1.8 人类作者重写与投稿工作簿](docs/publication/human-authorship-workbook-v1.8.md)
 - [v1.1 期刊政策与适配审查](docs/publication/journal-policy-audit-v1.1.md)
 - [v0.5 聚合结构比较](docs/analysis/aggregation-structure-comparison-v0.5.md)
 - [理论比较协议](docs/methodology/theory-comparison-protocol-v0.4.md)
