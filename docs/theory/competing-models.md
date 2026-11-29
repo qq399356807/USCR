@@ -48,3 +48,10 @@ For every future USCR claim:
 ## 5. Current conclusion
 
 The universe-level proposal is a philosophical hypothesis, not a demonstrated extension of GNWT, IIT, or any other neuroscientific theory. The functional simulator is a separate engineering exercise and currently has no empirical basis for choosing among these ontologies.
+
+
+## References
+
+- Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature, 642*, 133–142. https://doi.org/10.1038/s41586-025-08888-1
+- Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
+- Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
