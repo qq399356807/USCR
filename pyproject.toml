@@ -1,9 +1,6 @@
 [project]
 name = "uscr-consciousness-presentation"
-version = "0.2.0"
+version = "0.3.0"
 description = "Exploratory state-space simulation of individual functional presentation"
 requires-python = ">=3.10"
 dependencies = []
-
-[tool.unittest]
-start-directory = "tests"
