@@ -1,9 +1,11 @@
 # Release readiness register
 
-**Current target:** 1.3.0 development snapshot (ontology bridge audit and claim decomposition; executable model lineage remains 0.3.0)  
+**Current target:** 1.4.0 development snapshot (release blocker audit; executable model lineage remains 0.3.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v1.4 distinguishes software reproducibility from scientific publication readiness and records the unresolved rights, authorship, integration, and review gates.
 
 - [x] v1.2 targeted source audit distinguishes primary empirical research, reviews, methodological analyses, and reporting standards.
 - [x] v1.2 evidence-to-claim firewall prevents functional/neural findings from being treated as evidence for universe-level ontology.
