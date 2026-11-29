@@ -1,0 +1,50 @@
+# Competing explanations and theory levels
+
+A useful theory must be compared with alternatives that explain the same target phenomenon. This document separates ontological positions from mechanisms proposed for human and animal consciousness. They are not all competing at the same explanatory level.
+
+## 1. Ontological alternatives
+
+| Position | Core commitment | Main conceptual burden | Relation to the USCR proposal |
+|---|---|---|---|
+| Physicalist emergence | Conscious experience occurs when non-conscious physical systems reach the relevant organization or dynamics. | Explain how and why subjective experience arises from physical organization. | Competes with a fundamental consciousness-related basis; compatible with some medium-dependence claims. |
+| Panpsychism / micropsychism | Mental or experiential properties are fundamental and widespread at the micro-level. | Explain how micro-level experiential properties relate to unified macro-subjects (the combination problem). | Related to a fundamental-basis proposal, but does not automatically imply a single cosmic subject. |
+| Cosmopsychism | The universe-level whole is fundamental in a consciousness-related sense; local minds are grounded in or dependent on the cosmic-level reality. | Explain how individual subjects arise or differentiate from the cosmic-level subject. | A closer philosophical analogue to some universe-level readings of the proposal, but not identical without further definitions. |
+| Panprotopsychism | Fundamental reality has proto-phenomenal properties that are not themselves experiences but may ground experience. | Specify the nature of proto-phenomenal properties and how they entail experience. | A possible interpretation if the proposed universal basis is not itself conscious. |
+| Dualism | Mental and physical properties or substances are fundamentally distinct. | Explain causal interaction and integration with physical science. | A competitor if the proposed basis is non-physical and distinct from physical structure. |
+| Neutral monism / dual-aspect approaches | Mental and physical descriptions derive from, or express, a more basic neutral reality. | Explain the neutral basis and the relation between its aspects. | Potentially compatible with a foundational framework, but requires its own precise account. |
+
+The philosophical literature distinguishes micropsychism from cosmopsychism, panpsychism from panprotopsychism, and constitutive from non-constitutive views. These distinctions matter: "consciousness is fundamental" does not by itself specify whether the universe is a subject, whether its parts are subjects, or whether fundamental properties are only proto-phenomenal.
+
+## 2. Mechanistic theories of human consciousness
+
+| Framework | Typical explanatory emphasis | What it can help test | What it does not establish by itself |
+|---|---|---|---|
+| Global Neuronal Workspace Theory (GNWT) | Global availability / broadcasting of information and associated neural dynamics. | Timing, ignition/broadcast signatures, access and report-related predictions. | A universe-level consciousness basis. |
+| Integrated Information Theory (IIT) | Integrated causal structure and intrinsic cause-effect power of a system. | Predictions about system organization and integrated causal structure. | That all matter is conscious, or that cosmopsychism is true. |
+| Recurrent Processing Theory | Recurrent processing in sensory systems. | Local recurrent dynamics and perceptual experience predictions. | A complete ontology of consciousness. |
+| Higher-Order theories | Higher-order representations or awareness of first-order states. | Metacognitive and higher-order representation predictions. | That access, report, and phenomenal experience are identical. |
+| Predictive-processing approaches | Prediction, inference, and hierarchical model updating. | Perceptual inference and related functional mechanisms. | A unique solution to the hard problem or universal substrate claim. |
+
+These frameworks are families of theories, not one interchangeable model. Their predictions and scope differ, and their empirical implementations may be revised independently of their philosophical interpretations.
+
+## 3. Evidence should not be treated as a simple winner-take-all verdict
+
+A large adversarial collaboration published in 2025 directly compared preregistered predictions from GNWT and IIT. The study reported findings that aligned with some predictions while challenging key claims of both theories. This is a useful model of theory testing: specify divergent predictions before data collection, use theory-neutral methods, and report both supportive and adverse results.
+
+The result does not establish that either framework is wholly true or false, and it does not adjudicate universe-level metaphysical views.
+
+## 4. Required comparison protocol for USCR
+
+For every future USCR claim:
+
+1. Name the explanatory level: ontology, mechanism, functional capacity, or measurement.
+2. Identify at least two plausible alternatives at that same level.
+3. State what each alternative predicts for the same observable outcome.
+4. Define a result that would count against USCR's proposal.
+5. Pre-register the analysis and interpretation before inspecting confirmatory data.
+6. Report null, ambiguous, and adverse outcomes.
+7. Do not rescue a theory by changing its meaning after the result.
+
+## 5. Current conclusion
+
+The universe-level proposal is a philosophical hypothesis, not a demonstrated extension of GNWT, IIT, or any other neuroscientific theory. The functional simulator is a separate engineering exercise and currently has no empirical basis for choosing among these ontologies.
