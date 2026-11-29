@@ -12,7 +12,7 @@ python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 120 
 
 - Holds the scenario, seed, and all other parameters fixed.
 - Perturbs one parameter at a time.
-- Reports final mean presentation, capacity, integrity, and stress.
+- Reports final mean presentation, access, capacity, integrity, and stress.
 - Writes model version and source revision into each row.
 
 ## What it does not do
