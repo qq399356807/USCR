@@ -1,6 +1,6 @@
 import unittest
 
-from models.presentation_model import Parameters
+from models.presentation_model import Environment, Parameters
 
 
 class ParameterValidationTests(unittest.TestCase):
@@ -18,6 +18,12 @@ class ParameterValidationTests(unittest.TestCase):
             with self.subTest(value=value):
                 with self.assertRaises(ValueError):
                     Parameters(stress_memory=value)
+
+    def test_nonfinite_environment_inputs_are_rejected(self):
+        with self.assertRaises(ValueError):
+            Environment(threat=float("nan"))
+        with self.assertRaises(ValueError):
+            Environment(social_support=float("inf"))
 
     def test_nonfinite_parameters_are_rejected(self):
         with self.assertRaises(ValueError):
