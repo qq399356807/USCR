@@ -93,6 +93,16 @@ Deliverables:
 
 Gate: complete database searches, deduplication, two-reviewer screening, extraction, and PRISMA reporting before describing the review as completed or systematic. If those conditions cannot be met, report the search as a transparent limited scoping/narrative review.
 
+## Stage 2F — Internal publication red-team review
+**Status:** v1.0 internal review and journal-neutral checklist completed; external peer review and final submission preparation remain pending.
+
+Deliverables:
+- internal critical review identifying ontology, bridge, novelty, measurement, and literature-review blockers;
+- journal-neutral checklist for methods, ethics, reproducibility, rights, authorship, and submission package;
+- explicit recommendation to position the current manuscript as a conceptual framework/research agenda, not a validated theory.
+
+Gate: do not submit until the conceptual issues are addressed, the literature review is honestly reported, and authorship/rights/license decisions are authorized. This internal review is not independent peer review.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 
