@@ -6,11 +6,11 @@ from models.global_sensitivity_screen import analyze
 class GlobalSensitivityScreenTests(unittest.TestCase):
     def test_output_shape_and_nonnegative_dispersion(self):
         rows = analyze(steps=12, trajectories=2, seed=42)
-        self.assertEqual(len(rows), 4 * 7 * 4)
+        self.assertEqual(len(rows), 4 * 7 * 5)
         self.assertTrue(all(row["trajectories"] == 2 for row in rows))
         self.assertTrue(all(row["mu_star"] >= 0 for row in rows))
         self.assertTrue(all(row["sigma"] >= 0 for row in rows))
-        self.assertTrue(all(row["model_version"] == "0.3.0" for row in rows))
+        self.assertTrue(all(row["model_version"] == "0.4.0" for row in rows))
         self.assertTrue(all(row["revision"] == "unspecified" for row in rows))
 
     def test_deterministic_for_fixed_seed(self):
