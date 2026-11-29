@@ -9,7 +9,8 @@
 - [x] Package metadata remains `0.4.0` and classifies the project as `Pre-Alpha`; research documentation is at v1.9.0. These are separate version tracks.
 - [x] MIT has been selected by the maintainer, and one author (Bai Yunpeng) has been confirmed. Selection is not a signed license grant or proof of rights ownership.
 - [x] On 2026-11-29, the maintainer explicitly confirmed that repository code, prose, figures, and data are original or that the required rights for use, modification, and redistribution have been obtained.
-- [ ] The rights-holder confirmation is recorded, but the author's personal signature/date on the rights-and-attribution declaration is still pending. `LICENSE` and `CITATION.cff` must not be merged to `main` until that signature is supplied and checked.
+- [x] A completed rights/attribution declaration was received on 2026-11-29; the uploaded Markdown has the author's name entered in the signature field and is dated 2026-11-29. This records receipt of the author's declaration, not independent legal authentication. The signed copy is retained outside the public repository.
+- [ ] No `LICENSE` or `CITATION.cff` is present on `main`; add them only after final review of the exact release candidate and explicit maintainer approval.
 - [ ] No GitHub Release or release tag has been created. Formal public release remains unauthorized pending explicit approval of the exact release candidate.
 
 **Current target:** Pre-Alpha software snapshot (package 0.4.0; research documentation v1.9.0)  
@@ -113,7 +114,7 @@
 - [ ] Conduct a complete code review of the final diff, including output schema and backward compatibility.
 - [ ] Verify every README/document link and command from a clean checkout.
 - [ ] Run all documented commands with a fixed seed and archive the resulting outputs and manifest.
-- [x] The maintainer selected MIT License; [ ] complete rights-ownership and third-party-material checks, confirm the exact copyright notice, and obtain final authorization before adding `LICENSE`. Until then, the repository remains unlicensed.
+- [x] The maintainer selected MIT and submitted a completed rights/attribution declaration dated 2026-11-29. The repository remains unlicensed until the exact release candidate is reviewed and explicitly approved.
 - [x] The maintainer confirmed one author, Bai Yunpeng, as first and corresponding author; [ ] verify final citation metadata and add `CITATION.cff` only after the required author details are approved.
 - [ ] Decide whether a software-only release is appropriate while empirical validation remains absent; if so, label it clearly as exploratory and not scientifically validated.
 - [ ] If publishing the conceptual paper, complete the [manuscript submission readiness checklist](../publication/manuscript-readiness.md), including full literature review, author metadata, venue formatting, and independent scholarly review.
@@ -129,7 +130,7 @@ No license, maintainer identity, or legal ownership terms are inferred from the 
 
 ## Integration status
 
-**Verified implementation head before the two documentation corrections:** `18c37b6ab67c027e0e66415e848dbbd775dfd252`. The current documentation head is `24cb0528b75c52704674e098730a8af9096e253e`; its Python 3.10–3.12 CI passed in run [46249583592](https://github.com/qq399356807/USCR/actions/runs/46249583592).
+**Verified implementation head before the subsequent documentation corrections:** `18c37b6ab67c027e0e66415e848dbbd775dfd252`. The current documentation head is `24cb0528b75c52704674e098730a8af9096e253e`; its Python 3.10–3.12 CI passed in run [46249583592](https://github.com/qq399356807/USCR/actions/runs/46249583592).
 
 - [x] PR #1–#19 have been merged into `main` in dependency order using merge commits.
 - [x] The resulting integration commit `f295fd2d0d85eb193f769957ad959fde40ac1a6c` passed the full Python 3.10, 3.11, and 3.12 CI matrix: https://github.com/qq399356807/USCR/actions/runs/46248416160
@@ -144,7 +145,7 @@ No license, maintainer identity, or legal ownership terms are inferred from the 
 ## Separate release tracks
 
 ### Exploratory software release
-The source tree is integrated and the CI matrix passes, but a public versioned software release remains blocked by the unresolved license/rights decision and attribution metadata. A release must retain the pre-alpha and non-validated status, and must not be described as a consciousness detector, clinical tool, or evidence for a universe-level ontology.
+The source tree is integrated and the CI matrix passes. The maintainer's rights/provenance confirmation and completed declaration have been received, but the repository remains unlicensed and a public versioned software release remains blocked pending final review and explicit approval of the exact release candidate. A release must retain the pre-alpha and non-validated status, and must not be described as a consciousness detector, clinical tool, or evidence for a universe-level ontology.
 
 ### Scholarly publication
 The manuscript is not submission-ready. The existing AI-assisted draft must not be submitted as if it were independently human-authored. Human authors must independently develop and write the argument, verify every source, complete declarations, and obtain external scholarly review. No editor contact or journal submission has been made.
