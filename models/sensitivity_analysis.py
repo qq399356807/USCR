@@ -1,4 +1,4 @@
-"""One-at-a-time parameter sensitivity analysis for presentation model v0.1."""
+"""One-at-a-time parameter sensitivity analysis for the current presentation model."""
 from __future__ import annotations
 import argparse
 import csv
