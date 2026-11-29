@@ -108,7 +108,9 @@ Any human-participant work should begin with low-risk observational or benign ta
 
 ## 7. Falsifiability and the ontological bridge
 
-H1 is not currently a scientific hypothesis because it lacks a defined bridge principle and a prediction that differs from named alternatives. To become empirically discriminating, it must specify:
+H1 is not currently a scientific hypothesis because it lacks a defined bridge principle and a prediction that differs from named alternatives. A v0.8 comparison against physicalist emergence, micropsychism, cosmopsychism, panprotopsychism/Russellian monism, neutral monism, dual-aspect monism, dualism, and filter/transmission hypotheses shows that the current wording overlaps with several existing positions. It is not yet a distinct ontology. The companion bridge audit further distinguishes possible constitutive, cosmic-individuation, filter/transmission, neutral-base, and dual-aspect relations; none is adopted because each adds substantive commitments that require separate argument. These distinctions are consistent with contemporary philosophical taxonomies of non-physicalist theories, Russellian monism, and neutral monism (Mørch, 2024; Alter & Pereboom, 2023; Stubenberg & Wishon, 2023).
+
+To become empirically discriminating, H1 must specify:
 
 1. exactly what is claimed to be fundamental;
 2. how that basis relates to local physical organization;
@@ -143,6 +145,8 @@ Dehaene, S., & Changeux, J.-P. (2011). Experimental and theoretical approaches t
 
 Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
 
+Alter, T., & Pereboom, D. (2023). Russellian Monism. In *The Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/fall2023/entries/russellian-monism/
+
 Heinrich, M., Rosenblatt, M., Wieland, F. G., Stigter, H., & Timmer, J. (2025). On structural and practical identifiability: Current status and update of results. *Current Opinion in Systems Biology, 41*, 100546. https://doi.org/10.1016/j.coisb.2025.100546
 
 Hawkins, S. L. (2011). William James, Gustav Fechner, and Early Psychophysics. *Frontiers in Physiology, 2*, 68. https://doi.org/10.3389/fphys.2011.00068
@@ -157,6 +161,8 @@ Lamme, V. A. F. (2006). Towards a true neural stance on consciousness. *Trends i
 
 Mudrik, L., Boly, M., Dehaene, S., Fleming, S. M., Lamme, V., Seth, A., & Melloni, L. (2025). Unpacking the complexities of consciousness: Theories and reflections. *Neuroscience & Biobehavioral Reviews, 170*, 106053. https://doi.org/10.1016/j.neubiorev.2025.106053
 
+Mørch, H. H. (2024). *Non-physicalist Theories of Consciousness*. Cambridge Elements in Philosophy of Mind. https://doi.org/10.1017/9781009317344
+
 Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4), 435–450. https://doi.org/10.2307/2183914
 
 Rouleau, N., & Cimino, N. (2022). A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness. *NeuroSci, 3*(3), 440–456. https://doi.org/10.3390/neurosci3030032
@@ -168,5 +174,7 @@ Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neur
 Shani, I. (2015). Cosmopsychism: A Holistic Approach to the Metaphysics of Experience. *Philosophical Papers, 44*(3), 389–437. https://doi.org/10.1080/05568641.2015.1106709
 
 Villaverde, A. F. (2025). Employing observability rank conditions for taking into account experimental information a priori. *Bulletin of Mathematical Biology, 87*, 39. https://doi.org/10.1007/s11538-025-01415-3
+
+Stubenberg, L., & Wishon, D. (2023). Neutral Monism. In *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/win2023/entries/neutral-monism/
 
 Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience, 5*, 42. https://doi.org/10.1186/1471-2202-5-42
