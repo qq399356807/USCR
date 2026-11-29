@@ -8,6 +8,7 @@
 - Added theory glossary, core hypothesis decomposition, competing explanations, operationalization plan, research roadmap, explicit falsifiability protocol, and initial verified evidence matrix.
 - Added release-readiness register and parameter-sensitivity documentation.
 - Added an internal conceptual manuscript draft that separates ontological claims from functional modeling and measurement.
+- Added an initial literature search log to distinguish a targeted scan from a formal systematic review.
 - Added validation for nonpositive step counts, finite environment inputs, and valid model parameter ranges.
 - Added a versioned run-manifest schema and revision metadata across analysis outputs.
 - Added source revision field and explicit aggregation rule to the run manifest.
