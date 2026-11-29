@@ -10,6 +10,8 @@
 3. How are panpsychism, cosmopsychism, and panprotopsychism distinguished?
 4. What are foundational sources for global workspace, integrated information, and recurrent-processing accounts?
 5. How do recent adversarial collaborations and methodological critiques improve theory comparison?
+6. How should structural identifiability, practical identifiability, and observability be assessed before fitting latent-state models?
+7. How does the observation scheme constrain which latent factors can be distinguished?
 
 ## Search strings used
 
@@ -25,8 +27,21 @@
 - "William James brain transmission theory filter theory consciousness brain transmission theory philosophy"
 - "A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness"
 - "Integrated information and predictive processing theories of consciousness: An adversarial collaborative review"
+- "On structural and practical identifiability: Current status and update of results" (Heinrich et al., 2025)
+- "Employing observability rank conditions for taking into account experimental information a priori" (Villaverde, 2025)
+- "Parameter identifiability, parameter estimation, and model prediction for differential equation models" (Simpson & Baker, 2026)
 - "Unpacking the complexities of consciousness: Theories and reflections"
 - "Methodological issues in consciousness research: theory comparison, the role of empirical evidence, and a replication crisis"
+
+## Additional methodological screening (v0.5–v0.7)
+
+The v0.5–v0.7 mathematical audit added a targeted methods search on structural/practical identifiability, observability, local Jacobian rank, and profile likelihood. Three sources were selected for the methods discussion and bibliographic records were checked against publisher pages:
+
+- Heinrich et al. (2025), *Current Opinion in Systems Biology*, 41, 100546, DOI 10.1016/j.coisb.2025.100546.
+- Villaverde (2025), *Bulletin of Mathematical Biology*, 87, 39, DOI 10.1007/s11538-025-01415-3.
+- Simpson & Baker (2026), *SIAM Review*, 68(1), 153–171, DOI 10.1137/24M1667968.
+
+These are general mathematical-methods sources. They motivate the audit design but do not establish identifiability of USCR or validate its proposed constructs.
 
 ## Source families consulted
 
@@ -47,4 +62,4 @@ Excluded or not yet screened:
 
 ## Limitations of this search
 
-This search is a small foundation for a conceptual draft and v0.4 methodology update, not a complete field review. It does not establish prevalence of positions in the literature, rank theories by consensus, or show that the cited work supports the USCR ontological proposal. A formal submission requires broader database searches, documented screening criteria, and a balanced review of supportive, critical, and null findings.
+This search is a small foundation for a conceptual draft and v0.4–v0.7 methodology and mathematical-audit updates, not a complete field review. It does not establish prevalence of positions in the literature, rank theories by consensus, or show that the cited work supports the USCR ontological proposal. A formal submission requires broader database searches, documented screening criteria, and a balanced review of supportive, critical, and null findings.

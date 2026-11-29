@@ -1,9 +1,21 @@
 # Release readiness register
 
-**Current target:** 0.6.0 development snapshot (measurement-scheme local-rank audit; executable model lineage remains 0.3.0)  
+**Current target:** 0.7.0 development snapshot (randomized parameter-sensitivity screen; executable model lineage remains 0.3.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] Integrated v0.5–v0.7 mathematical audits into the conceptual manuscript and Chinese abstract, with explicit boundaries on local rank, latent-factor identification, and synthetic sensitivity.
+- [x] Expanded the evidence matrix and search log with three publisher-verified identifiability/observability methods references.
+- [x] Tightened the manuscript's novelty statement to acknowledge that H1 is not yet distinct from existing metaphysical families.
+
+- [x] v0.7 latest-head CI passed on `8099c266e4ce37f539cf22fa088cdd8ba6e985c8` across Python 3.10, 3.11, and 3.12, including all unit tests, package builds, installed-wheel smoke checks, and the randomized sensitivity-screen output checks. Run: https://github.com/qq399356807/USCR/actions/runs/46241531421
+- [x] v0.6 latest-head CI passed on `935c1c1878805d16ae90de4d6cf00db67db4f827` across Python 3.10, 3.11, and 3.12, including the local-rank audit. Run: https://github.com/qq399356807/USCR/actions/runs/46241424367
+- [x] v0.5 latest-head CI passed on `d9bf49505ebdd4904041b1a937a9eed68f93c759` across Python 3.10, 3.11, and 3.12, including the identifiability audit. Run: https://github.com/qq399356807/USCR/actions/runs/46241308058
+- [x] Checked all 36 relative Markdown links in the v0.7 README against the repository tree; no missing targets were found.
+
+- [x] v0.7 adds seeded randomized one-factor-at-a-time parameter-space trajectories and elementary-effect summaries for four synthetic scenarios.
+- [x] Added deterministic tests and CI smoke checks; the ±20% region remains illustrative and does not quantify empirical uncertainty or parameter identifiability.
 
 - [x] v0.6 adds analytic local-Jacobian rank comparisons for composite-only and independently augmented observation schemes.
 - [x] v0.6 documents the branch-specific local behavior and nondifferentiability of minimum aggregation.
@@ -60,5 +72,6 @@ The development history is intentionally stacked:
 4. PR #4 builds on the v0.3 branch and introduces v0.4 research-methodology documents.
 5. PR #5 builds on the v0.4 branch and introduces v0.5 identifiability and mathematical audit documents.
 6. PR #6 builds on the v0.5 branch and introduces v0.6 measurement-scheme local-rank analysis.
+7. PR #7 builds on the v0.6 branch and introduces v0.7 randomized parameter-sensitivity screening.
 
 The PRs remain open drafts. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.

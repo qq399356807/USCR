@@ -60,6 +60,17 @@ Deliverables:
 
 Gate: a full-rank observation map is only a necessary local condition. The empirical gate still requires independently justified indicators, reliability/validity evidence, a measurement-error model, and held-out evaluation.
 
+## Stage 2C — Randomized parameter-sensitivity screening
+**Status:** v0.7 deterministic randomized OAT trajectory screen implemented over illustrative ranges; no empirical calibration.
+
+Deliverables:
+- seeded randomized parameter-space trajectories across four synthetic scenarios;
+- signed and absolute mean elementary effects plus effect dispersion;
+- explicit separation of sensitivity from identifiability and uncertainty;
+- CI smoke checks and documented range limitations.
+
+Gate: parameter ranges must be justified independently before scientific interpretation. Sensitivity rankings from the synthetic model do not establish estimability or real-world influence.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 

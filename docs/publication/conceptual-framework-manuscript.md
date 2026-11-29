@@ -8,7 +8,7 @@
 
 This paper develops a layered hypothesis about the relation between consciousness, foundational reality, and organized physical systems. The proposal begins from the possibility that a consciousness-related aspect may belong to the universe's foundational description, while the distinctive forms of individual experience and function depend on the organization of local systems. The proposal is decomposed into separate claims about ontology, system-dependent realization, functional differentiation, state-dependent access, and multiple regulatory influences. This decomposition is intended to prevent a metaphysical thesis from being conflated with measurable behavioral or neural variables.
 
-The paper distinguishes this proposal from micropsychism, cosmopsychism, panprotopsychism, dualism, neutral monism, and physicalist emergence. It argues that the central universe-level claim is currently underdetermined: without a specified bridge principle and discriminating predictions, it should be treated as a philosophical hypothesis rather than an empirically established scientific theory. A companion computational model illustrates how momentary access, task-related capacity, and supporting structure might be represented as separate functional layers. The model uses synthetic scenarios and illustrative parameters; it does not measure phenomenal experience or test the universe-level thesis. The paper concludes with requirements for operationalization, adversarial comparison, falsifiability, and ethically responsible empirical research. The v0.4 companion protocol further separates observed indicators from constructs and model states, and requires preregistered failure criteria before any empirical pilot.
+The paper distinguishes this proposal from micropsychism, cosmopsychism, panprotopsychism, dualism, neutral monism, and physicalist emergence. It argues that the central universe-level claim is currently underdetermined: without a specified bridge principle and discriminating predictions, it should be treated as a philosophical hypothesis rather than an empirically established scientific theory. A companion computational model illustrates how momentary access, task-related capacity, and supporting structure might be represented as separate functional layers. The model uses synthetic scenarios and illustrative parameters; it does not measure phenomenal experience or test the universe-level thesis. The paper concludes with requirements for operationalization, adversarial comparison, falsifiability, and ethically responsible empirical research. The v0.4 operationalization matrix, preregistration template, and theory-comparison protocol separate observed indicators from constructs and model states. Subsequent v0.5–v0.7 audits examine latent-factor identifiability, local information in candidate measurement schemes, and synthetic parameter sensitivity; none supplies empirical validation.
 
 **Keywords:** consciousness; phenomenal experience; cosmopsychism; panpsychism; emergence; functional organization; measurement; falsifiability
 
@@ -35,6 +35,8 @@ Accordingly, this paper uses **functional proxy** for observable performance, be
 The claim that consciousness-related properties are fundamental can take different forms. Micropsychist views locate mental or experiential properties at the micro-level; cosmopsychist views give explanatory priority to the universe-level whole; panprotopsychist views posit proto-phenomenal properties rather than experience itself. These positions face different explanatory problems, including the combination problem and the question of how individual subjects relate to a more fundamental level (Goff et al., 2026).
 
 The proposal here does not yet choose among these options. It does not assert that every object is a subject, that fundamental particles have human-like experience, or that the universe forms one unified subject. Those are distinct claims and would require separate arguments. Shani (2015) offers one developed holistic cosmopsychist proposal, but a philosophical articulation of this kind is not empirical evidence for the view.
+
+At its present level of abstraction, H1 is not yet a distinct metaphysical position. It is best treated as an umbrella hypothesis family whose central question is whether a consciousness-related or proto-phenomenal aspect belongs to foundational reality and how local organization relates to individual forms of experience. This formulation overlaps with parts of cosmopsychism, panprotopsychism, neutral monism, and filter/realization proposals. Its potentially distinctive contribution is the explicit separation of a universe-level ontological claim from a system-level account of differentiation and functional access. That separation is a framework for comparison, not proof of theoretical novelty. A defensible novelty claim requires a broader review and a clearer set of commitments that distinguish H1 from existing positions.
 
 ## 3. The layered proposal
 
@@ -84,6 +86,16 @@ All coefficients are illustrative, all state values are normalized, and time is 
 
 The model's legitimate role is narrow: expose the consequences of selected functional assumptions, test software reproducibility, and identify structural sensitivity. It cannot confirm or refute H1. Recent adversarial collaborative work has extended beyond GNWT and IIT to compare IIT, neurorepresentationalism, and active inference, while explicitly discussing how evidence across experiments could be integrated (Corcoran et al., 2026). This is a methodological programme and review, not a completed result establishing any of these theories.
 
+## 5.1 Mathematical identifiability and measurement design
+
+The companion model has also been subjected to algebraic and local-rank audits. Under the product rule, a single scalar output \(P=CSA\) does not uniquely determine the three factors. For admissible positive \(\lambda\) and \(\mu\), the transformation \((C,S,A)\mapsto(\lambda C,\mu S,A/(\lambda\mu))\) leaves P unchanged whenever the transformed factors remain within their normalized bounds. The same one-output limitation applies to additive and minimum aggregation, although the geometry of their equivalent solutions differs. This is a property of the stated observation map, not a result about the nature of consciousness.
+
+A subsequent local-Jacobian audit asks what additional information would be required to distinguish the factors. At interior points, observing P together with two independent factor indicators can produce a full-column-rank local observation map for the product and additive rules. Under the minimum rule, the result depends on which factor is the unique bottleneck; if a directly observed factor is already the minimum, P may add no local information about the remaining factor. These calculations assume that C, S, or A can be observed independently for mathematical purposes. They do not establish that valid real-world indicators currently exist. Full local rank is a necessary local information condition, not proof of global uniqueness, practical estimability, or construct validity (Villaverde, 2025; Simpson & Baker, 2026).
+
+The parameter-sensitivity work adds seeded randomized one-factor-at-a-time trajectories across the seven illustrative parameters and four synthetic scenarios. It reports signed mean elementary effects, mean absolute effects, and dispersion within a baseline ±20% region. This is a conditional sensitivity screen, not a formal Sobol variance decomposition, parameter posterior, confidence interval, or identifiability analysis. The chosen range remains illustrative. General methodological guidance distinguishes structural identifiability from practical identifiability and emphasizes that both depend on the model equations and observation design (Heinrich et al., 2025).
+
+Taken together, these audits strengthen the software's transparency while narrowing what can be claimed: a model-derived P cannot identify its three latent ingredients without independent information, and sensitivity of a synthetic output does not show that a parameter can be estimated from observations. None of these analyses measures phenomenal experience or tests H1.
+
 ## 6. Requirements for empirical operationalization
 
 Any empirical extension must map each construct to observable indicators before data collection. Candidate indicators may include task-specific discrimination and visibility reports for perception; encoding, recall, and recognition for memory; affect reports and task-specific emotion regulation for emotion; reciprocal interaction for relation; metacognitive calibration for self-model; and transfer or relational reasoning for abstraction.
@@ -131,6 +143,8 @@ Dehaene, S., & Changeux, J.-P. (2011). Experimental and theoretical approaches t
 
 Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
 
+Heinrich, M., Rosenblatt, M., Wieland, F. G., Stigter, H., & Timmer, J. (2025). On structural and practical identifiability: Current status and update of results. *Current Opinion in Systems Biology, 41*, 100546. https://doi.org/10.1016/j.coisb.2025.100546
+
 Hawkins, S. L. (2011). William James, Gustav Fechner, and Early Psychophysics. *Frontiers in Physiology, 2*, 68. https://doi.org/10.3389/fphys.2011.00068
 
 Jimenez, M., Prieto, A., Hinojosa, J. A., & Montoro, P. R. (2025). Consciousness Under the Spotlight: The Problem of Measuring Subjective Experience. *Wiley Interdisciplinary Reviews: Cognitive Science, 16*(1), e1697. https://doi.org/10.1002/wcs.1697
@@ -147,8 +161,12 @@ Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4)
 
 Rouleau, N., & Cimino, N. (2022). A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness. *NeuroSci, 3*(3), 440–456. https://doi.org/10.3390/neurosci3030032
 
+Simpson, M. J., & Baker, R. E. (2026). Parameter identifiability, parameter estimation, and model prediction for differential equation models. *SIAM Review, 68*(1), 153–171. https://doi.org/10.1137/24M1667968
+
 Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
 
 Shani, I. (2015). Cosmopsychism: A Holistic Approach to the Metaphysics of Experience. *Philosophical Papers, 44*(3), 389–437. https://doi.org/10.1080/05568641.2015.1106709
+
+Villaverde, A. F. (2025). Employing observability rank conditions for taking into account experimental information a priori. *Bulletin of Mathematical Biology, 87*, 39. https://doi.org/10.1007/s11538-025-01415-3
 
 Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience, 5*, 42. https://doi.org/10.1186/1471-2202-5-42
