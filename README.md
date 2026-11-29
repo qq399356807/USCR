@@ -101,6 +101,7 @@ python -m unittest discover -s tests -v
 - [v1.2 定向文献检索日志](docs/literature/search-log-v1.2.md)
 - [v1.3 本体论与桥接原则审计](docs/theory/ontology-bridge-audit-v1.3.md)
 - [v1.3 核心命题拆分登记册](docs/theory/claim-decomposition-v1.3.md)
+- [v1.3 可执行模型与输出审计](docs/analysis/model-output-audit-v1.3.md)
 - [v1.1 期刊政策与适配审查](docs/publication/journal-policy-audit-v1.1.md)
 - [v0.5 聚合结构比较](docs/analysis/aggregation-structure-comparison-v0.5.md)
 - [理论比较协议](docs/methodology/theory-comparison-protocol-v0.4.md)
