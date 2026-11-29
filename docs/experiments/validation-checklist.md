@@ -4,6 +4,9 @@ This checklist defines what must be true before a model release is described as 
 
 ## Software quality
 - [ ] Unit tests pass on all supported Python versions (3.10–3.12).
+- [ ] Source distribution and wheel build successfully.
+- [ ] The built wheel installs and runs from outside the source tree.
+- [ ] Build artifacts and reproducibility outputs are archived for the exact release commit.
 - [ ] CI is observed to complete successfully for the exact release commit.
 - [ ] Simulation output is deterministic for a fixed seed and configuration.
 - [ ] Inputs are validated and outputs include run configuration, version, revision, and aggregation rule.
