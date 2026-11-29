@@ -18,12 +18,13 @@ PARAMETERS = (
     "threat_sensitivity", "curiosity_gain", "social_gain",
 )
 SCENARIOS = ("balanced", "acute_threat", "chronic_threat", "recovery_after_chronic")
-METRICS = ("presentation", "capacity", "integrity", "stress")
+METRICS = ("presentation", "access", "capacity", "integrity", "stress")
 
 
 def _metrics(final):
     return {
         "presentation": mean(final["presentation"].values()),
+        "access": mean(final["access"].values()),
         "capacity": mean(final["capacity"].values()),
         "integrity": mean(final["integrity"].values()),
         "stress": final["stress"],
