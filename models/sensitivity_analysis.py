@@ -5,7 +5,7 @@ import csv
 from dataclasses import replace
 from pathlib import Path
 from statistics import mean
-from presentation_model import Parameters, run_trajectory
+try:\n    from .presentation_model import Parameters, run_trajectory\nexcept ImportError:  # direct script execution\n    from presentation_model import Parameters, run_trajectory
 
 PARAMETERS = (
     "learning_rate", "recovery_rate", "damage_rate", "stress_memory",
