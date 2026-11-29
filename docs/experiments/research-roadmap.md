@@ -103,6 +103,16 @@ Deliverables:
 
 Gate: do not submit until the conceptual issues are addressed, the literature review is honestly reported, and authorship/rights/license decisions are authorized. This internal review is not independent peer review.
 
+## Stage 2G — AI-use provenance and venue-policy compliance
+**Status:** v1.1 AI provenance record and journal-policy audit completed; manuscript remains unsuitable for Imprint Academic venues as drafted.
+
+Deliverables:
+- transparent record of substantive AI assistance across conceptual organization, drafting, literature discovery, mathematical reasoning, and code generation;
+- publisher-policy audit distinguishing language-only assistance from generative content creation;
+- submission checklist updated for venue-specific AI policies and human accountability.
+
+Gate: human author must verify, revise, and take responsibility for all retained content. Do not submit to a venue whose policy prohibits the actual generative workflow. Disclosure alone does not override a prohibition.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 
