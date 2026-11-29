@@ -20,6 +20,9 @@ This is a small verified starting set, not a comprehensive systematic review. So
 | Seth & Bayne (2022), Nature Reviews Neuroscience | Review | Comparative map of major consciousness theories | Clarifies the scope and empirical commitments of higher-order, global workspace, recurrent/predictive, and integrated-information approaches | Does not settle which theory is correct or test the USCR ontological proposal |
 | Dehaene & Changeux (2011), Neuron | Review / theory synthesis | Global neuronal workspace and conscious access | Describes proposed neural mechanisms and testable access-related predictions | Does not establish phenomenal consciousness as identical to report or access |
 | Tononi (2004), BMC Neuroscience | Theory article | Original integrated-information account | Provides the foundational theoretical proposal and its stated implications | Does not empirically establish the theory or the USCR universe-level hypothesis |
+| Heinrich et al. (2025), Current Opinion in Systems Biology | Methods review | Structural versus practical identifiability in dynamical models | Clarifies why model structure and available data impose distinct limits on parameter inference | Does not establish identifiability of the USCR model |
+| Villaverde (2025), Bulletin of Mathematical Biology | Methods paper | Observability-rank methods and experimental information | Explains how observation maps, known inputs, and rank conditions inform local identifiability | Does not validate any USCR construct or indicator |
+| Simpson & Baker (2026), SIAM Review | Methods/tutorial article | Likelihood-based identifiability, estimation, and prediction for differential-equation models | Provides practical examples of structural/practical identifiability and profile-likelihood reasoning | Does not supply empirical data or estimates for USCR |
 
 ## Verified bibliography
 
@@ -43,3 +46,7 @@ This is a small verified starting set, not a comprehensive systematic review. So
 ## Evidence status
 
 The current model has no project-generated empirical data and no source in this matrix directly tests H1 (the universe-level ontological basis). The literature provides conceptual distinctions, measurement cautions, and examples of rigorous theory testing; it does not validate the central USCR hypothesis.
+
+16. Heinrich, M., Rosenblatt, M., Wieland, F. G., Stigter, H., & Timmer, J. (2025). On structural and practical identifiability: Current status and update of results. *Current Opinion in Systems Biology, 41*, 100546. https://doi.org/10.1016/j.coisb.2025.100546
+17. Villaverde, A. F. (2025). Employing observability rank conditions for taking into account experimental information a priori. *Bulletin of Mathematical Biology, 87*, 39. https://doi.org/10.1007/s11538-025-01415-3
+18. Simpson, M. J., & Baker, R. E. (2026). Parameter identifiability, parameter estimation, and model prediction for differential equation models. *SIAM Review, 68*(1), 153–171. https://doi.org/10.1137/24M1667968
