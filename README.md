@@ -54,3 +54,20 @@ USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构
 ## 声明
 
 本仓库是研究规划与假说开发项目，不代表相关假说已获科学共同体验证，也不构成意识问题的既定答案。
+
+## Numerical model: individual consciousness presentation v0.1
+
+An exploratory state-space simulation separates momentary accessibility, learned capacity, and supporting structural integrity. It includes synthetic balanced, acute-threat, chronic-threat, and recovery schedules. The model is deliberately phenomenological and does not claim to simulate subjective experience or test the cosmic-substrate hypothesis.
+
+- [Model documentation](docs/experiments/presentation-model-v0.1.md)
+- [Python simulator](models/presentation_model.py)
+- [Unit tests](tests/test_presentation_model.py)
+
+Run with Python 3.10+ (standard library only):
+
+~~~bash
+python -m models.presentation_model --outdir outputs --replicates 100 --steps 120 --seed 20261129
+python -m unittest discover -s tests -v
+~~~
+
+All parameters and scenarios in v0.1 are illustrative, not empirically fitted. The model is not a clinical tool, consciousness detector, or evidence for consciousness after death. Changes are isolated on branch model/consciousness-presentation-v0.1 for review.
