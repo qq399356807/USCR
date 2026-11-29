@@ -44,6 +44,8 @@ The framework separates five claims.
 
 **H2 — System-dependent manifestation.** Local system organization may constrain the form, range, stability, and accessibility of consciousness-related functions. Two interpretations must remain distinct: a causal enabling account, in which organization creates or enables experience, and a filter/realization account, in which a more fundamental property is expressed through local organization.
 
+A filter/transmission interpretation has historical analogues in William James's discussions of permissive or transmissive brain function (Hawkins, 2011), and modern papers have proposed more specific transmissive brain-function hypotheses (Rouleau & Cimino, 2022). These sources document a history of ideas and a contemporary hypothesis; they do not establish that a nonlocal consciousness signal is received by the brain. This interpretation is distinct from the ontological claim that the universe itself is a conscious subject.
+
 **H3 — Functional differentiation.** Different organizations may support different functional profiles rather than one undifferentiated scalar. Any proposed dimensions must be operationalized and validated rather than assumed.
 
 **H4 — State-dependent access.** Current conditions may change which capacities are accessible or expressed, while longer-term capacities and supporting structures may change on different timescales.
@@ -54,7 +56,7 @@ These claims are logically separable. Evidence for a functional effect under H4 
 
 ## 4. Relation to competing explanations
 
-Physicalist emergence holds that experience arises when non-conscious physical systems reach the relevant organization or dynamics. Panpsychism and panprotopsychism locate mental or proto-mental properties at a fundamental level, while cosmopsychism gives priority to a universe-level whole. Dualist and neutral-monist accounts offer further alternatives. Transmission/filter accounts add a separate mechanistic claim: a local system may constrain or transmit a more fundamental property rather than fully generate it. Historical discussions and modern proposals exist, but they do not constitute established evidence for such a mechanism.
+Physicalist emergence holds that experience arises when non-conscious physical systems reach the relevant organization or dynamics. Panpsychism and panprotopsychism locate mental or proto-mental properties at a fundamental level, while cosmopsychism gives priority to a universe-level whole. Dualist and neutral-monist accounts offer further alternatives. Transmission/filter accounts add a separate mechanistic claim: a local system may constrain or transmit a more fundamental property rather than fully generate it. Historical discussions and modern proposals exist (Hawkins, 2011; Rouleau & Cimino, 2022), but they do not constitute established evidence for such a mechanism.
 
 At the mechanistic level, global neuronal workspace, integrated information, recurrent processing, higher-order, and predictive-processing frameworks address different aspects of conscious processing and its neural or computational implementation. Seth and Bayne (2022) review these major families and emphasize that their explanatory targets and empirical commitments differ. GNWT, IIT, and recurrent-processing approaches also have distinct foundational formulations (Dehaene & Changeux, 2011; Tononi, 2004; Lamme, 2006). They should not be collapsed into one competing model.
 
