@@ -8,9 +8,10 @@ USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构
 
 ## 当前状态
 
-- 当前开发版本：0.3.0（开发分支，尚非正式发布）
+- 当前研究文档阶段：0.4.0（开发分支，尚非正式发布）
+- 可执行模型与 Python 包：沿用 0.3.0 模型接口；本阶段不改变模型运行行为
 - 研究状态：概念与计算框架探索；尚无本项目自己的经验验证数据
-- 当前重点：模型结构敏感性、可复现性、假设登记、竞争性解释与发布治理
+- 当前重点：测量操作化、理论比较、预注册规范、模型结构敏感性与可复现性
 
 ## 核心研究问题
 
@@ -78,6 +79,10 @@ python -m unittest discover -s tests -v
 - [核心假说与边界](docs/theory/core-hypotheses.md)
 - [竞争性解释](docs/theory/competing-models.md)
 - [操作化与候选指标](docs/theory/operationalization.md)
+- [v0.4 操作化矩阵](docs/experiments/operationalization-matrix-v0.4.md)
+- [理论比较协议](docs/methodology/theory-comparison-protocol-v0.4.md)
+- [预注册模板](docs/methodology/preregistration-template-v0.4.md)
+- [感知任务操作化示例](docs/methodology/worked-example-perception.md)
 - [研究路线与阶段门槛](docs/experiments/research-roadmap.md)
 - [文献综述方法](docs/literature/review-methodology.md)
 - [初始文献检索记录](docs/literature/initial-search-log.md)

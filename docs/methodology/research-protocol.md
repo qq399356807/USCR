@@ -1,7 +1,8 @@
 # Research protocol and model governance
 
 **Applies to:** USCR numerical functional-presentation model  
-**Current software development version:** 0.3.0  
+**Current executable model version:** 0.3.0
+**Current research-document milestone:** 0.4.0  
 **Status:** protocol proposal, not an empirical study registration.
 
 ## 1. Claim hierarchy
@@ -21,19 +22,23 @@ The model studies functional-presentation proxies under changing synthetic expos
 
 The universe-level consciousness-basis proposal remains a separate ontological hypothesis. It may enter a quantitative model only after a measurement rule and a prediction that differs from competing accounts have been specified.
 
-## 3. Minimum design for future empirical work
+## 3. Operationalization and theory comparison resources
+
+The v0.4 [operationalization matrix](../experiments/operationalization-matrix-v0.4.md) separates observed indicators, construct estimates, model states, and phenomenal claims. The [theory-comparison protocol](theory-comparison-protocol-v0.4.md) requires a common explanandum, divergent predictions, null alternatives, and claim-specific evidence grades. The [preregistration template](preregistration-template-v0.4.md) is a planning scaffold only; it is not a registered study or ethics approval.
+
+## 4. Minimum design for future empirical work
 
 Before data collection, register target population, inclusion/exclusion criteria, construct definitions, validated measures, outcomes, exposure and comparison conditions, sampling and power rationale, confounders, missing-data handling, analysis code, model-comparison criteria, stopping rules, adverse-event safeguards, ethics approval, and consent process where applicable.
 
 No deliberate induction of severe fear or trauma is justified by this exploratory model. Initial work should use low-risk naturally occurring variation or benign tasks under appropriate oversight.
 
-## 4. Model comparison
+## 5. Model comparison
 
 The repository provides state-only, state+capacity, state+structure, and full three-layer variants, as well as product, additive, and minimum presentation aggregation rules.
 
 Current scripts compare synthetic behavior only. They do not establish empirical superiority. A later empirical comparison must use preregistered measures, held-out observations, calibration/residual checks, and complexity-aware criteria. Prefer the simpler model when predictive performance is indistinguishable.
 
-## 5. Sensitivity and uncertainty
+## 6. Sensitivity and uncertainty
 
 All coefficients are illustrative and unfitted. Before interpreting magnitudes:
 - run one-at-a-time parameter sensitivity;
@@ -45,13 +50,13 @@ All coefficients are illustrative and unfitted. Before interpreting magnitudes:
 
 The ±20% parameter perturbation is a software diagnostic, not a scientifically justified uncertainty interval.
 
-## 6. Falsification and revision triggers
+## 7. Falsification and revision triggers
 
 Revise or reject a model component if preregistered observable predictions repeatedly fail in independent data; a simpler competing model predicts held-out observations as well or better; parameter estimates are unstable or unidentifiable; the six-dimension taxonomy fails reliability or discriminant-validity checks; measures primarily reflect language, education, motor ability, or reporting style; or qualitative conclusions depend entirely on an unvalidated aggregation rule.
 
 The phrase "the medium filtered it" is not an acceptable rescue explanation unless the filter is independently specified and measured before observing the result.
 
-## 7. Version control and audit trail
+## 8. Version control and audit trail
 
 - Preserve original hypotheses unchanged.
 - Put substantive changes on named branches and submit pull requests.
@@ -61,6 +66,6 @@ The phrase "the medium filtered it" is not an acceptable rescue explanation unle
 - Keep empirical datasets separate from generated synthetic data.
 - Do not publish personal or sensitive participant data in the repository.
 
-## 8. Publication language
+## 9. Publication language
 
 Use "the model represents", "the simulation implies under its assumptions", and "the data are consistent with". Avoid "proves consciousness", "measures the cosmic mind", or "demonstrates survival after death".
