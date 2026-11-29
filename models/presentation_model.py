@@ -202,7 +202,8 @@ def main():
     (outdir / "presentation_model_summary.json").write_text(
         json.dumps(summaries, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     manifest = {
-        "model_version": MODEL_VERSION, "revision": args.revision, "seed": args.seed, "steps": args.steps,
+        "model_version": MODEL_VERSION, "manifest_schema_version": "1.0.0",
+        "revision": args.revision, "seed": args.seed, "steps": args.steps,
         "replicates_per_scenario": args.replicates,
         "parameters": asdict(Parameters()),
         "aggregation_rule": args.aggregation,
