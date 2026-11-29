@@ -26,15 +26,16 @@ Deliverables:
 Gate: tests and CI pass on the release commit; independent review finds no material software defect; outputs reproduce from a clean checkout.
 
 ## Stage 3 — Construct operationalization
-**Status:** plan drafted; no validated USCR measurement battery exists.
+**Status:** detailed candidate indicator matrix and preregistration framework drafted in v0.4; no validated USCR measurement battery exists.
 
 Deliverables:
-- operational definitions and candidate indicators;
-- measurement-quality review;
-- reliability, validity, and invariance plan;
-- preregistered mapping between observed measures and model variables.
+- operational definitions and candidate indicators by six functional domains;
+- explicit mapping from observations to constructs and C/S/A/P model layers;
+- measurement-quality, reliability, validity, and invariance requirements;
+- preregistration template with nulls, alternatives, effect thresholds, and failure criteria;
+- theory-comparison protocol separating functional, neural, phenomenological, and ontological claims.
 
-Gate: each primary construct has a justified measure and a documented measurement-error model.
+Gate: each primary construct has a justified measure, documented measurement-error model, independent reliability/validity evidence, and a preregistered mapping. The v0.4 documents are design scaffolds, not evidence that this gate has been passed.
 
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started.
