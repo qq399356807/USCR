@@ -5,7 +5,7 @@
 - Added a transparent provenance record documenting substantive ChatGPT assistance in conceptual organization, drafting, literature discovery, mathematical reasoning, and code generation.
 - Audited official journal policies and identified an incompatibility between the current manuscript workflow and Imprint Academic's language-only AI-writing policy.
 - Added venue-specific AI compliance gates; disclosure alone is not treated as curing a policy prohibition.
-- Added a versioned v1.1 submission checklist while preserving the historical v1.0 checklist.
+- Added versioned v1.1 internal review and submission checklist documents while preserving the historical v1.0 records.
 - Updated the internal critical review, manuscript readiness, README, and roadmap.
 
 
