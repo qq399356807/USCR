@@ -18,7 +18,7 @@
 - [x] Source distribution and wheel built successfully; the wheel was installed and smoke-tested outside the source tree on Python 3.10–3.12.
 - [x] Each CI matrix job archived the built distribution and reproducibility outputs as downloadable workflow artifacts.
 - [x] All internal Markdown links in the README were checked against the v0.3 development branch.
-- [x] v0.4 adds an operationalization matrix, theory-comparison protocol, and preregistration template; these are design documents, not validated measures or an approved study.
+- [x] v0.4 adds an operationalization matrix, theory-comparison protocol, preregistration template, and worked low-risk measurement-design example; these are design documents, not validated measures or an approved study.
 - [x] CI ran the documented simulation and analysis entry points from clean GitHub Actions checkouts and archived outputs as workflow artifacts.
 
 ## Remaining release gates
