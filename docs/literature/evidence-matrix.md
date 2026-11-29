@@ -1,0 +1,23 @@
+# Initial evidence matrix
+
+This is a small verified starting set, not a comprehensive systematic review. Sources are classified by what they actually address; none is presented as evidence that the USCR universe-level hypothesis is true.
+
+| Source | Type | Main relevance | What it supports | What it does not support |
+|---|---|---|---|---|
+| Cogitate Consortium et al. (2025), Nature | Preregistered adversarial empirical study | Direct comparison of selected GNWT and IIT predictions | Demonstrates a model for preregistered, theory-neutral comparison; reports both theory-aligned results and important challenges | Does not settle all consciousness theories or test cosmopsychism / a universe-level substrate |
+| Jimenez et al. (2025), WIREs Cognitive Science | Advanced review | Measurement of subjective and objective awareness | Explains report/performance approaches, response-criterion issues, and limits of indirect measures | Does not provide a consciousness meter or prove a functional proxy equals experience |
+| Kronemer et al. (2025), Nature Reviews Neuroscience | Review | Covert measures of subjectivity | Surveys physiological signals that may relate to conscious level, state, or content, while requiring careful interpretation | Does not make any single physiological signal a direct or definitive consciousness measure |
+| Goff, Seager & Allen-Hermanson (2026), Stanford Encyclopedia of Philosophy | Scholarly reference entry | Panpsychism and cosmopsychism taxonomy | Clarifies distinctions among micropsychism, cosmopsychism, panprotopsychism, and combination problems | Is a philosophical reference, not empirical confirmation |
+| Shani (2015), Philosophical Papers | Philosophical theory article | Cosmopsychism as a holistic metaphysics | Provides a developed philosophical version of universe-level consciousness | Does not establish the view empirically |
+
+## Verified bibliography
+
+1. Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature, 642*, 133–142. https://doi.org/10.1038/s41586-025-08888-1
+2. Jimenez, M., Prieto, A., Hinojosa, J. A., & Montoro, P. R. (2025). Consciousness Under the Spotlight: The Problem of Measuring Subjective Experience. *Wiley Interdisciplinary Reviews: Cognitive Science, 16*(1), e1697. https://doi.org/10.1002/wcs.1697
+3. Kronemer, S. I., Bandettini, P. A., & Gonzalez-Castillo, J. (2025). Sleuthing subjectivity: a review of covert measures of consciousness. *Nature Reviews Neuroscience, 26*, 476–496. https://doi.org/10.1038/s41583-025-00934-1
+4. Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
+5. Shani, I. (2015). Cosmopsychism: A Holistic Approach to the Metaphysics of Experience. *Philosophical Papers, 44*(3), 389–437. https://doi.org/10.1080/05568641.2015.1106709
+
+## Evidence status
+
+The current model has no project-generated empirical data and no source in this matrix directly tests H1 (the universe-level ontological basis). The literature provides conceptual distinctions, measurement cautions, and examples of rigorous theory testing; it does not validate the central USCR hypothesis.
