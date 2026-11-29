@@ -22,7 +22,7 @@ Run the comparison:
 python -m models.aggregation_analysis --out outputs/aggregation_comparison.csv --steps 120 --seed 20261129
 ~~~
 
-The script uses the same deterministic initial seed and scenario schedules for each rule. Because presentation feeds back into the capacity-learning equation, rule differences can affect later states as well as the immediate proxy. This is an intentional consequence of the model structure and should be inspected rather than hidden.
+For any identical normalized inputs C, S, A in [0,1], the three rules obey the pointwise ordering `product ≤ minimum ≤ additive mean`: the product cannot exceed the smallest factor, and the smallest factor cannot exceed the arithmetic mean. This ordering is a mathematical property of the definitions, not an empirical finding. The script uses the same deterministic initial seed and scenario schedules for each rule. Because presentation feeds back into the capacity-learning equation, rule differences can affect later states as well as the immediate proxy. This is an intentional consequence of the model structure and should be inspected rather than hidden.
 
 ## Interpretation protocol
 
