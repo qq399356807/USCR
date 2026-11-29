@@ -1,5 +1,14 @@
 # Release readiness register
 
+## Latest verification correction (2026-11-29)
+
+- [x] Verified that PR #1–#19 are integrated into `main`.
+- [x] Verified the documentation-synchronized main head `18c37b6ab67c027e0e66415e848dbbd775dfd252` passed Python 3.10, 3.11, and 3.12 in CI run [46248531290](https://github.com/qq399356807/USCR/actions/runs/46248531290).
+- [x] Rechecked repository contents: neither `LICENSE` nor `CITATION.cff` exists on `main`; no license or author metadata has been inferred.
+- [x] Confirmed package metadata remains `0.4.0` and classifies the project as `Pre-Alpha`; this is consistent with an exploratory, non-validated development snapshot, not a stable release.
+- [ ] A new CI run is required after this register-only commit; do not treat the preceding run as validation of a commit that did not yet exist.
+
+
 **Current target:** 1.9.0 development snapshot (falsifiability and empirical-validation plan; executable model version 0.4.0)  
 **Status:** not yet approved for formal publication.
 
@@ -94,7 +103,7 @@
 ## Remaining release gates
 
 - [x] v0.4 latest-head CI passed on `ce54258410d39f12be20a908cce4e37d008813ab` across Python 3.10, 3.11, and 3.12; build, wheel installation/smoke test, unit tests, simulation/analysis smoke checks, manifest verification, and artifact upload succeeded. Run: https://github.com/qq399356807/USCR/actions/runs/46240856907
-- [ ] Re-run and confirm all latest-head CI jobs on the final candidate commit after any subsequent changes.
+- [x] Latest verified main head `18c37b6ab67c027e0e66415e848dbbd775dfd252` passed the full Python 3.10, 3.11, and 3.12 matrix: https://github.com/qq399356807/USCR/actions/runs/46248531290. Re-run CI after any later source or workflow change.
 - [ ] Conduct a complete code review of the final diff, including output schema and backward compatibility.
 - [ ] Verify every README/document link and command from a clean checkout.
 - [ ] Run all documented commands with a fixed seed and archive the resulting outputs and manifest.
@@ -114,13 +123,13 @@ No license, maintainer identity, or legal ownership terms are inferred from the 
 
 ## Integration status
 
-**Integrated main head at this verification:** `443a768ecd7c274e22289a05ce422f84bad1afd1`.
+**Verified main head at this update:** `18c37b6ab67c027e0e66415e848dbbd775dfd252` (the readiness-register correction itself will create the next commit).
 
 - [x] PR #1–#19 have been merged into `main` in dependency order using merge commits.
 - [x] The resulting integration commit `f295fd2d0d85eb193f769957ad959fde40ac1a6c` passed the full Python 3.10, 3.11, and 3.12 CI matrix: https://github.com/qq399356807/USCR/actions/runs/46248416160
 - [x] The v1.9 research design and its README, changelog, roadmap, and release-readiness updates are present on `main`.
 - [x] All 60 relative Markdown links in the integrated README resolve against the repository tree.
-- [ ] Re-run and record CI on the final documentation-synchronized `main` head.
+- [x] Final documentation-synchronized `main` head `18c37b6ab67c027e0e66415e848dbbd775dfd252` passed the full Python 3.10, 3.11, and 3.12 matrix: https://github.com/qq399356807/USCR/actions/runs/46248531290.
 - [ ] Decide and add a software license; this is a legal/rights-holder decision and is intentionally not inferred.
 - [ ] Confirm maintainer/author identity, attribution, author order, affiliations, and `CITATION.cff`; these are not invented.
 - [ ] Complete the independent scoping review, empirical validation, and external scholarly review before making corresponding scientific or publication claims.
