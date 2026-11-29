@@ -2,18 +2,21 @@
 
 ## Current release status (2026-11-29)
 
-- [x] The maintainer authorized preparation from baseline `1a5abedddc61821ae54c199091d9f55488618f41`.
-- [x] Candidate commit `c03f326405ec16c7bbd5224e45fbed6b5a111288` was explicitly approved by the maintainer for the 0.4.0 Pre-Alpha release.
-- [x] PR #22 merged into `main`; merge commit: `d7f53cc1fccde4c933b8ca32d6bd7e8fb607290d`.
-- [x] MIT `LICENSE`, `CITATION.cff`, package license metadata, README links, and candidate changelog notes are present on `main`.
-- [x] Post-merge CI passed on Python 3.10, 3.11, and 3.12: https://github.com/qq399356807/USCR/actions/runs/46255240480.
-- [ ] Complete final release-note and repository-link/command audit.
-- [ ] Create and verify the version tag and GitHub Release for 0.4.0, clearly marked Pre-Alpha.
-- [ ] Do not publish a package unless separately reviewed and explicitly authorized.
+- [x] Maintainer authorized release preparation from baseline `1a5abedddc61821ae54c199091d9f55488618f41`.
+- [x] Candidate `c03f326405ec16c7bbd5224e45fbed6b5a111288` was explicitly approved for the 0.4.0 Pre-Alpha release.
+- [x] PR #22 merged the license and citation metadata; PR #23 synchronized pre-release documentation.
+- [x] GitHub Release [v0.4.0](https://github.com/qq399356807/USCR/releases/tag/v0.4.0) is published and marked Pre-Release.
+- [x] Release title is `USCR 0.4.0 (Pre-Alpha)`; tag is `v0.4.0`.
+- [x] Tag `v0.4.0` and `main` both resolve to `d96c202c3181a4f99508e65e7196ce1a96b9bb83`.
+- [x] Post-merge CI passed on Python 3.10, 3.11, and 3.12: https://github.com/qq399356807/USCR/actions/runs/46255752987.
+- [x] Release notes state the project's empirical-validation and intended-use limitations.
+- [x] No PyPI package has been published; package publication remains a separate decision requiring explicit maintainer authorization.
 
-**Current publication state:** The release-preparation changes are merged, but no GitHub Release or package publication has been made. A release tag has not yet been verified. The approved candidate was `c03f326405ec16c7bbd5224e45fbed6b5a111288`; the current `main` includes it via merge commit `d7f53cc1fccde4c933b8ca32d6bd7e8fb607290d`. Any tag must identify the exact intended release commit, and the release notes must identify the merge commit as the integrated mainline artifact.
+**Current publication state:** The 0.4.0 Pre-Alpha source release is published on GitHub. The tag points to the verified mainline commit above. GitHub provides source ZIP and TAR.GZ archives; no additional binary assets or PyPI distribution were uploaded.
 
-**Scientific boundary:** USCR remains an exploratory Pre-Alpha software project without its own empirical validation data or external scholarly review. CI verifies software checks only; it does not establish empirical validity, consciousness, or the project's universe-level hypotheses.
+**Scientific boundary:** USCR remains exploratory research software without its own empirical validation data or external scholarly review. CI verifies software checks only; it does not establish empirical validity, consciousness, or the project's universe-level hypotheses.
+
+**Historical note:** The remaining sections below preserve development and publication-readiness history. Any older unchecked release-preparation items describe the state at that time and are superseded by the current release status above.
 
 ## Completed in the development branch
 

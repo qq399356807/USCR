@@ -1,11 +1,15 @@
 # Changelog
 
-## 0.4.0 — Pre-Alpha software release preparation (merged; GitHub Release not yet published)
+## 0.4.0 — Pre-Alpha (published 2026-11-29)
 
-- Added the MIT license and `CITATION.cff`, declared the license in package metadata, and linked both files from the README.
-- Merged through PR #22. Merge commit: `d7f53cc1fccde4c933b8ca32d6bd7e8fb607290d`; candidate commit: `c03f326405ec16c7bbd5224e45fbed6b5a111288`.
-- Post-merge CI passed on Python 3.10, 3.11, and 3.12 (workflow run 46255240480).
-- This entry records repository integration, not a published Git tag, GitHub Release, or package upload. The project remains Pre-Alpha and has no empirical validation.
+- Published GitHub source release [v0.4.0](https://github.com/qq399356807/USCR/releases/tag/v0.4.0), marked as a Pre-Release.
+- Release tag `v0.4.0` points to mainline commit `d96c202c3181a4f99508e65e7196ce1a96b9bb83`.
+- Includes the MIT license, `CITATION.cff`, package license metadata, and updated project/release documentation.
+- CI passed on Python 3.10, 3.11, and 3.12 for the release commit.
+- Source archives are provided by GitHub. No PyPI package has been published.
+- This is exploratory Pre-Alpha software with no project-specific empirical validation; passing software tests does not validate theoretical claims.
+
+## Historical development entries
 
 ## 1.9.0 — development (falsifiability and empirical-validation plan; no model/API change)
 
