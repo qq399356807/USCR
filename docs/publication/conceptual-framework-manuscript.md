@@ -164,7 +164,7 @@ Chalmers, D. J. (1995). Facing up to the problem of consciousness. *Journal of C
 
 Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature, 642*, 133–142. https://doi.org/10.1038/s41586-025-08888-1
 
-Corcoran, A. W., Haun, A. M., Dorman, R., Tononi, G., Friston, K. J., Pennartz, C. M. A., & INTREPID Consortium. (2026). Integrated information and predictive processing theories of consciousness: An adversarial collaborative review. *Neuroscience & Biobehavioral Reviews, 187*, 106742. https://doi.org/10.1016/j.neubiorev.2026.106742
+Corcoran, A. W., Haun, A. M., Dorman, R., Tononi, G., Friston, K. J., Pennartz, C. M. A., & TWCF: INTREPID Consortium. (2026). Integrated information and predictive processing theories of consciousness: An adversarial collaborative review. *Neuroscience & Biobehavioral Reviews, 187*, 106742. https://doi.org/10.1016/j.neubiorev.2026.106742
 
 Dehaene, S., & Changeux, J.-P. (2011). Experimental and theoretical approaches to conscious processing. *Neuron, 70*(2), 200–227. https://doi.org/10.1016/j.neuron.2011.03.018
 
