@@ -168,6 +168,16 @@ Deliverables:
 
 Gate: select a journal only after the responsible human author approves the article's intellectual contribution and the exact current author instructions are checked. No editor contact or submission has occurred.
 
+## Stage 2M — Corrective journal-policy verification
+**Status:** v1.7 resolves an overbroad interpretation of the Taylor & Francis general policy by incorporating its detailed manuscript-preparation guidance.
+
+Deliverables:
+- explicit distinction between publisher-level idea-exploration permission and the prohibition on AI-generated first drafts;
+- correction that Philosophical Psychology is a topical match but not available for the current AI-drafted manuscript as-is;
+- revised conditional ranking and required human-authorship actions.
+
+Gate: no submission until a human author has independently authored the final manuscript and checked the exact journal instructions.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 
