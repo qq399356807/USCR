@@ -38,7 +38,7 @@ jobs:
       - name: Verify reproducibility manifest
         run: |
           test -s outputs/run_manifest.json
-          python -c "import json; d=json.load(open('outputs/run_manifest.json')); assert d['model_version'] == '0.3.0'; assert d['revision'] != 'unspecified'; assert d['aggregation_rule'] == 'product'"
+          python -c "import json; d=json.load(open('outputs/run_manifest.json')); assert d['model_version'] == '0.3.0'; assert d['manifest_schema_version'] == '1.0.0'; assert d['revision'] != 'unspecified'; assert d['aggregation_rule'] == 'product'"
       - name: Run sensitivity smoke test
         run: python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 30 --revision ${{ github.sha }}
       - name: Run nested model comparison smoke test
