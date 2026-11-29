@@ -9,7 +9,7 @@
 - [x] v1.9 separates Programme A functional-model validation from Programme B ontology/phenomenal-bridge assessment; no empirical validation is claimed.
 - [x] v1.9 adds a low-risk prospective measurement sequence, held-out comparison plan, identifiability/measurement gates, two-reviewer scoping-review execution plan, and ethics/preregistration requirements.
 - [x] Added research-branch CI triggers so research development branches receive the same Python 3.10–3.12 validation matrix.
-- [ ] Confirm all CI jobs on the final v1.9 head after documentation synchronization.
+- [x] Final integrated main head `443a768ecd7c274e22289a05ce422f84bad1afd1` passed Python 3.10, 3.11, and 3.12 CI: https://github.com/qq399356807/USCR/actions/runs/46248473581.
 
 - [x] v1.8 latest-head CI passed on `417119aa97ec866b1c2faacda7962e541d7f957b` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46244752010
 - [x] v1.7 latest-head CI passed on `062230cdaedb04440fb96cf00a423ac7c628e795` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46244644332
@@ -113,6 +113,8 @@ Even if all software gates pass, the central universe-level consciousness hypoth
 No license, maintainer identity, or legal ownership terms are inferred from the fact that the repository is public. These are explicit release decisions and must not be fabricated by automation.
 
 ## Integration status
+
+**Integrated main head at this verification:** `443a768ecd7c274e22289a05ce422f84bad1afd1`.
 
 - [x] PR #1–#19 have been merged into `main` in dependency order using merge commits.
 - [x] The resulting integration commit `f295fd2d0d85eb193f769957ad959fde40ac1a6c` passed the full Python 3.10, 3.11, and 3.12 CI matrix: https://github.com/qq399356807/USCR/actions/runs/46248416160
