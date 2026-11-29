@@ -43,6 +43,7 @@ USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构
 - [模型架构](docs/architecture/model-architecture.md)
 - [嵌套模型比较](docs/experiments/model-comparison.md)
 - [呈现聚合规则敏感性](docs/experiments/aggregation-sensitivity.md)
+- [参数敏感性分析](docs/experiments/parameter-sensitivity.md)
 
 v0.3 提供三种可选呈现聚合规则：乘法、加法平均、最小值瓶颈。默认保留乘法规则以兼容早期模型，但不将其视为自然定律。
 
@@ -76,6 +77,7 @@ python -m unittest discover -s tests -v
 - [模型决策日志](docs/governance/decision-log.md)
 - [限制与风险](docs/governance/limitations-and-risks.md)
 - [发布政策](docs/governance/release-policy.md)
+- [发布就绪清单](docs/governance/release-readiness.md)
 - [验证清单](docs/experiments/validation-checklist.md)
 - [贡献规范](CONTRIBUTING.md)
 - [版本记录](CHANGELOG.md)
