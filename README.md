@@ -8,7 +8,7 @@ USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构
 
 ## 当前状态
 
-- 当前研究文档阶段：0.5.0（模型可识别性审计开发分支，尚非正式发布）
+- 当前研究文档阶段：0.6.0（测量方案与局部秩审计开发分支，尚非正式发布）
 - 可执行模型与 Python 包：沿用 0.3.0 模型接口；本阶段不改变模型运行行为
 - 研究状态：概念与计算框架探索；尚无本项目自己的经验验证数据
 - 当前重点：测量操作化、理论比较、预注册规范、模型可识别性、数学审计与可复现性
@@ -64,6 +64,7 @@ python -m models.aggregation_analysis --out outputs/aggregation_comparison.csv -
 python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 120 --revision "$(git rev-parse HEAD)"
 python -m models.model_comparison --out outputs/model_comparison.csv --steps 120 --revision "$(git rev-parse HEAD)"
 python -m models.identifiability_audit --out outputs/identifiability_audit.json
+python -m models.measurement_scheme_audit --out outputs/measurement_scheme_audit.json
 python -m unittest discover -s tests -v
 ~~~
 
@@ -82,6 +83,7 @@ python -m unittest discover -s tests -v
 - [操作化与候选指标](docs/theory/operationalization.md)
 - [v0.4 操作化矩阵](docs/experiments/operationalization-matrix-v0.4.md)
 - [v0.5 可识别性与数学审计](docs/analysis/identifiability-audit-v0.5.md)
+- [v0.6 测量方案与局部秩审计](docs/analysis/measurement-scheme-audit-v0.6.md)
 - [v0.5 聚合结构比较](docs/analysis/aggregation-structure-comparison-v0.5.md)
 - [理论比较协议](docs/methodology/theory-comparison-protocol-v0.4.md)
 - [预注册模板](docs/methodology/preregistration-template-v0.4.md)

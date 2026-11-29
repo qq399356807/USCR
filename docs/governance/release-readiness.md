@@ -1,9 +1,13 @@
 # Release readiness register
 
-**Current target:** 0.5.0 development snapshot (mathematical identifiability audit; executable model lineage remains 0.3.0)  
+**Current target:** 0.6.0 development snapshot (measurement-scheme local-rank audit; executable model lineage remains 0.3.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v0.6 adds analytic local-Jacobian rank comparisons for composite-only and independently augmented observation schemes.
+- [x] v0.6 documents the branch-specific local behavior and nondifferentiability of minimum aggregation.
+- [x] Added deterministic tests and CI smoke checks; full dynamic observability, empirical validity, and practical identifiability remain unestablished.
 
 - [x] v0.5 algebraic audit demonstrates exact product-rule scale symmetry: distinct C/S/A triplets can produce the same scalar P.
 - [x] v0.5 documents the one-output/three-factor information limit under product, additive-mean, and minimum aggregation.
@@ -55,5 +59,6 @@ The development history is intentionally stacked:
 3. PR #3 builds on the v0.2 branch and introduces v0.3.
 4. PR #4 builds on the v0.3 branch and introduces v0.4 research-methodology documents.
 5. PR #5 builds on the v0.4 branch and introduces v0.5 identifiability and mathematical audit documents.
+6. PR #6 builds on the v0.5 branch and introduces v0.6 measurement-scheme local-rank analysis.
 
 The PRs remain open drafts. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.
