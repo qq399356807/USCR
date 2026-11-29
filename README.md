@@ -86,3 +86,12 @@ python -m unittest discover -s tests -v
 The sensitivity perturbation is a software diagnostic only; ±20% is not an empirically justified uncertainty interval. See [research protocol](docs/methodology/research-protocol.md) and [validation checklist](docs/experiments/validation-checklist.md).
 
 Nested model variants (state-only, state+capacity, state+structure, full model) can be compared descriptively with `python -m models.model_comparison --out outputs/model_comparison.csv`. This is not empirical model selection; see [comparison protocol](docs/experiments/model-comparison.md).
+
+## Project standards
+
+- [Model architecture](docs/architecture/model-architecture.md)
+- [Research protocol and governance](docs/methodology/research-protocol.md)
+- [Validation acceptance checklist](docs/experiments/validation-checklist.md)
+- [Nested model comparison](docs/experiments/model-comparison.md)
+- [Contribution standards](CONTRIBUTING.md)
+- [Version history](CHANGELOG.md)
