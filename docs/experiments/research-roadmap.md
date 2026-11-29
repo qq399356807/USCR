@@ -71,6 +71,17 @@ Deliverables:
 
 Gate: parameter ranges must be justified independently before scientific interpretation. Sensitivity rankings from the synthetic model do not establish estimability or real-world influence.
 
+## Stage 2D — Ontological comparison and bridge-principle audit
+**Status:** v0.8 comparison matrix and falsifiability audit completed; H1 remains an underdetermined philosophical hypothesis family.
+
+Deliverables:
+- comparison of H1 with physicalist emergence, micropsychism, cosmopsychism, panprotopsychism/Russellian monism, neutral monism, dual-aspect monism, dualism, and filter/transmission hypotheses;
+- explicit candidate bridge principles and their additional commitments;
+- claim-by-claim falsifiability status and minimum specification requirements;
+- updated manuscript, Chinese abstract, literature matrix, and search log.
+
+Gate: do not claim a novel or empirically testable ontology until the fundamental bearer/property, dependence relation, individualization account, causal role, discriminating predictions, and failure criteria are stated.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 

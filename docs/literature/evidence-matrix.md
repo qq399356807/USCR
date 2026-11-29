@@ -19,6 +19,9 @@ This is a small verified starting set, not a comprehensive systematic review. So
 | Rouleau & Cimino (2022), NeuroSci | Hypothesis / theoretical proposal | A modern transmissive brain-function model and proposed EM-related mechanisms | Does not establish that consciousness is transmitted from outside the brain; its mechanisms require independent testing |
 | Seth & Bayne (2022), Nature Reviews Neuroscience | Review | Comparative map of major consciousness theories | Clarifies the scope and empirical commitments of higher-order, global workspace, recurrent/predictive, and integrated-information approaches | Does not settle which theory is correct or test the USCR ontological proposal |
 | Dehaene & Changeux (2011), Neuron | Review / theory synthesis | Global neuronal workspace and conscious access | Describes proposed neural mechanisms and testable access-related predictions | Does not establish phenomenal consciousness as identical to report or access |
+| Mørch (2024), Cambridge Elements in Philosophy of Mind | Scholarly book-length review | Comparison of physicalism, dualism, idealism, panpsychism, and dual-aspect/Russellian views | Provides a structured introduction to non-physicalist positions and arguments against/for physicalism | Does not establish any metaphysical position empirically |
+| Alter & Pereboom (2023), Stanford Encyclopedia of Philosophy | Scholarly reference entry | Russellian monism and its variants | Clarifies structuralism about physics, quiddities, and panpsychist/panprotopsychist variants | Does not empirically establish a Russellian ontology |
+| Stubenberg & Wishon (2023), Stanford Encyclopedia of Philosophy | Scholarly reference entry | Neutral monism and its variants | Clarifies neutrality, basic entities, and relations to mental and physical domains | Does not establish that USCR's proposed basis is neutral or that neutral monism is true |
 | Tononi (2004), BMC Neuroscience | Theory article | Original integrated-information account | Provides the foundational theoretical proposal and its stated implications | Does not empirically establish the theory or the USCR universe-level hypothesis |
 | Heinrich et al. (2025), Current Opinion in Systems Biology | Methods review | Structural versus practical identifiability in dynamical models | Clarifies why model structure and available data impose distinct limits on parameter inference | Does not establish identifiability of the USCR model |
 | Villaverde (2025), Bulletin of Mathematical Biology | Methods paper | Observability-rank methods and experimental information | Explains how observation maps, known inputs, and rank conditions inform local identifiability | Does not validate any USCR construct or indicator |
@@ -26,25 +29,28 @@ This is a small verified starting set, not a comprehensive systematic review. So
 
 ## Verified bibliography
 
-1. Chalmers, D. J. (1995). Facing up to the problem of consciousness. *Journal of Consciousness Studies, 2*(3), 200–219.
-2. Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature, 642*, 133–142. https://doi.org/10.1038/s41586-025-08888-1
-3. Corcoran, A. W., Haun, A. M., Dorman, R., Tononi, G., Friston, K. J., Pennartz, C. M. A., & INTREPID Consortium. (2026). Integrated information and predictive processing theories of consciousness: An adversarial collaborative review. *Neuroscience & Biobehavioral Reviews, 187*, 106742. https://doi.org/10.1016/j.neubiorev.2026.106742
-4. Dehaene, S., & Changeux, J.-P. (2011). Experimental and theoretical approaches to conscious processing. *Neuron, 70*(2), 200–227. https://doi.org/10.1016/j.neuron.2011.03.018
-5. Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
-6. Hawkins, S. L. (2011). William James, Gustav Fechner, and Early Psychophysics. *Frontiers in Physiology, 2*, 68. https://doi.org/10.3389/fphys.2011.00068
-7. Heinrich, M., Rosenblatt, M., Wieland, F. G., Stigter, H., & Timmer, J. (2025). On structural and practical identifiability: Current status and update of results. *Current Opinion in Systems Biology, 41*, 100546. https://doi.org/10.1016/j.coisb.2025.100546
-8. Jimenez, M., Prieto, A., Hinojosa, J. A., & Montoro, P. R. (2025). Consciousness Under the Spotlight: The Problem of Measuring Subjective Experience. *Wiley Interdisciplinary Reviews: Cognitive Science, 16*(1), e1697. https://doi.org/10.1002/wcs.1697
-9. Kirkeby-Hinrup, A., Stephens, A., Balogh Sjöstrand, A., & Overgaard, M. (2025). Methodological issues in consciousness research: theory comparison, the role of empirical evidence, and a replication crisis. *Frontiers in Psychology, 16*, 1633907. https://doi.org/10.3389/fpsyg.2025.1633907
-10. Kronemer, S. I., Bandettini, P. A., & Gonzalez-Castillo, J. (2025). Sleuthing subjectivity: a review of covert measures of consciousness. *Nature Reviews Neuroscience, 26*, 476–496. https://doi.org/10.1038/s41583-025-00934-1
-11. Lamme, V. A. F. (2006). Towards a true neural stance on consciousness. *Trends in Cognitive Sciences, 10*(11), 494–501. https://doi.org/10.1016/j.tics.2006.09.001
-12. Mudrik, L., Boly, M., Dehaene, S., Fleming, S. M., Lamme, V., Seth, A., & Melloni, L. (2025). Unpacking the complexities of consciousness: Theories and reflections. *Neuroscience & Biobehavioral Reviews, 170*, 106053. https://doi.org/10.1016/j.neubiorev.2025.106053
-13. Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4), 435–450. https://doi.org/10.2307/2183914
-14. Rouleau, N., & Cimino, N. (2022). A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness. *NeuroSci, 3*(3), 440–456. https://doi.org/10.3390/neurosci3030032
-15. Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
-16. Shani, I. (2015). Cosmopsychism: A Holistic Approach to the Metaphysics of Experience. *Philosophical Papers, 44*(3), 389–437. https://doi.org/10.1080/05568641.2015.1106709
-17. Simpson, M. J., & Baker, R. E. (2026). Parameter identifiability, parameter estimation, and model prediction for differential equation models. *SIAM Review, 68*(1), 153–171. https://doi.org/10.1137/24M1667968
-18. Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience, 5*, 42. https://doi.org/10.1186/1471-2202-5-42
-19. Villaverde, A. F. (2025). Employing observability rank conditions for taking into account experimental information a priori. *Bulletin of Mathematical Biology, 87*, 39. https://doi.org/10.1007/s11538-025-01415-3
+1. Alter, T., & Pereboom, D. (2023). Russellian Monism. In *The Stanford Encyclopedia of Philosophy* (Fall 2023 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/fall2023/entries/russellian-monism/
+2. Chalmers, D. J. (1995). Facing up to the problem of consciousness. *Journal of Consciousness Studies, 2*(3), 200–219.
+3. Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature, 642*, 133–142. https://doi.org/10.1038/s41586-025-08888-1
+4. Corcoran, A. W., Haun, A. M., Dorman, R., Tononi, G., Friston, K. J., Pennartz, C. M. A., & INTREPID Consortium. (2026). Integrated information and predictive processing theories of consciousness: An adversarial collaborative review. *Neuroscience & Biobehavioral Reviews, 187*, 106742. https://doi.org/10.1016/j.neubiorev.2026.106742
+5. Dehaene, S., & Changeux, J.-P. (2011). Experimental and theoretical approaches to conscious processing. *Neuron, 70*(2), 200–227. https://doi.org/10.1016/j.neuron.2011.03.018
+6. Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
+7. Hawkins, S. L. (2011). William James, Gustav Fechner, and Early Psychophysics. *Frontiers in Physiology, 2*, 68. https://doi.org/10.3389/fphys.2011.00068
+8. Heinrich, M., Rosenblatt, M., Wieland, F. G., Stigter, H., & Timmer, J. (2025). On structural and practical identifiability: Current status and update of results. *Current Opinion in Systems Biology, 41*, 100546. https://doi.org/10.1016/j.coisb.2025.100546
+9. Jimenez, M., Prieto, A., Hinojosa, J. A., & Montoro, P. R. (2025). Consciousness Under the Spotlight: The Problem of Measuring Subjective Experience. *Wiley Interdisciplinary Reviews: Cognitive Science, 16*(1), e1697. https://doi.org/10.1002/wcs.1697
+10. Kirkeby-Hinrup, A., Stephens, A., Balogh Sjöstrand, A., & Overgaard, M. (2025). Methodological issues in consciousness research: theory comparison, the role of empirical evidence, and a replication crisis. *Frontiers in Psychology, 16*, 1633907. https://doi.org/10.3389/fpsyg.2025.1633907
+11. Kronemer, S. I., Bandettini, P. A., & Gonzalez-Castillo, J. (2025). Sleuthing subjectivity: a review of covert measures of consciousness. *Nature Reviews Neuroscience, 26*, 476–496. https://doi.org/10.1038/s41583-025-00934-1
+12. Lamme, V. A. F. (2006). Towards a true neural stance on consciousness. *Trends in Cognitive Sciences, 10*(11), 494–501. https://doi.org/10.1016/j.tics.2006.09.001
+13. Mørch, H. H. (2024). *Non-physicalist Theories of Consciousness*. Cambridge Elements in Philosophy of Mind. https://doi.org/10.1017/9781009317344
+14. Mudrik, L., Boly, M., Dehaene, S., Fleming, S. M., Lamme, V., Seth, A., & Melloni, L. (2025). Unpacking the complexities of consciousness: Theories and reflections. *Neuroscience & Biobehavioral Reviews, 170*, 106053. https://doi.org/10.1016/j.neubiorev.2025.106053
+15. Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4), 435–450. https://doi.org/10.2307/2183914
+16. Rouleau, N., & Cimino, N. (2022). A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness. *NeuroSci, 3*(3), 440–456. https://doi.org/10.3390/neurosci3030032
+17. Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
+18. Shani, I. (2015). Cosmopsychism: A Holistic Approach to the Metaphysics of Experience. *Philosophical Papers, 44*(3), 389–437. https://doi.org/10.1080/05568641.2015.1106709
+19. Simpson, M. J., & Baker, R. E. (2026). Parameter identifiability, parameter estimation, and model prediction for differential equation models. *SIAM Review, 68*(1), 153–171. https://doi.org/10.1137/24M1667968
+20. Stubenberg, L., & Wishon, D. (2023). Neutral Monism. In *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/win2023/entries/neutral-monism/
+21. Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience, 5*, 42. https://doi.org/10.1186/1471-2202-5-42
+22. Villaverde, A. F. (2025). Employing observability rank conditions for taking into account experimental information a priori. *Bulletin of Mathematical Biology, 87*, 39. https://doi.org/10.1007/s11538-025-01415-3
 
 ## Evidence status
 

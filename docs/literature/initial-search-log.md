@@ -12,6 +12,8 @@
 5. How do recent adversarial collaborations and methodological critiques improve theory comparison?
 6. How should structural identifiability, practical identifiability, and observability be assessed before fitting latent-state models?
 7. How does the observation scheme constrain which latent factors can be distinguished?
+8. How do Russellian monism, neutral monism, cosmopsychism, panprotopsychism, dual-aspect monism, and physicalist emergence differ in their fundamental commitments?
+9. What additional bridge principles are required to move from a universe-level basis claim to a theory of individual subject formation?
 
 ## Search strings used
 
@@ -32,6 +34,17 @@
 - "Parameter identifiability, parameter estimation, and model prediction for differential equation models" (Simpson & Baker, 2026)
 - "Unpacking the complexities of consciousness: Theories and reflections"
 - "Methodological issues in consciousness research: theory comparison, the role of empirical evidence, and a replication crisis"
+
+## Additional metaphysical taxonomy screening (v0.8)
+
+A targeted search compared the ontology and dependence claims of Russellian monism, neutral monism, cosmopsychism, panpsychism/panprotopsychism, dual-aspect monism, and non-physicalist theories. The following publisher or stable reference sources were added:
+
+- Mørch (2024), *Non-physicalist Theories of Consciousness*, Cambridge Elements in Philosophy of Mind, DOI 10.1017/9781009317344.
+- Alter & Pereboom (2023), “Russellian Monism,” *Stanford Encyclopedia of Philosophy*, Fall 2023 archive.
+- Stubenberg & Wishon (2023), “Neutral Monism,” *Stanford Encyclopedia of Philosophy*, Winter 2023 archive.
+- Goff, Seager & Allen-Hermanson, “Panpsychism,” *Stanford Encyclopedia of Philosophy*, Summer 2026 archive (entry's substantive revision is dated 2022; cite the stable 2026 archive for the consulted edition).
+
+The screening shows that the present H1 wording overlaps with several existing metaphysical families and does not yet specify a distinctive bridge principle. The comparison is conceptual, not empirical.
 
 ## Additional methodological screening (v0.5–v0.7)
 
@@ -62,4 +75,4 @@ Excluded or not yet screened:
 
 ## Limitations of this search
 
-This search is a small foundation for a conceptual draft and v0.4–v0.7 methodology and mathematical-audit updates, not a complete field review. It does not establish prevalence of positions in the literature, rank theories by consensus, or show that the cited work supports the USCR ontological proposal. A formal submission requires broader database searches, documented screening criteria, and a balanced review of supportive, critical, and null findings.
+This search is a small foundation for a conceptual draft and v0.4–v0.8 methodology, mathematical-audit, and metaphysical-comparison updates, not a complete field review. It does not establish prevalence of positions in the literature, rank theories by consensus, or show that the cited work supports the USCR ontological proposal. A formal submission requires broader database searches, documented screening criteria, and a balanced review of supportive, critical, and null findings.

@@ -8,7 +8,7 @@ USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构
 
 ## 当前状态
 
-- 当前研究文档阶段：0.7.0（参数敏感性筛查开发分支，尚非正式发布）
+- 当前研究文档阶段：0.8.0（本体论比较与桥接原则审计开发分支，尚非正式发布）
 - 可执行模型与 Python 包：沿用 0.3.0 模型接口；本阶段不改变模型运行行为
 - 研究状态：概念与计算框架探索；尚无本项目自己的经验验证数据
 - 当前重点：测量操作化、理论比较、预注册规范、模型可识别性、数学审计与可复现性
@@ -86,6 +86,8 @@ python -m unittest discover -s tests -v
 - [v0.5 可识别性与数学审计](docs/analysis/identifiability-audit-v0.5.md)
 - [v0.6 测量方案与局部秩审计](docs/analysis/measurement-scheme-audit-v0.6.md)
 - [v0.7 随机化参数敏感性筛查](docs/analysis/global-sensitivity-screen-v0.7.md)
+- [v0.8 本体论比较矩阵](docs/theory/ontological-comparison-matrix-v0.8.md)
+- [v0.8 桥接原则与可证伪性审计](docs/theory/bridge-principle-audit-v0.8.md)
 - [v0.5 聚合结构比较](docs/analysis/aggregation-structure-comparison-v0.5.md)
 - [理论比较协议](docs/methodology/theory-comparison-protocol-v0.4.md)
 - [预注册模板](docs/methodology/preregistration-template-v0.4.md)
