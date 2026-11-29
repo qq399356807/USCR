@@ -127,7 +127,7 @@ If no discriminating prediction can be formulated, the universe-level proposal s
 
 This framework is conceptual and preliminary. It does not establish that consciousness is fundamental, that the universe is a subject, that the brain is a passive receiver, or that consciousness persists after biological death. The companion simulator is not a consciousness detector, clinical instrument, validated psychological model, or empirical test of the ontological proposal.
 
-The literature cited here is a starting set, not a comprehensive systematic review. The philosophical taxonomy clarifies possible positions; it does not provide empirical evidence for any one of them. The empirical comparison of selected neural theories illustrates rigorous theory testing but does not settle all theories of consciousness.
+The literature cited here is a starting set, not a comprehensive systematic or completed scoping review. A scoping-review protocol and extraction/screening templates have been prepared, but full database searches, deduplication, independent two-reviewer screening, and extraction have not been completed. If the review is executed, reporting should follow PRISMA-ScR and PRISMA-S guidance (Tricco et al., 2018; Rethlefsen et al., 2021). The philosophical taxonomy clarifies possible positions; it does not provide empirical evidence for any one of them. The empirical comparison of selected neural theories illustrates rigorous theory testing but does not settle all theories of consciousness.
 
 ## 9. Conclusion
 
@@ -167,6 +167,8 @@ Mudrik, L., Boly, M., Dehaene, S., Fleming, S. M., Lamme, V., Seth, A., & Mellon
 
 Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4), 435–450. https://doi.org/10.2307/2183914
 
+Rethlefsen, M. L., Kirtley, S., Waffenschmidt, S., et al. (2021). PRISMA-S: An extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews. *Systematic Reviews, 10*, 39. https://doi.org/10.1186/s13643-020-01542-z
+
 Rouleau, N., & Cimino, N. (2022). A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness. *NeuroSci, 3*(3), 440–456. https://doi.org/10.3390/neurosci3030032
 
 Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
@@ -178,5 +180,7 @@ Simpson, M. J., & Baker, R. E. (2026). Parameter identifiability, parameter esti
 Stubenberg, L., & Wishon, D. (2023). Neutral Monism. In *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/win2023/entries/neutral-monism/
 
 Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience, 5*, 42. https://doi.org/10.1186/1471-2202-5-42
+
+Tricco, A. C., Lillie, E., Zarin, W., et al. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. *Annals of Internal Medicine, 169*(7), 467–473. https://doi.org/10.7326/M18-0850
 
 Villaverde, A. F. (2025). Employing observability rank conditions for taking into account experimental information a priori. *Bulletin of Mathematical Biology, 87*, 39. https://doi.org/10.1007/s11538-025-01415-3
