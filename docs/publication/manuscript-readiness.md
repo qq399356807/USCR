@@ -1,6 +1,6 @@
 # Conceptual manuscript readiness checklist
 
-**Current manuscript:** [A layered hypothesis of consciousness and system-dependent expression](conceptual-framework-manuscript.md)  
+**Current manuscript:** [A layered research framework for consciousness: separating ontology, function, and phenomenal experience](conceptual-framework-manuscript.md)  
 **Status:** internal conceptual draft; not ready for journal submission.
 
 ## Completed editorial work
@@ -36,7 +36,7 @@
 
 ## Publication positioning
 
-The defensible current positioning is a **conceptual hypothesis proposal and research framework**, not an empirical neuroscience article and not a validated theory of consciousness. The paper should invite critical analysis and specify what would be needed to make the central ontological claim empirically discriminating.
+The defensible current positioning is a **conceptual framework and research agenda**, not an empirical neuroscience article, a distinct new ontology, or a validated theory of consciousness. The paper should invite critical analysis and specify what would be needed to make the central ontological claim empirically discriminating.
 
 ## Non-negotiable scientific boundary
 
