@@ -54,7 +54,7 @@ These claims are logically separable. Evidence for a functional effect under H4 
 
 ## 4. Relation to competing explanations
 
-Physicalist emergence holds that experience arises when non-conscious physical systems reach the relevant organization or dynamics. Panpsychism and panprotopsychism locate mental or proto-mental properties at a fundamental level, while cosmopsychism gives priority to a universe-level whole. Dualist and neutral-monist accounts offer further alternatives.
+Physicalist emergence holds that experience arises when non-conscious physical systems reach the relevant organization or dynamics. Panpsychism and panprotopsychism locate mental or proto-mental properties at a fundamental level, while cosmopsychism gives priority to a universe-level whole. Dualist and neutral-monist accounts offer further alternatives. Transmission/filter accounts add a separate mechanistic claim: a local system may constrain or transmit a more fundamental property rather than fully generate it. Historical discussions and modern proposals exist, but they do not constitute established evidence for such a mechanism.
 
 At the mechanistic level, global neuronal workspace, integrated information, recurrent processing, higher-order, and predictive-processing frameworks address different aspects of conscious processing and its neural or computational implementation. Seth and Bayne (2022) review these major families and emphasize that their explanatory targets and empirical commitments differ. GNWT, IIT, and recurrent-processing approaches also have distinct foundational formulations (Dehaene & Changeux, 2011; Tononi, 2004; Lamme, 2006). They should not be collapsed into one competing model.
 
@@ -127,6 +127,8 @@ Dehaene, S., & Changeux, J.-P. (2011). Experimental and theoretical approaches t
 
 Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
 
+Hawkins, S. L. (2011). William James, Gustav Fechner, and Early Psychophysics. *Frontiers in Physiology, 2*, 68. https://doi.org/10.3389/fphys.2011.00068
+
 Jimenez, M., Prieto, A., Hinojosa, J. A., & Montoro, P. R. (2025). Consciousness Under the Spotlight: The Problem of Measuring Subjective Experience. *Wiley Interdisciplinary Reviews: Cognitive Science, 16*(1), e1697. https://doi.org/10.1002/wcs.1697
 
 Kronemer, S. I., Bandettini, P. A., & Gonzalez-Castillo, J. (2025). Sleuthing subjectivity: a review of covert measures of consciousness. *Nature Reviews Neuroscience, 26*, 476–496. https://doi.org/10.1038/s41583-025-00934-1
@@ -134,6 +136,8 @@ Kronemer, S. I., Bandettini, P. A., & Gonzalez-Castillo, J. (2025). Sleuthing su
 Lamme, V. A. F. (2006). Towards a true neural stance on consciousness. *Trends in Cognitive Sciences, 10*(11), 494–501. https://doi.org/10.1016/j.tics.2006.09.001
 
 Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4), 435–450. https://doi.org/10.2307/2183914
+
+Rouleau, N., & Cimino, N. (2022). A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness. *NeuroSci, 3*(3), 440–456. https://doi.org/10.3390/neurosci3030032
 
 Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
 
