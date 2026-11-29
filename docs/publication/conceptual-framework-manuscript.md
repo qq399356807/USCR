@@ -34,7 +34,7 @@ Accordingly, this paper uses **functional proxy** for observable performance, be
 
 The claim that consciousness-related properties are fundamental can take different forms. Micropsychist views locate mental or experiential properties at the micro-level; cosmopsychist views give explanatory priority to the universe-level whole; panprotopsychist views posit proto-phenomenal properties rather than experience itself. These positions face different explanatory problems, including the combination problem and the question of how individual subjects relate to a more fundamental level (Goff et al., 2026).
 
-The proposal here does not yet choose among these options. It does not assert that every object is a subject, that fundamental particles have human-like experience, or that the universe forms one unified subject. Those are distinct claims and would require separate arguments.
+The proposal here does not yet choose among these options. It does not assert that every object is a subject, that fundamental particles have human-like experience, or that the universe forms one unified subject. Those are distinct claims and would require separate arguments. Shani (2015) offers one developed holistic cosmopsychist proposal, but a philosophical articulation of this kind is not empirical evidence for the view.
 
 ## 3. The layered proposal
 
