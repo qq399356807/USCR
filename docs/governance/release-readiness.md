@@ -5,6 +5,11 @@
 
 ## Completed in the development branch
 
+- [x] v0.7 latest-head CI passed on `8099c266e4ce37f539cf22fa088cdd8ba6e985c8` across Python 3.10, 3.11, and 3.12, including all unit tests, package builds, installed-wheel smoke checks, and the randomized sensitivity-screen output checks. Run: https://github.com/qq399356807/USCR/actions/runs/46241531421
+- [x] v0.6 latest-head CI passed on `935c1c1878805d16ae90de4d6cf00db67db4f827` across Python 3.10, 3.11, and 3.12, including the local-rank audit. Run: https://github.com/qq399356807/USCR/actions/runs/46241424367
+- [x] v0.5 latest-head CI passed on `d9bf49505ebdd4904041b1a937a9eed68f93c759` across Python 3.10, 3.11, and 3.12, including the identifiability audit. Run: https://github.com/qq399356807/USCR/actions/runs/46241308058
+- [x] Checked all 36 relative Markdown links in the v0.7 README against the repository tree; no missing targets were found.
+
 - [x] v0.7 adds seeded randomized one-factor-at-a-time parameter-space trajectories and elementary-effect summaries for four synthetic scenarios.
 - [x] Added deterministic tests and CI smoke checks; the ±20% region remains illustrative and does not quantify empirical uncertainty or parameter identifiability.
 
