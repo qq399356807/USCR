@@ -17,6 +17,8 @@ PARAMETERS = (
 SCENARIOS = ("balanced", "acute_threat", "chronic_threat", "recovery_after_chronic")
 
 def analyze(steps=120, seed=20261129, relative_change=0.2):
+    if steps < 1:
+        raise ValueError("steps must be positive")
     if not 0 < relative_change < 1:
         raise ValueError("relative_change must be between 0 and 1")
     baseline = Parameters()
