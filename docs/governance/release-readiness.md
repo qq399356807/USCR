@@ -1,9 +1,13 @@
 # Release readiness register
 
-**Current target:** 0.7.0 development snapshot (randomized parameter-sensitivity screen; executable model lineage remains 0.3.0)  
+**Current target:** 0.8.0 development snapshot (ontological comparison and bridge-principle audit; executable model lineage remains 0.3.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v0.8 compares H1 with major metaphysical families and explicitly avoids claiming theoretical novelty.
+- [x] v0.8 specifies the missing bridge-principle commitments between a universe-level basis and individual expression, with a claim-by-claim falsifiability status.
+- [x] Updated the conceptual manuscript, Chinese abstract, evidence matrix, and literature search log with verified philosophical sources.
 
 - [x] Integrated v0.5–v0.7 mathematical audits into the conceptual manuscript and Chinese abstract, with explicit boundaries on local rank, latent-factor identification, and synthetic sensitivity.
 - [x] Expanded the evidence matrix and search log with three publisher-verified identifiability/observability methods references.
@@ -73,5 +77,6 @@ The development history is intentionally stacked:
 5. PR #5 builds on the v0.4 branch and introduces v0.5 identifiability and mathematical audit documents.
 6. PR #6 builds on the v0.5 branch and introduces v0.6 measurement-scheme local-rank analysis.
 7. PR #7 builds on the v0.6 branch and introduces v0.7 randomized parameter-sensitivity screening.
+8. PR #8 builds on the v0.7 branch and introduces v0.8 ontology comparison and bridge-principle analysis.
 
 The PRs remain open drafts. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.
