@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.0 — development (human authorship and submission workbook; no model/API change)
+
+- Added a blank human-authorship workbook to support independent argument ownership, source verification, software reproduction, AI disclosure, and author declarations.
+- Explicitly states that the workbook is not an AI-generated manuscript and that human authors must supply the intellectual decisions and final wording.
+- Added venue-specific stop conditions, including the Taylor & Francis prohibition on AI-generated first drafts.
+
 ## 1.7.0 — development (corrective Taylor & Francis AI-policy review; no model/API change)
 
 - Corrected the venue ranking after checking Taylor & Francis detailed Author Services guidance, which prohibits generative AI from creating a first draft or sections of a manuscript.
