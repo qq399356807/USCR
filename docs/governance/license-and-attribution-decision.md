@@ -18,15 +18,7 @@ The maintainer explicitly confirmed on 2026-11-29 that repository code, prose, f
 
 The maintainer has confirmed the repository-wide rights/provenance statement above. Retain the underlying source records and permissions where applicable. This confirmation has not been independently audited.
 
-Before adding `LICENSE` or a copyright notice, the responsible rights holder must verify:
-
-- all code was written by the named author or is otherwise properly assigned/licensed;
-- all prose, diagrams, figures, tables, and other repository materials are original or have documented reuse permissions;
-- no third-party code, copied text, data, or assets have been included without compatible permission and required notices;
-- any contributions from other people have been identified and their rights/permissions resolved;
-- the author has authority to grant the selected MIT permissions for the covered material.
-
-The Python runtime dependencies are currently empty, but this does not establish that every repository file is free of third-party material.
+The maintainer has represented that the repository materials are original or properly authorized for use, modification, and redistribution. The completed declaration records that representation. This has not been independently audited. Before release, preserve available source records and ensure any third-party materials retain their required attribution, notices, and license conditions. The Python runtime dependencies being empty does not by itself establish that every repository file is free of third-party material.
 
 ## 3. Formalization steps after verification
 
@@ -36,7 +28,7 @@ The Python runtime dependencies are currently empty, but this does not establish
 4. Re-run CI and review the exact release commit.
 5. Obtain explicit approval before creating a public GitHub Release or publishing a package.
 
-No one should sign on the author's behalf. The signature field in the confirmation document must remain blank until the author personally signs.
+No one should sign on the author's behalf. The public repository contains only the blank declaration template; the completed copy received from the author is retained outside the public repository to avoid publishing a personal signature.
 
 ## 4. Citation and publication boundary
 
