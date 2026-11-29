@@ -5,6 +5,12 @@
 
 ## Completed in the development branch
 
+- [x] v1.0 latest-head CI passed on `9fd9a900c5b70197008fc78c751c284b6271ca89` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46242394070
+- [x] v0.9 latest-head CI passed on `61c7635bb5760b9ea507fc088ae8cf0eeb2bfb89` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46242182657
+- [x] v0.8 latest-head CI passed on `bc7f46ea970159c8d338c9b76c3cff645d75de9a` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46242049188
+- [x] Checked all 43 relative Markdown links in the v1.0 README against the repository tree; no missing targets were found.
+- [x] Reframed the manuscript title, article type, and abstract as a conceptual framework/research agenda, and explicitly stated that the scoping review is not yet completed.
+
 - [x] v1.0 internal critical review identifies the remaining conceptual, empirical, and literature-review blockers.
 - [x] v1.0 journal-neutral submission checklist covers scientific, methods, ethics, rights, authorship, software, and authorization requirements.
 - [x] Manuscript positioning recommendation: conceptual framework/research agenda, not a validated theory. External peer review remains pending.
