@@ -1,0 +1,130 @@
+# A layered hypothesis of consciousness and system-dependent expression
+
+**Manuscript type:** conceptual hypothesis paper  
+**Status:** internal working draft; not submitted or peer reviewed  
+**Author metadata:** intentionally left for the responsible author(s) to complete.
+
+## Abstract
+
+This paper develops a layered hypothesis about the relation between consciousness, foundational reality, and organized physical systems. The proposal begins from the possibility that a consciousness-related aspect may belong to the universe's foundational description, while the distinctive forms of individual experience and function depend on the organization of local systems. The proposal is decomposed into separate claims about ontology, system-dependent realization, functional differentiation, state-dependent access, and multiple regulatory influences. This decomposition is intended to prevent a metaphysical thesis from being conflated with measurable behavioral or neural variables.
+
+The paper distinguishes this proposal from micropsychism, cosmopsychism, panprotopsychism, dualism, neutral monism, and physicalist emergence. It argues that the central universe-level claim is currently underdetermined: without a specified bridge principle and discriminating predictions, it should be treated as a philosophical hypothesis rather than an empirically established scientific theory. A companion computational model illustrates how momentary access, task-related capacity, and supporting structure might be represented as separate functional layers. The model uses synthetic scenarios and illustrative parameters; it does not measure phenomenal experience or test the universe-level thesis. The paper concludes with requirements for operationalization, adversarial comparison, falsifiability, and ethically responsible empirical research.
+
+**Keywords:** consciousness; phenomenal experience; cosmopsychism; panpsychism; emergence; functional organization; measurement; falsifiability
+
+## 1. Introduction
+
+Consciousness research spans at least two connected but distinct questions. The first concerns the nature of subjective experience: what, if anything, makes a physical or organized system a subject of experience. The second concerns the functional, behavioral, and neural processes associated with conscious access, report, discrimination, memory, and flexible control. Confusing these questions can make a functional measure appear to answer an ontological question that it was never designed to address.
+
+The proposal developed here begins with a metaphysical possibility: a consciousness-related aspect may be fundamental to the universe, while individual systems do not necessarily create that aspect from nothing. Instead, the organization of a local system may constrain how consciousness-related properties are expressed, differentiated, or made available to the system.
+
+This idea is not presented as a discovery. It is a hypothesis family requiring conceptual clarification and, where possible, discriminating empirical predictions. Its scientific value depends on whether it can be made more precise than existing alternatives and whether any proposed empirical consequences can be tested without changing the hypothesis after results are known.
+
+## 2. Conceptual distinctions
+
+### 2.1 Phenomenal experience and functional access
+
+Phenomenal consciousness refers to subjective experience: what it is like for a subject. Access consciousness concerns information being available for reasoning, report, decision, or flexible control. These notions are related but not interchangeable.
+
+Empirical measures commonly rely on subjective reports, objective task performance, or physiological and neural indicators. Each method has limitations. Reports may be affected by memory, language, introspective access, and response criteria; performance may reflect task sensitivity without fully capturing subjective experience. No single behavioral or physiological measure should be treated as a transparent readout of phenomenal experience (Jimenez et al., 2025; Kronemer et al., 2025).
+
+Accordingly, this paper uses **functional proxy** for observable performance, behavior, report, or physiological indicators. It reserves **phenomenal experience** for the first-person target that these proxies do not directly establish.
+
+### 2.2 A universe-level basis is not one single doctrine
+
+The claim that consciousness-related properties are fundamental can take different forms. Micropsychist views locate mental or experiential properties at the micro-level; cosmopsychist views give explanatory priority to the universe-level whole; panprotopsychist views posit proto-phenomenal properties rather than experience itself. These positions face different explanatory problems, including the combination problem and the question of how individual subjects relate to a more fundamental level (Goff et al., 2026).
+
+The proposal here does not yet choose among these options. It does not assert that every object is a subject, that fundamental particles have human-like experience, or that the universe forms one unified subject. Those are distinct claims and would require separate arguments.
+
+## 3. The layered proposal
+
+The framework separates five claims.
+
+**H1 — Universe-level ontological basis.** A consciousness-related or proto-phenomenal aspect may belong to foundational reality. This is currently a metaphysical proposal without an operational variable.
+
+**H2 — System-dependent manifestation.** Local system organization may constrain the form, range, stability, and accessibility of consciousness-related functions. Two interpretations must remain distinct: a causal enabling account, in which organization creates or enables experience, and a filter/realization account, in which a more fundamental property is expressed through local organization.
+
+**H3 — Functional differentiation.** Different organizations may support different functional profiles rather than one undifferentiated scalar. Any proposed dimensions must be operationalized and validated rather than assumed.
+
+**H4 — State-dependent access.** Current conditions may change which capacities are accessible or expressed, while longer-term capacities and supporting structures may change on different timescales.
+
+**H5 — Multiple regulators.** Threat and stress may be among the factors affecting functional expression, alongside curiosity, motivation, social support, learning, bodily state, and context. Fear is not proposed as the sole or universal driver.
+
+These claims are logically separable. Evidence for a functional effect under H4 would not by itself establish H1. A successful measure of system organization under H2 would not decide whether organization is causally generative or merely constraining.
+
+## 4. Relation to competing explanations
+
+Physicalist emergence holds that experience arises when non-conscious physical systems reach the relevant organization or dynamics. Panpsychism and panprotopsychism locate mental or proto-mental properties at a fundamental level, while cosmopsychism gives priority to a universe-level whole. Dualist and neutral-monist accounts offer further alternatives.
+
+At the mechanistic level, global neuronal workspace, integrated information, recurrent processing, higher-order, and predictive-processing frameworks address different aspects of conscious processing and its neural or computational implementation. They should not be collapsed into one competing model.
+
+A large preregistered adversarial collaboration directly compared selected predictions from global neuronal workspace theory and integrated information theory. It reported results that aligned with some predictions while challenging important claims of both frameworks (Cogitate Consortium et al., 2025). This demonstrates the value of specifying divergent predictions in advance; it does not establish a complete winner, and it does not test a universe-level metaphysical thesis.
+
+The present proposal must therefore be compared with alternatives at the same explanatory level. An ontological hypothesis cannot be declared superior merely because a functional simulator produces plausible trajectories.
+
+## 5. A functional model as a limited companion
+
+A companion software model represents three functional layers:
+
+1. **Momentary access:** a time-varying state affected by current threat, accumulated stress, curiosity, and social support.
+2. **Available capacity:** a slower-changing task-related reserve that can change under a simple learning rule.
+3. **Supporting structure:** a slower-changing normalized reserve that can change under illustrative damage and recovery terms.
+
+For each provisional functional dimension, the original implementation used a product rule:
+
+\[
+P_i(t)=C_i(t)S_i(t)A_i(t)
+\]
+
+The product form is a strong bottleneck assumption. The v0.3 implementation compares it with an additive average and a minimum-value rule. Because presentation feeds back into the learning rule, changing the aggregation rule can change later trajectories as well as immediate output.
+
+All coefficients are illustrative, all state values are normalized, and time is an abstract discrete step. The six dimensions—perception, memory, emotion, relation, self-model, and abstraction—are provisional. The simulator contains no empirical participant data and does not model phenomenal experience.
+
+The model's legitimate role is narrow: expose the consequences of selected functional assumptions, test software reproducibility, and identify structural sensitivity. It cannot confirm or refute H1.
+
+## 6. Requirements for empirical operationalization
+
+Any empirical extension must map each construct to observable indicators before data collection. Candidate indicators may include task-specific discrimination and visibility reports for perception; encoding, recall, and recognition for memory; affect reports and task-specific emotion regulation for emotion; reciprocal interaction for relation; metacognitive calibration for self-model; and transfer or relational reasoning for abstraction.
+
+These indicators are not interchangeable and may be affected by language, education, motor ability, attention, culture, and task familiarity. A valid measurement program must establish content validity, reliability, convergent and discriminant validity, measurement invariance, predictive validity, and replication.
+
+The proposed distinction between state, capacity, and structure also requires repeated observations. A transient change in task performance cannot identify whether access, capacity, or supporting structure changed. The relevant measures must be independently defined and temporally aligned.
+
+Any human-participant work should begin with low-risk observational or benign task-based designs, independent ethics review, informed consent, privacy safeguards, and adverse-event protections. This framework does not justify inducing severe fear or trauma.
+
+## 7. Falsifiability and the ontological bridge
+
+H1 is not currently a scientific hypothesis because it lacks a defined bridge principle and a prediction that differs from named alternatives. To become empirically discriminating, it must specify:
+
+1. exactly what is claimed to be fundamental;
+2. how that basis relates to local physical organization;
+3. an observable prediction more expected under the proposal than under competing accounts;
+4. a result that would count against the empirical version of the proposal.
+
+A residual that a current model fails to explain is not evidence for a cosmic basis. It may reflect measurement error, omitted variables, model misspecification, or a better alternative theory. Nor should an arbitrary "cosmic consciousness" scalar be inserted into the simulator: without an independent measurement rule and unique predictions, it would create false precision.
+
+If no discriminating prediction can be formulated, the universe-level proposal should remain a philosophical interpretation. That is not a dismissal of its philosophical interest; it is a boundary on what empirical claims can honestly be made.
+
+## 8. Limitations
+
+This framework is conceptual and preliminary. It does not establish that consciousness is fundamental, that the universe is a subject, that the brain is a passive receiver, or that consciousness persists after biological death. The companion simulator is not a consciousness detector, clinical instrument, validated psychological model, or empirical test of the ontological proposal.
+
+The literature cited here is a starting set, not a comprehensive systematic review. The philosophical taxonomy clarifies possible positions; it does not provide empirical evidence for any one of them. The empirical comparison of selected neural theories illustrates rigorous theory testing but does not settle all theories of consciousness.
+
+## 9. Conclusion
+
+A proposal linking a universe-level consciousness-related basis to system-dependent individual expression can be made more rigorous by separating its ontological, functional, and measurement claims. The most important next step is not to add more variables to the simulator, but to define the proposed ontology, specify the bridge between foundational reality and local systems, and identify predictions that differ from serious alternatives.
+
+Until that work is completed, the functional model should be understood as a transparent exploratory tool for studying selected proxy dynamics—not as evidence that the universe is conscious or that subjective experience has been measured.
+
+## References
+
+Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature, 642*, 133–142. https://doi.org/10.1038/s41586-025-08888-1
+
+Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
+
+Jimenez, M., Prieto, A., Hinojosa, J. A., & Montoro, P. R. (2025). Consciousness Under the Spotlight: The Problem of Measuring Subjective Experience. *Wiley Interdisciplinary Reviews: Cognitive Science, 16*(1), e1697. https://doi.org/10.1002/wcs.1697
+
+Kronemer, S. I., Bandettini, P. A., & Gonzalez-Castillo, J. (2025). Sleuthing subjectivity: a review of covert measures of consciousness. *Nature Reviews Neuroscience, 26*, 476–496. https://doi.org/10.1038/s41583-025-00934-1
+
+Shani, I. (2015). Cosmopsychism: A Holistic Approach to the Metaphysics of Experience. *Philosophical Papers, 44*(3), 389–437. https://doi.org/10.1080/05568641.2015.1106709
