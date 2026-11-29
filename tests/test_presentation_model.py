@@ -19,6 +19,12 @@ class PresentationModelTests(unittest.TestCase):
         self.assertIn("final_access_mean", summaries[0])
         self.assertTrue(0 <= rows[0]["access_perception"] <= 1)
 
+    def test_access_is_independent_of_aggregation_rule(self):
+        product = run_trajectory("chronic_threat", 20, 5, aggregation="product")
+        additive = run_trajectory("chronic_threat", 20, 5, aggregation="additive")
+        for left, right in zip(product, additive):
+            self.assertEqual(left["access"], right["access"])
+
     def test_reproducibility(self):
         self.assertEqual(run_trajectory("chronic_threat", 30, 123),
                          run_trajectory("chronic_threat", 30, 123))
