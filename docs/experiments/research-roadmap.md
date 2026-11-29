@@ -33,6 +33,7 @@ Deliverables:
 - explicit mapping from observations to constructs and C/S/A/P model layers;
 - measurement-quality, reliability, validity, and invariance requirements;
 - preregistration template with nulls, alternatives, effect thresholds, and failure criteria;
+- worked visual-discrimination example demonstrating an intentionally incomplete C/A mapping when S cannot be independently measured;
 - theory-comparison protocol separating functional, neural, phenomenological, and ontological claims.
 
 Gate: each primary construct has a justified measure, documented measurement-error model, independent reliability/validity evidence, and a preregistered mapping. The v0.4 documents are design scaffolds, not evidence that this gate has been passed.
