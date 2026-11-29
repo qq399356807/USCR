@@ -82,6 +82,7 @@ python -m unittest discover -s tests -v
 - [v0.4 操作化矩阵](docs/experiments/operationalization-matrix-v0.4.md)
 - [理论比较协议](docs/methodology/theory-comparison-protocol-v0.4.md)
 - [预注册模板](docs/methodology/preregistration-template-v0.4.md)
+- [感知任务操作化示例](docs/methodology/worked-example-perception.md)
 - [研究路线与阶段门槛](docs/experiments/research-roadmap.md)
 - [文献综述方法](docs/literature/review-methodology.md)
 - [初始文献检索记录](docs/literature/initial-search-log.md)
