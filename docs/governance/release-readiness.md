@@ -1,9 +1,11 @@
 # Release readiness register
 
-**Current target:** 1.6.0 development snapshot (journal venue-fit ranking; executable model version 0.4.0)  
+**Current target:** 1.7.0 development snapshot (corrective venue-policy review; executable model version 0.4.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v1.7 corrects the Taylor & Francis policy interpretation: the current AI-drafted manuscript is not eligible as-is for Philosophical Psychology; human first-drafting/re-authorship is required.
 
 - [x] v1.6 ranks conditional journal venues and rechecks current publisher AI policies; no journal is selected and human re-authorship remains mandatory.
 
