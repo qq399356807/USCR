@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "USCR — Universal Structure & Consciousness Research"
+type: software
+authors:
+  - family-names: Bai
+    given-names: Yunpeng
+    affiliation: Independent Researcher
+    email: qq399356807@aliyun.com
+version: 0.4.0
+license: MIT
+repository-code: "https://github.com/qq399356807/USCR"
+url: "https://github.com/qq399356807/USCR"
+keywords:
+  - exploratory model
+  - functional presentation
+  - consciousness research
