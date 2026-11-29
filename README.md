@@ -74,6 +74,7 @@ python -m unittest discover -s tests -v
 - [论文投稿准备清单](docs/publication/manuscript-readiness.md)
 - [宇宙层级假说的可检验性与反证规则](docs/falsification/universe-level-hypothesis.md)
 - [术语定义](docs/theory/definitions.md)
+- [理论到模型的桥接图](docs/theory/theory-to-model-bridge.md)
 - [核心假说与边界](docs/theory/core-hypotheses.md)
 - [竞争性解释](docs/theory/competing-models.md)
 - [操作化与候选指标](docs/theory/operationalization.md)
