@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.5.0 — development (v0.4.0 access output; no equation change)
+
+- Added dimension-level access A to trajectory results, time-series CSV, summary JSON, and sensitivity/aggregation analysis outputs.
+- Bumped the Python package and model version from 0.3.0 to 0.4.0 for the additive output-schema change.
+- Added boundedness and output-schema tests; documented that access is still a transient model calculation and not an empirically validated measure.
+- Preserved the v1.3 audit as the historical description of v0.3.0 outputs and added a v1.5 audit for v0.4.0.
+
 ## 1.4.0 — development (release blocker audit; no model/API change)
 
 - Added a release blocker audit separating reproducible software release requirements from scientific manuscript publication requirements.

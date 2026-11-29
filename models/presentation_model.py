@@ -15,7 +15,7 @@ from typing import Dict
 
 DIMENSIONS = ("perception", "memory", "emotion", "relation", "self_model", "abstraction")
 AGGREGATION_RULES = ("product", "additive", "minimum")
-MODEL_VERSION = "0.3.0"
+MODEL_VERSION = "0.4.0"
 
 
 def clamp(x, lo=0.0, hi=1.0):
@@ -111,6 +111,7 @@ def step(state, env, t, params=Parameters(), aggregation="product"):
     state.stress = clamp(params.stress_memory * state.stress +
                          (1.0 - params.stress_memory) * threat)
     presentation = {}
+    accessibility = {}
     for index, d in enumerate(DIMENSIONS):
         sensitivity = params.threat_sensitivity * (0.82 + 0.09 * index)
         social_weight = 1.0 if d in ("emotion", "relation", "self_model") else 0.65
@@ -118,6 +119,7 @@ def step(state, env, t, params=Parameters(), aggregation="product"):
                  + params.curiosity_gain * curiosity * (0.85 + 0.04 * index)
                  + params.social_gain * support * social_weight)
         access = sigmoid(drive)
+        accessibility[d] = access
         value = aggregate_presentation(
             state.capacity[d], state.integrity[d], access, aggregation
         )
@@ -131,8 +133,8 @@ def step(state, env, t, params=Parameters(), aggregation="product"):
         state.integrity[d] = clamp(state.integrity[d] - damage + recovery)
     return {
         "time": t, "threat": threat, "stress": state.stress,
-        "presentation": presentation.copy(), "capacity": state.capacity.copy(),
-        "integrity": state.integrity.copy()
+        "presentation": presentation.copy(), "access": accessibility.copy(),
+        "capacity": state.capacity.copy(), "integrity": state.integrity.copy()
     }
 
 
@@ -164,14 +166,14 @@ def simulate(replicates=100, steps=120, seed=20261129, params=Parameters(),
                 row = {"scenario": scenario, "replicate": rep, "time": result["time"],
                        "threat": result["threat"], "stress": result["stress"]}
                 for d in DIMENSIONS:
-                    for group in ("presentation", "capacity", "integrity"):
+                    for group in ("presentation", "access", "capacity", "integrity"):
                         row[group + "_" + d] = result[group][d]
                 row["presentation_mean"] = sum(result["presentation"].values()) / len(DIMENSIONS)
                 rows.append(row)
         finals = [trajectory[-1] for trajectory in trajectories]
         summary = {"scenario": scenario, "replicates": replicates, "steps": steps,
                    "aggregation": aggregation}
-        for group in ("presentation", "capacity", "integrity"):
+        for group in ("presentation", "access", "capacity", "integrity"):
             vals = [sum(x[group].values()) / len(DIMENSIONS) for x in finals]
             summary["final_" + group + "_mean"] = sum(vals) / len(vals)
             summary["final_" + group + "_min"] = min(vals)

@@ -30,6 +30,7 @@ def compare_aggregations(steps=120, seed=20261129, revision="unspecified"):
                 "steps": steps,
                 "seed": seed,
                 "final_mean_presentation": mean(final["presentation"].values()),
+                "final_mean_access": mean(final["access"].values()),
                 "mean_presentation_over_time": mean(
                     mean(item["presentation"][d] for d in DIMENSIONS)
                     for item in trajectory

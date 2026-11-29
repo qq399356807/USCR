@@ -8,7 +8,7 @@ P_i = C_i S_i A_i
 
 This rule encodes a strong bottleneck assumption: low capacity, structural support, or momentary access sharply reduces the resulting proxy. It is not a natural law and is not empirically established.
 
-v0.3 implements three alternatives:
+v0.3 implements three alternatives; v0.4 exports the per-dimension access value alongside presentation, capacity, and integrity:
 
 | Rule | Definition | Interpretation |
 |---|---|---|
@@ -29,6 +29,7 @@ For any identical normalized inputs C, S, A in [0,1], the three rules obey the p
 - Always record the aggregation rule in the run manifest.
 - Report all three alternatives; do not select the rule that best preserves the preferred hypothesis.
 - A change in output across rules is evidence of structural sensitivity, not evidence that one rule is true.
+- Report access A separately from the aggregate P; exporting A from the simulator does not validate it as an empirical measure.
 - No empirical model selection is possible without preregistered observed measures and held-out data.
 - Do not interpret the three output values as different amounts of subjective experience.
 

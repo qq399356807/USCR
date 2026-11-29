@@ -10,9 +10,9 @@ This log records consequential implementation choices. It is not a record of emp
 **Revisit when:** A variable can be operationally defined and yields predictions that differ from competing accounts.
 
 ## D-002 — Separate access, capacity, and supporting structure
-**Decision:** Keep momentary accessibility, learned capacity, and supporting structural integrity conceptually distinct. In the current v0.3.0 implementation, accessibility is computed transiently; the generated outputs export capacity, integrity, and aggregate presentation, but not a separate access series.
+**Decision:** Keep momentary accessibility, learned capacity, and supporting structural integrity conceptually distinct. Since v0.4.0, the step output and generated files export access, capacity, integrity, and aggregate presentation separately; access remains transient rather than persistent state.
 
-**Reason:** Similar aggregate performance can arise from different modeled pathways. The separation is a useful hypothesis, not an established fact about consciousness. See the v1.3 executable model/output audit for the exact source-to-output mapping.
+**Reason:** Similar aggregate performance can arise from different modeled pathways. The separation is a useful hypothesis, not an established fact about consciousness. See the v1.5 executable model/output audit for the current source-to-output mapping.
 
 **Risk:** The three layers may not be identifiable from available measurements.
 

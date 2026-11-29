@@ -15,6 +15,6 @@ Run:
 python -m models.model_comparison --out outputs/model_comparison.csv --steps 120
 ~~~
 
-All variants receive the same scenario schedule and random initial seed, enabling descriptive comparison of their trajectories and endpoints.
+All variants receive the same scenario schedule and random initial seed, enabling descriptive comparison of their trajectories and endpoints. The v0.4.0 output also reports final mean access A alongside presentation, capacity, and integrity.
 
 **Critical limitation:** this script does not establish which model is empirically best. Without observed data, there is no legitimate predictive score, likelihood comparison, or model-selection conclusion. A later empirical comparison must use preregistered measures and held-out observations, and must account for model complexity.

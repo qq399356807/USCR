@@ -1,4 +1,4 @@
-"""One-at-a-time parameter sensitivity analysis for presentation model v0.1."""
+"""One-at-a-time parameter sensitivity analysis for the current presentation model."""
 from __future__ import annotations
 import argparse
 import csv
@@ -27,6 +27,7 @@ def analyze(steps=120, seed=20261129, relative_change=0.2, revision="unspecified
         base = run_trajectory(scenario, steps, seed, baseline)[-1]
         base_metrics = {
             "presentation": mean(base["presentation"].values()),
+            "access": mean(base["access"].values()),
             "capacity": mean(base["capacity"].values()),
             "integrity": mean(base["integrity"].values()),
             "stress": base["stress"],
@@ -41,6 +42,7 @@ def analyze(steps=120, seed=20261129, relative_change=0.2, revision="unspecified
                 result = run_trajectory(scenario, steps, seed, varied)[-1]
                 metrics = {
                     "presentation": mean(result["presentation"].values()),
+                    "access": mean(result["access"].values()),
                     "capacity": mean(result["capacity"].values()),
                     "integrity": mean(result["integrity"].values()),
                     "stress": result["stress"],

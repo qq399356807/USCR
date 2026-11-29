@@ -40,6 +40,7 @@ def compare(steps=120, seed=20261129, revision="unspecified"):
                 "steps": steps,
                 "seed": seed,
                 "final_mean_presentation": mean(final["presentation"].values()),
+                "final_mean_access": mean(final["access"].values()),
                 "final_mean_capacity": mean(final["capacity"].values()),
                 "final_mean_integrity": mean(final["integrity"].values()),
                 "final_stress": final["stress"],
