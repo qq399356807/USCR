@@ -9,6 +9,9 @@ This is a small verified starting set, not a comprehensive systematic review. So
 | Kronemer et al. (2025), Nature Reviews Neuroscience | Review | Covert measures of subjectivity | Surveys physiological signals that may relate to conscious level, state, or content, while requiring careful interpretation | Does not make any single physiological signal a direct or definitive consciousness measure |
 | Goff, Seager & Allen-Hermanson (2026), Stanford Encyclopedia of Philosophy | Scholarly reference entry | Panpsychism and cosmopsychism taxonomy | Clarifies distinctions among micropsychism, cosmopsychism, panprotopsychism, and combination problems | Is a philosophical reference, not empirical confirmation |
 | Shani (2015), Philosophical Papers | Philosophical theory article | Cosmopsychism as a holistic metaphysics | Provides a developed philosophical version of universe-level consciousness | Does not establish the view empirically |
+| Seth & Bayne (2022), Nature Reviews Neuroscience | Review | Comparative map of major consciousness theories | Clarifies the scope and empirical commitments of higher-order, global workspace, recurrent/predictive, and integrated-information approaches | Does not settle which theory is correct or test the USCR ontological proposal |
+| Dehaene & Changeux (2011), Neuron | Review / theory synthesis | Global neuronal workspace and conscious access | Describes proposed neural mechanisms and testable access-related predictions | Does not establish phenomenal consciousness as identical to report or access |
+| Tononi (2004), BMC Neuroscience | Theory article | Original integrated-information account | Provides the foundational theoretical proposal and its stated implications | Does not empirically establish the theory or the USCR universe-level hypothesis |
 
 ## Verified bibliography
 
