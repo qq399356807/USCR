@@ -38,8 +38,19 @@ Deliverables:
 
 Gate: each primary construct has a justified measure, documented measurement-error model, independent reliability/validity evidence, and a preregistered mapping. The v0.4 documents are design scaffolds, not evidence that this gate has been passed.
 
+## Stage 2A — Mathematical identifiability audit
+**Status:** v0.5 synthetic algebraic audit completed; full dynamic structural identifiability remains open.
+
+Deliverables:
+- exact product-rule scale symmetry demonstrating multiple C/S/A decompositions for the same scalar P;
+- explanation of why additive and minimum aggregation also cannot identify three unrestricted factors from one scalar output;
+- deterministic audit script and unit tests;
+- explicit distinction between structural identifiability, practical identifiability, state observability, and predictive adequacy.
+
+Gate: specify an independent observation operator and known-input/initial-condition assumptions before claiming C, S, or A is estimable. Synthetic self-generated trajectories do not satisfy this gate.
+
 ## Stage 4 — Low-risk empirical pilot
-**Status:** not started.
+**Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 
 Design constraints:
 - observational or benign task-based study;

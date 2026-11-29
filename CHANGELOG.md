@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.0 — development (mathematical audit; model API unchanged)
+
+- Added a deterministic synthetic algebraic audit showing exact scale-equivalent C/S/A decompositions under product aggregation.
+- Documented why one scalar output cannot identify three unrestricted latent factors under product, additive-mean, or minimum aggregation.
+- Added an audit script and unit tests for invariance and aggregation semantics.
+- Explicitly documented that there are no empirical data, fitted parameters, or full dynamic identifiability proof, and no inference about phenomenal consciousness.
+- Updated the roadmap and README with the identifiability gate.
+
+
 ## 0.4.0 — development
 
 - Added a construct-to-indicator operationalization matrix for six functional domains and the C/S/A/P layers.
@@ -45,4 +54,4 @@
 
 ## Status
 
-These are exploratory software development versions. No version is an empirically validated theory of consciousness. The 0.3.0 and 0.4.0 branches are development snapshots, not formal public releases.
+These are exploratory software development versions. No version is an empirically validated theory of consciousness. The v0.5 audit does not change the model API or validate its constructs. The 0.3.0 and 0.4.0 branches are development snapshots, not formal public releases.

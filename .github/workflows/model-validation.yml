@@ -45,6 +45,10 @@ jobs:
         run: python -m models.model_comparison --out outputs/model_comparison.csv --steps 30 --revision ${{ github.sha }}
       - name: Run aggregation comparison smoke test
         run: python -m models.aggregation_analysis --out outputs/aggregation_comparison.csv --steps 30 --revision ${{ github.sha }}
+      - name: Run identifiability audit smoke test
+        run: python -m models.identifiability_audit --out outputs/identifiability_audit.json
+      - name: Verify identifiability audit output
+        run: python -c "import json; d=json.load(open('outputs/identifiability_audit.json')); assert d['number_of_latent_factors'] == 3; assert d['single_output_jacobian_rank_upper_bound'] == 1; assert d['product_difference'] < 1e-14"
       - name: Upload simulation outputs
         if: always()
         uses: actions/upload-artifact@v4
