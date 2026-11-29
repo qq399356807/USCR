@@ -113,3 +113,7 @@ The model should be revised if reliable data fail to show separable short-term a
 3. Run parameter sensitivity analysis before adding biological interpretation.
 4. Keep the cosmic-basis hypothesis in a separate, non-operational theory layer until it yields discriminating predictions.
 5. Preserve negative results and model failures in versioned reports.
+
+## Reproducibility manifest
+
+Each simulator run also writes `outputs/run_manifest.json`, recording the model version, seed, step count, replicate count, parameter defaults, scenario names, dimensions, and an explicit note that outputs are synthetic. Preserve this manifest alongside CSV/JSON outputs when archiving a run.
