@@ -49,7 +49,13 @@ v0.3 提供三种可选呈现聚合规则：乘法、加法平均、最小值瓶
 
 ### 运行
 
-Python 3.10+，运行时仅使用标准库：
+Python 3.10+，运行时仅使用标准库。可从仓库根目录安装：
+
+~~~bash
+python -m pip install .
+~~~
+
+命令行运行示例：
 
 ~~~bash
 python -m models.presentation_model --outdir outputs --replicates 100 --steps 120 --seed 20261129 --revision "$(git rev-parse HEAD)"
