@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.0 — development (scoping-review protocol; model API unchanged)
+
+- Added a transparent scoping-review protocol covering metaphysical ontology, bridge principles, and related empirical measurement literature.
+- Added record-extraction and screening-decision CSV templates.
+- Adopted PRISMA-ScR and PRISMA-S reporting guidance while explicitly marking the protocol as unregistered and screening as not yet performed.
+- Documented that full database searches and two-reviewer screening are still required before claiming a completed systematic/scoping review.
+
+
 ## 0.8.0 — development (ontology comparison and bridge audit; model API unchanged)
 
 - Added a comparative matrix covering major metaphysical positions and the current H1 overlap with them.

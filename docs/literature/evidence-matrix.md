@@ -22,6 +22,8 @@ This is a small verified starting set, not a comprehensive systematic review. So
 | Mørch (2024), Cambridge Elements in Philosophy of Mind | Scholarly book-length review | Comparison of physicalism, dualism, idealism, panpsychism, and dual-aspect/Russellian views | Provides a structured introduction to non-physicalist positions and arguments against/for physicalism | Does not establish any metaphysical position empirically |
 | Alter & Pereboom (2023), Stanford Encyclopedia of Philosophy | Scholarly reference entry | Russellian monism and its variants | Clarifies structuralism about physics, quiddities, and panpsychist/panprotopsychist variants | Does not empirically establish a Russellian ontology |
 | Stubenberg & Wishon (2023), Stanford Encyclopedia of Philosophy | Scholarly reference entry | Neutral monism and its variants | Clarifies neutrality, basic entities, and relations to mental and physical domains | Does not establish that USCR's proposed basis is neutral or that neutral monism is true |
+| Tricco et al. (2018), Annals of Internal Medicine | Reporting guideline | Scoping review methods and reporting | Provides PRISMA-ScR checklist and explanation for transparent scoping reviews | Does not perform or validate this project's literature review |
+| Rethlefsen et al. (2021), Systematic Reviews | Reporting guideline | Reproducible literature-search reporting | Provides PRISMA-S search-reporting checklist | Does not perform or validate this project's literature review |
 | Tononi (2004), BMC Neuroscience | Theory article | Original integrated-information account | Provides the foundational theoretical proposal and its stated implications | Does not empirically establish the theory or the USCR universe-level hypothesis |
 | Heinrich et al. (2025), Current Opinion in Systems Biology | Methods review | Structural versus practical identifiability in dynamical models | Clarifies why model structure and available data impose distinct limits on parameter inference | Does not establish identifiability of the USCR model |
 | Villaverde (2025), Bulletin of Mathematical Biology | Methods paper | Observability-rank methods and experimental information | Explains how observation maps, known inputs, and rank conditions inform local identifiability | Does not validate any USCR construct or indicator |
@@ -44,13 +46,15 @@ This is a small verified starting set, not a comprehensive systematic review. So
 13. Mørch, H. H. (2024). *Non-physicalist Theories of Consciousness*. Cambridge Elements in Philosophy of Mind. https://doi.org/10.1017/9781009317344
 14. Mudrik, L., Boly, M., Dehaene, S., Fleming, S. M., Lamme, V., Seth, A., & Melloni, L. (2025). Unpacking the complexities of consciousness: Theories and reflections. *Neuroscience & Biobehavioral Reviews, 170*, 106053. https://doi.org/10.1016/j.neubiorev.2025.106053
 15. Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4), 435–450. https://doi.org/10.2307/2183914
-16. Rouleau, N., & Cimino, N. (2022). A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness. *NeuroSci, 3*(3), 440–456. https://doi.org/10.3390/neurosci3030032
-17. Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
-18. Shani, I. (2015). Cosmopsychism: A Holistic Approach to the Metaphysics of Experience. *Philosophical Papers, 44*(3), 389–437. https://doi.org/10.1080/05568641.2015.1106709
-19. Simpson, M. J., & Baker, R. E. (2026). Parameter identifiability, parameter estimation, and model prediction for differential equation models. *SIAM Review, 68*(1), 153–171. https://doi.org/10.1137/24M1667968
-20. Stubenberg, L., & Wishon, D. (2023). Neutral Monism. In *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/win2023/entries/neutral-monism/
-21. Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience, 5*, 42. https://doi.org/10.1186/1471-2202-5-42
-22. Villaverde, A. F. (2025). Employing observability rank conditions for taking into account experimental information a priori. *Bulletin of Mathematical Biology, 87*, 39. https://doi.org/10.1007/s11538-025-01415-3
+16. Rethlefsen, M. L., Kirtley, S., Waffenschmidt, S., et al. (2021). PRISMA-S: An extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews. *Systematic Reviews, 10*, 39. https://doi.org/10.1186/s13643-020-01542-z
+17. Rouleau, N., & Cimino, N. (2022). A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness. *NeuroSci, 3*(3), 440–456. https://doi.org/10.3390/neurosci3030032
+18. Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
+19. Shani, I. (2015). Cosmopsychism: A Holistic Approach to the Metaphysics of Experience. *Philosophical Papers, 44*(3), 389–437. https://doi.org/10.1080/05568641.2015.1106709
+20. Simpson, M. J., & Baker, R. E. (2026). Parameter identifiability, parameter estimation, and model prediction for differential equation models. *SIAM Review, 68*(1), 153–171. https://doi.org/10.1137/24M1667968
+21. Stubenberg, L., & Wishon, D. (2023). Neutral Monism. In *The Stanford Encyclopedia of Philosophy* (Winter 2023 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/win2023/entries/neutral-monism/
+22. Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience, 5*, 42. https://doi.org/10.1186/1471-2202-5-42
+23. Tricco, A. C., Lillie, E., Zarin, W., et al. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. *Annals of Internal Medicine, 169*(7), 467–473. https://doi.org/10.7326/M18-0850
+24. Villaverde, A. F. (2025). Employing observability rank conditions for taking into account experimental information a priori. *Bulletin of Mathematical Biology, 87*, 39. https://doi.org/10.1007/s11538-025-01415-3
 
 ## Evidence status
 

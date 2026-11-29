@@ -56,6 +56,13 @@ The v0.5–v0.7 mathematical audit added a targeted methods search on structural
 
 These are general mathematical-methods sources. They motivate the audit design but do not establish identifiability of USCR or validate its proposed constructs.
 
+## Review-methods guidance (v0.9)
+
+The review protocol adopts PRISMA-ScR for scoping-review reporting and PRISMA-S for reproducible search reporting. These guidelines specify reporting items; they do not mean that the present review has been registered, screened, or completed.
+
+- Tricco et al. (2018), *Annals of Internal Medicine*, 169(7), 467–473, DOI 10.7326/M18-0850.
+- Rethlefsen et al. (2021), *Systematic Reviews*, 10, 39, DOI 10.1186/s13643-020-01542-z.
+
 ## Source families consulted
 
 - Publisher and journal pages (Nature, Wiley, Elsevier, Springer/BMC, Frontiers).
@@ -75,4 +82,4 @@ Excluded or not yet screened:
 
 ## Limitations of this search
 
-This search is a small foundation for a conceptual draft and v0.4–v0.8 methodology, mathematical-audit, and metaphysical-comparison updates, not a complete field review. It does not establish prevalence of positions in the literature, rank theories by consensus, or show that the cited work supports the USCR ontological proposal. A formal submission requires broader database searches, documented screening criteria, and a balanced review of supportive, critical, and null findings.
+This search is a small foundation for a conceptual draft and v0.4–v0.9 methodology, mathematical-audit, metaphysical-comparison, and review-protocol updates, not a complete field review. It does not establish prevalence of positions in the literature, rank theories by consensus, or show that the cited work supports the USCR ontological proposal. A formal submission requires broader database searches, documented screening criteria, and a balanced review of supportive, critical, and null findings.

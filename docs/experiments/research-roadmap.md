@@ -82,6 +82,17 @@ Deliverables:
 
 Gate: do not claim a novel or empirically testable ontology until the fundamental bearer/property, dependence relation, individualization account, causal role, discriminating predictions, and failure criteria are stated.
 
+## Stage 2E — Literature review protocol and reproducible screening
+**Status:** v0.9 scoping-review protocol and extraction/screening templates prepared; no full database search or dual-reviewer screening has been completed.
+
+Deliverables:
+- review questions and eligibility criteria spanning metaphysical ontology, bridge principles, and relevant empirical measurement;
+- planned databases, reproducible search strings, screening stages, extraction fields, and synthesis rules;
+- PRISMA-ScR and PRISMA-S reporting requirements;
+- explicit safeguards against claiming systematic-review completion without independent screening and complete search logs.
+
+Gate: complete database searches, deduplication, two-reviewer screening, extraction, and PRISMA reporting before describing the review as completed or systematic. If those conditions cannot be met, report the search as a transparent limited scoping/narrative review.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 
