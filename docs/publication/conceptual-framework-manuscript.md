@@ -78,7 +78,7 @@ P_i(t)=C_i(t)S_i(t)A_i(t)
 
 The product form is a strong bottleneck assumption. The v0.3 implementation compares it with an additive average and a minimum-value rule. Because presentation feeds back into the learning rule, changing the aggregation rule can change later trajectories as well as immediate output.
 
-All coefficients are illustrative, all state values are normalized, and time is an abstract discrete step. The six dimensions—perception, memory, emotion, relation, self-model, and abstraction—are provisional. The simulator contains no empirical participant data and does not model phenomenal experience.
+All coefficients are illustrative, all state values are normalized, and time is an abstract discrete step. The model's threat input is not a direct measure of subjective fear, and its smoothed stress variable is not a clinical stress measure. The six dimensions—perception, memory, emotion, relation, self-model, and abstraction—are provisional. The simulator contains no empirical participant data and does not model phenomenal experience.
 
 The model's legitimate role is narrow: expose the consequences of selected functional assumptions, test software reproducibility, and identify structural sensitivity. It cannot confirm or refute H1.
 
