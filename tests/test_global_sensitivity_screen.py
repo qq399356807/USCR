@@ -9,6 +9,7 @@ class GlobalSensitivityScreenTests(unittest.TestCase):
         self.assertEqual(len(rows), 4 * 7 * 5)
         self.assertTrue(all(row["trajectories"] == 2 for row in rows))
         self.assertTrue(all(row["mu_star"] >= 0 for row in rows))
+        self.assertIn("access", {row["metric"] for row in rows})
         self.assertTrue(all(row["sigma"] >= 0 for row in rows))
         self.assertTrue(all(row["model_version"] == "0.4.0" for row in rows))
         self.assertTrue(all(row["revision"] == "unspecified" for row in rows))
