@@ -3,7 +3,7 @@ Run: python -m models.presentation_model --outdir outputs --replicates 100
 """
 from __future__ import annotations
 import argparse, csv, json, math, random
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Dict
 
@@ -137,6 +137,16 @@ def main():
         writer.writerows(rows)
     (outdir / "presentation_model_summary.json").write_text(
         json.dumps(summaries, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    manifest = {
+        "model_version": "0.1", "seed": args.seed, "steps": args.steps,
+        "replicates_per_scenario": args.replicates,
+        "parameters": asdict(Parameters()),
+        "scenarios": ["balanced", "acute_threat", "chronic_threat", "recovery_after_chronic"],
+        "dimensions": list(DIMENSIONS),
+        "interpretation": "synthetic exploratory simulation; not empirical evidence",
+    }
+    (outdir / "run_manifest.json").write_text(
+        json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(summaries, indent=2, ensure_ascii=False))
 
 if __name__ == "__main__":

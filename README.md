@@ -71,3 +71,27 @@ python -m unittest discover -s tests -v
 ~~~
 
 All parameters and scenarios in v0.1 are illustrative, not empirically fitted. The model is not a clinical tool, consciousness detector, or evidence for consciousness after death. Changes are isolated on branch model/consciousness-presentation-v0.1 for review.
+
+## Model engineering and governance extension v0.2
+
+The v0.2 development branch adds parameter sensitivity analysis, a research protocol, a validation acceptance checklist, Python project metadata, and GitHub Actions CI across Python 3.10–3.12.
+
+Run sensitivity diagnostics:
+
+~~~bash
+python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 120
+python -m unittest discover -s tests -v
+~~~
+
+The sensitivity perturbation is a software diagnostic only; ±20% is not an empirically justified uncertainty interval. See [research protocol](docs/methodology/research-protocol.md) and [validation checklist](docs/experiments/validation-checklist.md).
+
+Nested model variants (state-only, state+capacity, state+structure, full model) can be compared descriptively with `python -m models.model_comparison --out outputs/model_comparison.csv`. This is not empirical model selection; see [comparison protocol](docs/experiments/model-comparison.md).
+
+## Project standards
+
+- [Model architecture](docs/architecture/model-architecture.md)
+- [Research protocol and governance](docs/methodology/research-protocol.md)
+- [Validation acceptance checklist](docs/experiments/validation-checklist.md)
+- [Nested model comparison](docs/experiments/model-comparison.md)
+- [Contribution standards](CONTRIBUTING.md)
+- [Version history](CHANGELOG.md)
