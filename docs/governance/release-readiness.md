@@ -1,0 +1,36 @@
+# Release readiness register
+
+**Current target:** 0.3.0 development snapshot  
+**Status:** not yet approved for formal publication.
+
+## Completed in the development branch
+
+- [x] Version labels aligned across package metadata, README, changelog, and run manifest.
+- [x] Model aggregation alternatives implemented and documented.
+- [x] Core hypotheses decomposed into separate claims.
+- [x] Competing ontological and mechanistic explanations documented.
+- [x] Candidate operational indicators and measurement caveats documented.
+- [x] Research roadmap and stage gates documented.
+- [x] Initial literature evidence matrix created with verified bibliographic metadata.
+- [x] Release policy and limitations register created.
+- [x] CI workflow configured for Python 3.10–3.12.
+- [x] First CI matrix passed on an earlier v0.3 commit; latest-head run must be confirmed after final code changes.
+
+## Remaining release gates
+
+- [ ] Confirm all latest-head CI jobs pass on the final candidate commit.
+- [ ] Conduct a complete code review of the final diff, including output schema and backward compatibility.
+- [ ] Verify every README/document link and command from a clean checkout.
+- [ ] Run all documented commands with a fixed seed and archive the resulting outputs and manifest.
+- [ ] Decide and add an explicit software license. A public GitHub repository without a license does not grant general permission to reuse, modify, or redistribute its code.
+- [ ] Add a complete citation file after author/maintainer attribution is confirmed.
+- [ ] Decide whether a software-only release is appropriate while empirical validation remains absent; if so, label it clearly as exploratory and not scientifically validated.
+- [ ] Obtain final maintainer approval before merging, tagging, or publishing a release.
+
+## Scientific release statement
+
+Even if all software gates pass, the central universe-level consciousness hypothesis remains untested. A software release must not be advertised as a scientific discovery, validated consciousness model, clinical tool, or proof of post-mortem consciousness.
+
+## Governance note
+
+No license, maintainer identity, or legal ownership terms are inferred from the fact that the repository is public. These are explicit release decisions and must not be fabricated by automation.
