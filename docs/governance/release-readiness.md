@@ -3,10 +3,11 @@
 ## Latest verification correction (2026-11-29)
 
 - [x] Verified that PR #1–#19 are integrated into `main`.
-- [x] Verified the documentation-synchronized main head `18c37b6ab67c027e0e66415e848dbbd775dfd252` passed Python 3.10, 3.11, and 3.12 in CI run [46248531290](https://github.com/qq399356807/USCR/actions/runs/46248531290).
+- [x] Verified the latest main head `4b62dc3f316aa1c29fa1795f43b5a20fa1be7891` passed the Python 3.10, 3.11, and 3.12 matrix in CI run [46248909700](https://github.com/qq399356807/USCR/actions/runs/46248909700).
 - [x] Rechecked repository contents: neither `LICENSE` nor `CITATION.cff` exists on `main`; no license or author metadata has been inferred.
-- [x] Confirmed package metadata remains `0.4.0` and classifies the project as `Pre-Alpha`; this is consistent with an exploratory, non-validated development snapshot, not a stable release.
-- [x] The register-only correction commit `3a9648e8f4c1999cab70bfc3a779e6d47563a1f2` passed the Python 3.10, 3.11, and 3.12 matrix in CI run [46248839688](https://github.com/qq399356807/USCR/actions/runs/46248839688). Future pushes to `main` trigger the same workflow.
+- [x] Confirmed package metadata remains `0.4.0` and classifies the project as `Pre-Alpha`; this is an exploratory development snapshot, not a stable release.
+- [x] The release-readiness register's prior verification corrections also passed their respective Python 3.10, 3.11, and 3.12 CI matrices. The latest run above validates the current main head.
+- [x] Confirmed that the repository currently has no GitHub Releases. No release tag or release artifact has been created.
 
 
 **Current target:** 1.9.0 development snapshot (falsifiability and empirical-validation plan; executable model version 0.4.0)  
