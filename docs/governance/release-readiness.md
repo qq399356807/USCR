@@ -1,18 +1,19 @@
 # Release readiness register
 
-## Current release-candidate status (2026-11-29)
+## Current release status (2026-11-29)
 
-- [x] The maintainer authorized release preparation against baseline commit `1a5abedddc61821ae54c199091d9f55488618f41` in a separate conversation confirmation on 2026-11-29.
-- [x] The public `main` branch was verified to point to that exact baseline when preparation began.
-- [x] A dedicated branch, `release/prepare-0.4.0-candidate`, was created from that exact commit.
-- [x] Prepared `LICENSE` (MIT), `CITATION.cff`, package license metadata, README links, and candidate changelog notes on that branch.
-- [ ] Run CI on the candidate and review the complete final diff.
-- [ ] Obtain the maintainer's explicit approval of the resulting exact candidate commit before merging to `main`, tagging, creating a GitHub Release, or publishing a package.
-- [ ] Confirm the intended release version and publication date at final review; package metadata currently remains `0.4.0` and classifies the project as `Pre-Alpha`.
+- [x] The maintainer authorized preparation from baseline `1a5abedddc61821ae54c199091d9f55488618f41`.
+- [x] Candidate commit `c03f326405ec16c7bbd5224e45fbed6b5a111288` was explicitly approved by the maintainer for the 0.4.0 Pre-Alpha release.
+- [x] PR #22 merged into `main`; merge commit: `d7f53cc1fccde4c933b8ca32d6bd7e8fb607290d`.
+- [x] MIT `LICENSE`, `CITATION.cff`, package license metadata, README links, and candidate changelog notes are present on `main`.
+- [x] Post-merge CI passed on Python 3.10, 3.11, and 3.12: https://github.com/qq399356807/USCR/actions/runs/46255240480.
+- [ ] Complete final release-note and repository-link/command audit.
+- [ ] Create and verify the version tag and GitHub Release for 0.4.0, clearly marked Pre-Alpha.
+- [ ] Do not publish a package unless separately reviewed and explicitly authorized.
 
-**Authorization boundary:** The approval of baseline `1a5abedddc61821ae54c199091d9f55488618f41` authorizes preparation from that baseline only. It does not authorize the new candidate commit or any subsequent changes. The prepared license and citation files are currently confined to the candidate branch; no release tag, GitHub Release, package publication, or change to `main` has been made.
+**Current publication state:** The release-preparation changes are merged, but no GitHub Release or package publication has been made. A release tag has not yet been verified. The approved candidate was `c03f326405ec16c7bbd5224e45fbed6b5a111288`; the current `main` includes it via merge commit `d7f53cc1fccde4c933b8ca32d6bd7e8fb607290d`. Any tag must identify the exact intended release commit, and the release notes must identify the merge commit as the integrated mainline artifact.
 
-**Scientific boundary:** The project remains an exploratory, non-empirically-validated functional model. CI and software checks do not establish empirical validity, consciousness, or the project's universe-level hypotheses.
+**Scientific boundary:** USCR remains an exploratory Pre-Alpha software project without its own empirical validation data or external scholarly review. CI verifies software checks only; it does not establish empirical validity, consciousness, or the project's universe-level hypotheses.
 
 ## Completed in the development branch
 
