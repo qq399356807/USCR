@@ -1,0 +1,86 @@
+# Research roadmap and stage gates
+
+This roadmap separates software completion from scientific validation. Passing one stage does not imply passing the next.
+
+## Stage 1 — Conceptual specification
+**Status:** first draft established in v0.3.
+
+Deliverables:
+- decomposed hypotheses and claim hierarchy;
+- glossary separating phenomenal experience, access, report, functional proxy, medium, and ontology;
+- competing explanations at matching explanatory levels;
+- explicit non-claims and falsification conditions.
+
+Gate: no core term is used in multiple senses without being flagged.
+
+## Stage 2 — Model structure and software verification
+**Status:** v0.3 implementation under development; first CI matrix run passed on Python 3.10–3.12.
+
+Deliverables:
+- state/capacity/structure variants;
+- alternative presentation aggregation rules;
+- parameter sensitivity and boundary tests;
+- deterministic run manifests;
+- documented assumptions and limitations.
+
+Gate: tests and CI pass on the release commit; independent review finds no material software defect; outputs reproduce from a clean checkout.
+
+## Stage 3 — Construct operationalization
+**Status:** plan drafted; no validated USCR measurement battery exists.
+
+Deliverables:
+- operational definitions and candidate indicators;
+- measurement-quality review;
+- reliability, validity, and invariance plan;
+- preregistered mapping between observed measures and model variables.
+
+Gate: each primary construct has a justified measure and a documented measurement-error model.
+
+## Stage 4 — Low-risk empirical pilot
+**Status:** not started.
+
+Design constraints:
+- observational or benign task-based study;
+- independent ethics review and informed consent;
+- no deliberate induction of severe fear or trauma;
+- preregistered outcomes, exclusions, stopping rules, and analysis;
+- explicit handling of confounds and missing data.
+
+Gate: feasibility and measurement reliability demonstrated; no claim of consciousness measurement.
+
+## Stage 5 — Confirmatory and comparative evaluation
+**Status:** not started.
+
+Deliverables:
+- adequate sample and power rationale;
+- held-out prediction;
+- comparison against simpler and competing models;
+- calibration, residual, robustness, and uncertainty analysis;
+- independent replication.
+
+Gate: model provides reproducible predictive value beyond simpler alternatives on preregistered outcomes.
+
+## Stage 6 — Ontological bridge assessment
+**Status:** not started; cannot be completed by current simulator.
+
+Deliverables:
+- precise statement of the universe-level hypothesis;
+- discriminating predictions not shared by competitors;
+- defensible measurement/observation link;
+- explicit failure conditions and potential counterevidence.
+
+Gate: an empirical result would rationally change the relative standing of the ontological hypothesis versus named alternatives. If no such test can be formulated, keep the claim in philosophy rather than relabeling compatibility as evidence.
+
+## Stage 7 — Public release
+**Status:** not reached.
+
+Required:
+- version and documentation consistency;
+- CI passing for exact tag/commit;
+- clean-install/run instructions;
+- archived outputs and manifests;
+- license and contribution governance;
+- citation verification;
+- release notes that distinguish software quality from empirical status.
+
+A public software release can be scientifically honest while stating that the central ontological hypothesis remains untested.
