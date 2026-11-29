@@ -53,6 +53,10 @@ jobs:
         run: python -m models.measurement_scheme_audit --out outputs/measurement_scheme_audit.json
       - name: Verify measurement-scheme audit output
         run: python -c "import json; d=json.load(open('outputs/measurement_scheme_audit.json')); r=d['local_jacobian_ranks']; assert r['product']['P_only'] == 1; assert r['product']['P_and_C_and_A'] == 3; assert r['minimum']['C_is_unique_minimum__P_C_A'] == 2"
+      - name: Run randomized sensitivity screening smoke test
+        run: python -m models.global_sensitivity_screen --out outputs/global_sensitivity_screen.csv --steps 12 --trajectories 2 --seed 42
+      - name: Verify randomized sensitivity screening output
+        run: python -c "import csv; rows=list(csv.DictReader(open('outputs/global_sensitivity_screen.csv'))); assert len(rows) == 112; assert all(float(r['mu_star']) >= 0 for r in rows)"
       - name: Upload simulation outputs
         if: always()
         uses: actions/upload-artifact@v4
