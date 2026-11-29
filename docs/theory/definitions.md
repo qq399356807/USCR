@@ -15,7 +15,9 @@ This glossary is a working convention for the repository. It does not claim that
 | Capacity | A relatively persistent, task- or domain-specific ability or reserve. | Not a global quantity of consciousness. |
 | State / access | A condition-dependent, time-varying degree of availability or expression. | Not equivalent to underlying capacity or supporting structure. |
 | Structural integrity | A defined property of a specified supporting system. | The simulator's normalized reserve variable is a toy-model abstraction, not a biological diagnosis. |
-| Stress / threat | Distinct environmental or organism-level constructs that may affect selected functional outcomes. | Neither is assumed to be the sole cause of consciousness or a direct measure of structural damage. |
+| Threat exposure | An external or task-defined input that may be perceived as threatening. | Not the same as subjective fear or accumulated stress. |
+| Fear | A subjective emotional response to perceived threat. | Not directly represented as a variable in the current simulator. |
+| Stress load | A modeled accumulated response proxy with temporal smoothing. | Not a clinical stress measure, not identical to fear, and not a direct measure of structural damage. |
 
 ## Rules for writing
 
