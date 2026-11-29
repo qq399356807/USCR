@@ -29,6 +29,7 @@
 - [ ] Decide and add an explicit software license. A public GitHub repository without a license does not grant general permission to reuse, modify, or redistribute its code.
 - [ ] Add a complete citation file after author/maintainer attribution is confirmed.
 - [ ] Decide whether a software-only release is appropriate while empirical validation remains absent; if so, label it clearly as exploratory and not scientifically validated.
+- [ ] If publishing the conceptual paper, complete the [manuscript submission readiness checklist](../publication/manuscript-readiness.md), including full literature review, author metadata, venue formatting, and independent scholarly review.
 - [ ] Obtain final maintainer approval before merging, tagging, or publishing a release.
 
 ## Scientific release statement
