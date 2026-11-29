@@ -1,6 +1,6 @@
 # Release readiness register
 
-**Current target:** 0.3.0 development snapshot  
+**Current target:** 0.4.0 development snapshot (research-methodology increment; executable model lineage remains 0.3.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
@@ -17,12 +17,13 @@
 - [x] Latest-head CI passed on `a000431b8e4a00edc97779032291e44a79a9be08` for Python 3.10, 3.11, and 3.12; unit tests, schema-version assertions, package builds, installed-wheel smoke tests, and all analysis smoke checks succeeded. Run: https://github.com/qq399356807/USCR/actions/runs/46240451438
 - [x] Source distribution and wheel built successfully; the wheel was installed and smoke-tested outside the source tree on Python 3.10–3.12.
 - [x] Each CI matrix job archived the built distribution and reproducibility outputs as downloadable workflow artifacts.
-- [x] All internal Markdown links in the README were checked against the development branch.
+- [x] All internal Markdown links in the README were checked against the v0.3 development branch.
+- [x] v0.4 adds an operationalization matrix, theory-comparison protocol, and preregistration template; these are design documents, not validated measures or an approved study.
 - [x] CI ran the documented simulation and analysis entry points from clean GitHub Actions checkouts and archived outputs as workflow artifacts.
 
 ## Remaining release gates
 
-- [ ] Confirm all latest-head CI jobs pass on the final candidate commit.
+- [ ] Confirm all latest-head CI jobs pass on the final candidate commit, including v0.4 documentation and packaging checks.
 - [ ] Conduct a complete code review of the final diff, including output schema and backward compatibility.
 - [ ] Verify every README/document link and command from a clean checkout.
 - [ ] Run all documented commands with a fixed seed and archive the resulting outputs and manifest.
@@ -46,5 +47,6 @@ The development history is intentionally stacked:
 1. PR #1 introduces v0.1 against `main`.
 2. PR #2 builds on the v0.1 branch and introduces v0.2.
 3. PR #3 builds on the v0.2 branch and introduces v0.3.
+4. PR #4 builds on the v0.3 branch and introduces v0.4 research-methodology documents.
 
 The PRs remain open drafts. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.
