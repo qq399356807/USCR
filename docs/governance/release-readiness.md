@@ -2,9 +2,12 @@
 
 ## Latest verification correction (2026-11-29)
 
+- [x] The two subsequent documentation-only corrections are integrated into `main`: historical audit snapshot clarification (`3468925cd4ec18d2015b277dbb10e8c76f7c8fed`) and manuscript-readiness line-break correction (`24cb0528b75c52704674e098730a8af9096e253e`).
+- [x] Both corresponding Python 3.10, 3.11, and 3.12 CI runs passed: [46249581188](https://github.com/qq399356807/USCR/actions/runs/46249581188) and [46249583592](https://github.com/qq399356807/USCR/actions/runs/46249583592). The latter validates the current `main` head recorded at this correction.
+
 - [x] Verified that PR #1–#19 are integrated into `main`.
 - [x] Verified the latest main head `4b62dc3f316aa1c29fa1795f43b5a20fa1be7891` passed the Python 3.10, 3.11, and 3.12 matrix in CI run [46248909700](https://github.com/qq399356807/USCR/actions/runs/46248909700).
-- [x] Rechecked repository contents: neither `LICENSE` nor `CITATION.cff` exists on `main`; no license or author metadata has been inferred.
+- [x] Rechecked repository contents: neither `LICENSE` nor `CITATION.cff` exists on `main`. The maintainer has selected MIT License and confirmed a single author (Bai Yunpeng), but formal license application remains blocked on rights/third-party-material checks; citation metadata has not yet been added.
 - [x] Confirmed package metadata remains `0.4.0` and classifies the project as `Pre-Alpha`; this is an exploratory development snapshot, not a stable release.
 - [x] The release-readiness register's prior verification corrections also passed their respective Python 3.10, 3.11, and 3.12 CI matrices. The latest run above validates the current main head.
 - [x] Confirmed that the repository currently has no GitHub Releases. No release tag or release artifact has been created.
@@ -108,8 +111,8 @@
 - [ ] Conduct a complete code review of the final diff, including output schema and backward compatibility.
 - [ ] Verify every README/document link and command from a clean checkout.
 - [ ] Run all documented commands with a fixed seed and archive the resulting outputs and manifest.
-- [ ] Decide and add an explicit software license. A public GitHub repository without a license does not grant general permission to reuse, modify, or redistribute its code.
-- [ ] Add a complete citation file after author/maintainer attribution is confirmed.
+- [x] The maintainer selected MIT License; [ ] complete rights-ownership and third-party-material checks, confirm the exact copyright notice, and obtain final authorization before adding `LICENSE`. Until then, the repository remains unlicensed.
+- [x] The maintainer confirmed one author, Bai Yunpeng, as first and corresponding author; [ ] verify final citation metadata and add `CITATION.cff` only after the required author details are approved.
 - [ ] Decide whether a software-only release is appropriate while empirical validation remains absent; if so, label it clearly as exploratory and not scientifically validated.
 - [ ] If publishing the conceptual paper, complete the [manuscript submission readiness checklist](../publication/manuscript-readiness.md), including full literature review, author metadata, venue formatting, and independent scholarly review.
 - [ ] Obtain final maintainer approval before merging, tagging, or publishing a release.
@@ -124,15 +127,15 @@ No license, maintainer identity, or legal ownership terms are inferred from the 
 
 ## Integration status
 
-**Verified implementation head:** `18c37b6ab67c027e0e66415e848dbbd775dfd252`; **register correction commit:** `3a9648e8f4c1999cab70bfc3a779e6d47563a1f2` (CI passed as recorded above).
+**Verified implementation head before the two documentation corrections:** `18c37b6ab67c027e0e66415e848dbbd775dfd252`. The current documentation head is `24cb0528b75c52704674e098730a8af9096e253e`; its Python 3.10–3.12 CI passed in run [46249583592](https://github.com/qq399356807/USCR/actions/runs/46249583592).
 
 - [x] PR #1–#19 have been merged into `main` in dependency order using merge commits.
 - [x] The resulting integration commit `f295fd2d0d85eb193f769957ad959fde40ac1a6c` passed the full Python 3.10, 3.11, and 3.12 CI matrix: https://github.com/qq399356807/USCR/actions/runs/46248416160
 - [x] The v1.9 research design and its README, changelog, roadmap, and release-readiness updates are present on `main`.
 - [x] All 60 relative Markdown links in the integrated README resolve against the repository tree.
 - [x] Final documentation-synchronized `main` head `18c37b6ab67c027e0e66415e848dbbd775dfd252` passed the full Python 3.10, 3.11, and 3.12 matrix: https://github.com/qq399356807/USCR/actions/runs/46248531290.
-- [ ] Decide and add a software license; this is a legal/rights-holder decision and is intentionally not inferred.
-- [ ] Confirm maintainer/author identity, attribution, author order, affiliations, and `CITATION.cff`; these are not invented.
+- [x] MIT License selected by the maintainer; formal application remains pending rights-ownership and third-party-material checks and final authorization.
+- [x] Single author and author order confirmed by the maintainer (Bai Yunpeng, sole/first/corresponding author); final citation metadata and `CITATION.cff` remain to be prepared and verified.
 - [ ] Complete the independent scoping review, empirical validation, and external scholarly review before making corresponding scientific or publication claims.
 - [ ] Complete human-authored manuscript and venue-specific authorship/AI declarations before journal submission.
 
