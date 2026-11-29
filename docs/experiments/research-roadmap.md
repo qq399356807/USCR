@@ -190,6 +190,19 @@ Deliverables:
 
 Gate: a human author must independently write/approve the manuscript, verify every claim, confirm authorship and rights, and approve the exact journal and final submission files.
 
+## Stage 2O — Independent falsifiability and empirical-validation plan
+**Status:** v1.9 research-design draft completed; no empirical study or ontology test has been run.
+
+Deliverables:
+- claim-by-claim testability register for H1-A–H1-D and H2-A–H2-C;
+- rival explanations, discriminating-prediction requirements, and explicit stop rules;
+- separation of Programme A functional-model validation from Programme B ontology/phenomenal-bridge assessment;
+- prospective low-risk measurement sequence and held-out comparison against simpler and competing models;
+- identifiability, reliability, validity, adverse-result, ethics, preregistration, and review requirements;
+- reproducible two-reviewer scoping-review execution plan.
+
+Gate: do not claim functional validation until independent indicators, reliability/validity evidence, ethics review where required, preregistration, and held-out empirical evaluation are complete. Do not claim ontology support unless a risky prediction distinguishes the proposal from named alternatives. Programme A cannot validate Programme B without a separately defended bridge principle. v1.9 is a design document, not empirical evidence.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 
