@@ -94,6 +94,6 @@ The project must not interpret any mathematical identifiability result as eviden
 
 - Heinrich, M., Rosenblatt, M., Wieland, F. G., Stigter, H., & Timmer, J. (2025). On structural and practical identifiability: Current status and update of results. *Current Opinion in Systems Biology, 41*, 100546. https://doi.org/10.1016/j.coisb.2025.100546
 - Villaverde, A. F. (2025). Employing observability rank conditions for taking into account experimental information a priori. *Bulletin of Mathematical Biology, 87*, 39. https://doi.org/10.1007/s11538-025-01415-3
-- Simpson, M. J., & Baker, R. E. (2025). Parameter identifiability, parameter estimation, and model prediction for differential equation models. *SIAM Review*. https://doi.org/10.1137/24M1667968
+- Simpson, M. J., & Baker, R. E. (2026). Parameter identifiability, parameter estimation, and model prediction for differential equation models. *SIAM Review, 68*(1), 153–171. https://doi.org/10.1137/24M1667968
 
 These references concern mathematical model identifiability in general; they do not validate the USCR model.
