@@ -52,6 +52,14 @@ class Parameters:
     curiosity_gain: float = 0.65
     social_gain: float = 0.35
 
+    def __post_init__(self):
+        values = (self.learning_rate, self.recovery_rate, self.damage_rate,
+                  self.threat_sensitivity, self.curiosity_gain, self.social_gain)
+        if not all(math.isfinite(x) and x >= 0 for x in values):
+            raise ValueError("rate and gain parameters must be finite and nonnegative")
+        if not math.isfinite(self.stress_memory) or not 0 <= self.stress_memory <= 1:
+            raise ValueError("stress_memory must be finite and between 0 and 1")
+
 
 @dataclass
 class State:
