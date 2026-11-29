@@ -1,0 +1,36 @@
+# Conceptual manuscript readiness checklist
+
+**Current manuscript:** [A layered hypothesis of consciousness and system-dependent expression](conceptual-framework-manuscript.md)  
+**Status:** internal conceptual draft; not ready for journal submission.
+
+## Completed editorial work
+
+- [x] Clear manuscript type and non-empirical status stated.
+- [x] Abstract and keywords drafted.
+- [x] Ontological, functional, and measurement claims separated.
+- [x] Competing philosophical and mechanistic accounts distinguished.
+- [x] Functional simulator scope and limitations described.
+- [x] Falsifiability and operationalization requirements stated.
+- [x] Initial bibliographic details checked against scholarly records and publisher/reference pages.
+- [x] No unsupported claim that the central hypothesis is empirically confirmed.
+
+## Remaining submission requirements
+
+- [ ] Author names, affiliations, corresponding author, and contribution statements confirmed.
+- [ ] Target journal or preprint venue selected and its current author instructions checked.
+- [ ] Full systematic literature review completed; current bibliography is a small starting set.
+- [ ] Each claim and citation checked in the final manuscript context.
+- [ ] Manuscript word count, reference style, figures, tables, and supplementary materials adapted to the venue.
+- [ ] Funding, conflicts of interest, acknowledgements, and ethics statements completed or explicitly marked not applicable.
+- [ ] Software and data availability statement finalized.
+- [ ] Copyright and license terms confirmed.
+- [ ] Independent scholarly review completed.
+- [ ] Final author approval obtained before submission.
+
+## Publication positioning
+
+The defensible current positioning is a **conceptual hypothesis proposal and research framework**, not an empirical neuroscience article and not a validated theory of consciousness. The paper should invite critical analysis and specify what would be needed to make the central ontological claim empirically discriminating.
+
+## Non-negotiable scientific boundary
+
+Do not describe the simulator as measuring consciousness. Do not state that the universe is conscious as an established fact. Do not infer that individual consciousness persists after biological death. These claims are not supported by the present manuscript or software.
