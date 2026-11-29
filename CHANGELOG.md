@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.9.0 — development (falsifiability and empirical-validation plan; no model/API change)
+
+- Added a claim-by-claim testability register for H1-A–H1-D and H2-A–H2-C, with rival explanations, discriminating-prediction requirements, and stop rules.
+- Separated functional-model validation from ontology/phenomenal-bridge assessment.
+- Added a prospective low-risk measurement and held-out model-comparison sequence, with explicit identifiability, reliability, validity, and adverse-result criteria.
+- Added a reproducible two-reviewer scoping-review execution plan and ethics/preregistration/release stage gates.
+- Added a CI trigger for research branches; no empirical validation, manuscript authorship, license decision, merge, or formal release is implied.
+
 ## 1.8.0 — development (human authorship and submission workbook; no model/API change)
 
 - Added a blank human-authorship workbook to support independent argument ownership, source verification, software reproduction, AI disclosure, and author declarations.
