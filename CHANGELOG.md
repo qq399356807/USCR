@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0 — development (evidence audit and research-question register; model API unchanged)
+
+- Added a targeted evidence audit separating empirical primary studies, reviews, methodological analyses, and reporting standards.
+- Added an explicit evidence-to-claim firewall between observed signals, construct inference, functional proxies, phenomenal claims, and ontology.
+- Split the programme into functional/measurement questions and the separate ontological hypothesis programme.
+- Added a dated targeted-search log and explicitly marked the work as non-systematic and incomplete.
+
+
 ## 1.1.0 — development (AI provenance and venue policy audit; model API unchanged)
 
 - Added a transparent provenance record documenting substantive ChatGPT assistance in conceptual organization, drafting, literature discovery, mathematical reasoning, and code generation.
