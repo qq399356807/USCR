@@ -16,7 +16,7 @@ class GlobalSensitivityScreenTests(unittest.TestCase):
     def test_deterministic_for_fixed_seed(self):
         self.assertEqual(
             analyze(steps=12, trajectories=2, seed=123, revision="abc123"),
-            analyze(steps=12, trajectories=2, seed=123),
+            analyze(steps=12, trajectories=2, seed=123, revision="abc123"),
         )
         rows = analyze(steps=12, trajectories=2, seed=123, revision="abc123")
         self.assertTrue(all(row["revision"] == "abc123" for row in rows))
