@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.0 — development (corrective Taylor & Francis AI-policy review; no model/API change)
+
+- Corrected the venue ranking after checking Taylor & Francis detailed Author Services guidance, which prohibits generative AI from creating a first draft or sections of a manuscript.
+- Clarified that Philosophical Psychology is a strong topical match but the current AI-drafted manuscript is not eligible as-is; a genuinely human-written manuscript and exact journal-policy check would be required.
+- Re-ranked practical options conditionally and reiterated that no journal is selected and no editor has been contacted.
+
 ## 1.6.0 — development (journal venue-fit ranking; no model/API change)
 
 - Added a ranked, conditional journal-fit assessment covering Philosophical Psychology, New Ideas in Psychology, Phenomenology and the Cognitive Sciences, Theory & Psychology, and Imprint Academic venues.
