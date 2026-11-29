@@ -10,7 +10,7 @@
 - [x] MIT has been selected by the maintainer, and one author (Bai Yunpeng) has been confirmed. Selection is not a signed license grant or proof of rights ownership.
 - [x] On 2026-11-29, the maintainer explicitly confirmed that repository code, prose, figures, and data are original or that the required rights for use, modification, and redistribution have been obtained.
 - [ ] The rights-holder confirmation is recorded, but the author's personal signature/date on the rights-and-attribution declaration is still pending. `LICENSE` and `CITATION.cff` must not be merged to `main` until that signature is supplied and checked.
-- [ ] No GitHub Release or release tag has been created. Formal public release remains unauthorized pending the author's signature and explicit release approval.
+- [ ] No GitHub Release or release tag has been created. Formal public release remains unauthorized pending explicit approval of the exact release candidate.
 
 **Current target:** Pre-Alpha software snapshot (package 0.4.0; research documentation v1.9.0)  
 **Status:** technically validated on the current main head; not yet cleared for formal public release.
