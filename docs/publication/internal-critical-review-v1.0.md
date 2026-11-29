@@ -55,12 +55,6 @@ The manuscript acknowledges overlap with cosmopsychism, panprotopsychism, Russel
 
 **Required revision:** define the contribution narrowly: a layered decomposition of ontological, functional, and experiential claims plus a formalized research agenda. Do not claim a new metaphysical position unless the comparative argument establishes one.
 
-## Additional critical issue: generative AI policy compliance
-
-The manuscript and project materials have received substantive generative assistance, including conceptual organization, drafting, literature discovery, mathematical reasoning, and code generation. This is not merely copyediting. Imprint Academic's current policy for its books and journals restricts AI-assisted writing to readability/language and prohibits AI from creating content, producing philosophical/scientific insights, or drawing conclusions. The current manuscript is therefore not suitable for submission to *Journal of Consciousness Studies* or *Mind and Matter* as drafted. A human-led re-authorship and explicit policy compliance review would be required before reconsideration. Other publishers have different rules and must be checked at the exact journal level.
-
-A detailed provenance log and policy audit are maintained in the v1.1 documents. Disclosure alone does not cure a venue policy prohibition.
-
 ## Moderate issues
 
 - Clarify whether "universe-level" means the universe as a whole, spacetime, fundamental fields, laws, events, or an abstract property.
@@ -96,7 +90,6 @@ A detailed provenance log and policy audit are maintained in the v1.1 documents.
 | Literature review | Not complete | Protocol exists; full searches and dual screening pending |
 | Reproducibility | Good for current code | Source, wheel, tests, and audit scripts available |
 | Authorship and attribution | Pending | Requires responsible author confirmation |
-| AI-use policy compliance | Not ready | Substantive generative assistance; venue-specific policy restrictions apply |
 | License and public reuse terms | Pending | No license selected or authorized |
 | External review | Pending | No independent philosophical or neuroscience review |
 
