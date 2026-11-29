@@ -1,9 +1,11 @@
 # Release readiness register
 
-**Current target:** 1.5.0 development snapshot (v0.4.0 access output; formal release still blocked by rights and authorship gates)  
+**Current target:** 1.6.0 development snapshot (journal venue-fit ranking; executable model version 0.4.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v1.6 ranks conditional journal venues and rechecks current publisher AI policies; no journal is selected and human re-authorship remains mandatory.
 
 - [x] v1.5 adds per-dimension access A to model trajectories, CSV, summary JSON, and analysis outputs; package/model version is 0.4.0.
 - [x] v1.5 adds boundedness and output-schema tests; exact-head CI for this branch is pending.
