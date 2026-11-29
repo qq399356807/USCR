@@ -8,7 +8,7 @@ class SensitivityTests(unittest.TestCase):
         self.assertEqual(first, second)
         self.assertEqual(len(first), 4 * (1 + 7 * 2))
         self.assertTrue(all(0.0 <= row["metric_presentation"] <= 1.0 for row in first))
-        self.assertTrue(all(row["model_version"] == "0.3.0" for row in first))
+        self.assertTrue(all(row["model_version"] == "0.4.0" for row in first))
 
     def test_invalid_relative_change_is_rejected(self):
         with self.assertRaises(ValueError):
