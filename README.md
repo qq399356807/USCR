@@ -65,7 +65,7 @@ python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 120 
 python -m models.model_comparison --out outputs/model_comparison.csv --steps 120 --revision "$(git rev-parse HEAD)"
 python -m models.identifiability_audit --out outputs/identifiability_audit.json
 python -m models.measurement_scheme_audit --out outputs/measurement_scheme_audit.json
-python -m models.global_sensitivity_screen --out outputs/global_sensitivity_screen.csv --steps 120 --trajectories 20 --seed 20261129 --relative-range 0.2
+python -m models.global_sensitivity_screen --out outputs/global_sensitivity_screen.csv --steps 120 --trajectories 20 --seed 20261129 --relative-range 0.2 --revision "$(git rev-parse HEAD)"
 python -m unittest discover -s tests -v
 ~~~
 
