@@ -1,37 +1,37 @@
 # License, attribution, and citation decisions
 
-**Status:** unresolved; no license or author identity is inferred.
+**Status:** MIT selected; rights/provenance confirmation and a completed declaration (author name entered in signature field, dated 2026-11-29) received; formal application and public release remain pending final release approval.
 
-## 1. Why a decision is required
+## 1. Maintainer decisions already confirmed
 
-A public GitHub repository without a license does not grant general permission to copy, modify, redistribute, or incorporate its code. A release intended for reuse needs an explicit software license. Documentation and any future datasets may require separate terms.
+- Intended software license: **MIT**.
+- Author count: **one**.
+- Author / first author / corresponding author: **Bai Yunpeng**.
+- Affiliation: **Independent Researcher**, subject to the author confirming this accurately describes the work.
+- Contact email supplied for citation metadata: **qq399356807@aliyun.com**.
+- ORCID: not supplied.
+- Proposed copyright line, only if ownership is verified: `Copyright (c) 2026 Bai Yunpeng`.
 
-The repository currently has no LICENSE file. This is a publication blocker for a release advertised as open-source software.
+The maintainer explicitly confirmed on 2026-11-29 that repository code, prose, figures, and data are original or that the required rights for use, modification, and redistribution have been obtained. This is a recorded maintainer representation, not independent legal verification. A completed Markdown declaration was received on 2026-11-29 with the author name entered in the signature field and the date 2026-11-29. This records the submitted declaration; it is not independent legal authentication. The signed copy is retained outside the public repository. Explicit approval of the exact release candidate remains outstanding.
 
-## 2. Software-license families to consider
+## 2. Rights and provenance confirmation recorded
 
-| License family | General effect | Typical reason to choose it |
-|---|---|---|
-| MIT | Permissive; allows reuse, modification, and redistribution subject to notice and disclaimer conditions. | Simple permissive reuse. |
-| Apache-2.0 | Permissive with express patent-license and patent-termination provisions plus notice requirements. | Permissive reuse with explicit patent terms. |
-| GPL-3.0 | Copyleft; derivative distributions must comply with GPL terms. | Require downstream distributed derivatives to remain under compatible copyleft terms. |
-| No license | Default copyright restrictions remain; public visibility is not reuse permission. | Deliberately retain all rights and do not invite reuse. |
+The maintainer has confirmed the repository-wide rights/provenance statement above. Retain the underlying source records and permissions where applicable. This confirmation has not been independently audited.
 
-This table is a general orientation, not legal advice. The appropriate choice depends on the rights holder's intent and any third-party contributions.
+The maintainer has represented that the repository materials are original or properly authorized for use, modification, and redistribution. The completed declaration records that representation. This has not been independently audited. Before release, preserve available source records and ensure any third-party materials retain their required attribution, notices, and license conditions. The Python runtime dependencies being empty does not by itself establish that every repository file is free of third-party material.
 
-## 3. Separate decisions
+## 3. Formalization steps after verification
 
-The responsible maintainer must confirm:
-- who owns or controls the copyright in the code and documentation;
-- whether the code is intended for open reuse;
-- whether documentation should use the same or a separate license;
-- whether future datasets, if any, need separate data-use terms;
-- whether all contributors have agreed to the chosen terms.
+1. Complete declaration received; retain the signed copy in project records rather than publishing the signature in the repository.
+2. Add the MIT license text with the confirmed copyright holder and year.
+3. Add or finalize `CITATION.cff` using the confirmed author name, affiliation, contact, canonical project title, repository URL, and the actual release version/date when known.
+4. Re-run CI and review the exact release commit.
+5. Obtain explicit approval before creating a public GitHub Release or publishing a package.
 
-Do not add a license automatically or assume that a repository owner's GitHub account is sufficient evidence of authorship or rights ownership.
+No one should sign on the author's behalf. The public repository contains only the blank declaration template; the completed copy received from the author is retained outside the public repository to avoid publishing a personal signature.
 
-## 4. Citation metadata
+## 4. Citation and publication boundary
 
-A complete CITATION.cff should be created only after the responsible author(s) and preferred citation attribution are confirmed. It should include the canonical title, version, release date, repository URL, author names/affiliations as appropriate, and the chosen license if applicable.
+A software citation file identifies the software and its author; it does not imply that the research claims have been empirically validated or peer reviewed. The conceptual manuscript remains an internal draft, not a peer-reviewed publication. Journal submission has separate human-authorship, source-verification, ethics, and venue-policy requirements.
 
-The current manuscript is an internal draft and must not be cited as a peer-reviewed publication.
+This record is project governance documentation, not legal advice.
