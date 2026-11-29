@@ -103,6 +103,7 @@ The development history is intentionally stacked:
 9. PR #9 builds on the v0.8 branch and introduces v0.9 literature review protocol and templates.
 10. PR #10 builds on the v0.9 branch and introduces v1.0 internal publication review and submission checklist.
 11. PR #11 builds on the v1.0 branch and introduces v1.1 AI-use provenance and venue-policy audit.
-12. PR #12 builds on the v1.1 branch and introduces v1.2 evidence audit and research-question register.\n13. PR #13 builds on the v1.2 branch and introduces v1.3 ontology bridge audit and claim decomposition.
+12. PR #12 builds on the v1.1 branch and introduces v1.2 evidence audit and research-question register.
+13. PR #13 builds on the v1.2 branch and introduces v1.3 ontology bridge audit and claim decomposition.
 
 The PRs remain open drafts. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.
