@@ -1,9 +1,15 @@
 # Release readiness register
 
-**Current target:** 1.8.0 development snapshot (human authorship handoff; executable model version 0.4.0)  
+**Current target:** 1.9.0 development snapshot (falsifiability and empirical-validation plan; executable model version 0.4.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v1.9 adds a claim-by-claim H1-A–H1-D / H2-A–H2-C testability register, rival comparisons, discriminating-prediction requirements, and explicit stop rules.
+- [x] v1.9 separates Programme A functional-model validation from Programme B ontology/phenomenal-bridge assessment; no empirical validation is claimed.
+- [x] v1.9 adds a low-risk prospective measurement sequence, held-out comparison plan, identifiability/measurement gates, two-reviewer scoping-review execution plan, and ethics/preregistration requirements.
+- [x] Added research-branch CI triggers so research development branches receive the same Python 3.10–3.12 validation matrix.
+- [ ] Confirm all CI jobs on the final v1.9 head after documentation synchronization.
 
 - [x] v1.8 latest-head CI passed on `417119aa97ec866b1c2faacda7962e541d7f957b` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46244752010
 - [x] v1.7 latest-head CI passed on `062230cdaedb04440fb96cf00a423ac7c628e795` across Python 3.10, 3.11, and 3.12. Run: https://github.com/qq399356807/USCR/actions/runs/46244644332
@@ -126,6 +132,6 @@ The development history is intentionally stacked:
 15. PR #15 builds on the v1.4 branch and introduces v0.4.0 access output schema.
 16. PR #16 builds on the v1.5 branch and introduces v1.6 journal venue-fit ranking.
 17. PR #17 builds on the v1.6 branch and corrects the v1.7 Taylor & Francis AI-drafting policy assessment.
-18. PR #18 builds on the v1.7 branch and introduces v1.8 human-authorship handoff workbook.
+18. PR #18 builds on the v1.7 branch and introduces v1.8 human-authorship handoff workbook.\n19. PR #19 builds on the v1.8 branch and introduces v1.9 independent falsifiability and empirical-validation plan.
 
-PRs #1–#18 remain open drafts and are unmerged. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.
+PRs #1–#19 remain open drafts and are unmerged. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.

@@ -2,7 +2,7 @@ name: model-validation
 
 on:
   push:
-    branches: ["main", "model/**"]
+    branches: ["main", "model/**", "research/**"]
   pull_request:
     branches: ["main", "model/**"]
   workflow_dispatch:
