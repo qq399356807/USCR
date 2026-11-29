@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0 — development
+
+- Added a construct-to-indicator operationalization matrix for six functional domains and the C/S/A/P layers.
+- Added measurement safeguards separating observed indicators, construct estimates, functional model states, and phenomenal claims.
+- Added a preregistration template with competing hypotheses, null models, effect thresholds, analysis plans, ethics, and explicit failure criteria.
+- Added a theory-comparison protocol that aligns explananda, distinguishes explanatory levels, and grades claim-specific evidence.
+- Expanded the evidence matrix with 2025 theory-comparison methodology and the 2026 IIT / neurorepresentationalism / active-inference adversarial collaboration review.
+- Updated the research roadmap to distinguish completed operationalization planning from empirical studies that have not begun.
+
 ## 0.3.0 — development
 
 - Added explicit product, additive, and minimum presentation aggregation rules.
@@ -34,4 +43,4 @@
 
 ## Status
 
-These are exploratory software development versions. No version is an empirically validated theory of consciousness. The 0.3.0 branch is not a formal public release.
+These are exploratory software development versions. No version is an empirically validated theory of consciousness. The 0.3.0 and 0.4.0 branches are development snapshots, not formal public releases.
