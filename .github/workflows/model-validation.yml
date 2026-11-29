@@ -4,7 +4,7 @@ on:
   push:
     branches: ["main", "model/**"]
   pull_request:
-    branches: ["main"]
+    branches: ["main", "model/**"]
   workflow_dispatch:
 
 permissions:
@@ -14,6 +14,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         python-version: ["3.10", "3.11", "3.12"]
     steps:
@@ -24,13 +25,17 @@ jobs:
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
       - name: Run smoke simulation
-        run: python -m models.presentation_model --outdir outputs --replicates 3 --steps 30
+        run: python -m models.presentation_model --outdir outputs --replicates 3 --steps 30 --revision ${{ github.sha }}
       - name: Verify reproducibility manifest
-        run: test -s outputs/run_manifest.json
+        run: |
+          test -s outputs/run_manifest.json
+          python -c "import json; d=json.load(open('outputs/run_manifest.json')); assert d['model_version'] == '0.3.0'; assert d['revision'] != 'unspecified'; assert d['aggregation_rule'] == 'product'"
       - name: Run sensitivity smoke test
         run: python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 30
       - name: Run nested model comparison smoke test
         run: python -m models.model_comparison --out outputs/model_comparison.csv --steps 30
+      - name: Run aggregation comparison smoke test
+        run: python -m models.aggregation_analysis --out outputs/aggregation_comparison.csv --steps 30
       - name: Upload simulation outputs
         if: always()
         uses: actions/upload-artifact@v4
