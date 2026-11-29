@@ -1,6 +1,16 @@
 # Changelog
 
-## v0.2 development branch
+## 0.3.0 — development
+
+- Added explicit product, additive, and minimum presentation aggregation rules.
+- Added deterministic aggregation-rule comparison across the four synthetic scenarios.
+- Added assumptions register, decision log, limitations/risk register, and release policy.
+- Added validation for nonpositive step counts and invalid model parameter ranges.
+- Added source revision field and explicit aggregation rule to the run manifest.
+- Aligned project metadata and README with the 0.3.0 development version.
+- Expanded CI pull-request branch filters and smoke tests for aggregation comparison.
+
+## 0.2.0 — development
 
 - Added deterministic one-at-a-time parameter sensitivity analysis.
 - Added four nested descriptive model variants.
@@ -9,7 +19,7 @@
 - Added run manifest output recording seed, scenario list, parameter values, dimensions, and run settings.
 - Added research governance, validation checklist, architecture notes, and contribution guidance.
 
-## v0.1
+## 0.1.0
 
 - Added six-dimension functional-presentation state-space model.
 - Added balanced, acute-threat, chronic-threat, and recovery schedules.
@@ -18,4 +28,4 @@
 
 ## Status
 
-Versions are exploratory software releases. No version is an empirically validated theory of consciousness.
+These are exploratory software development versions. No version is an empirically validated theory of consciousness. The 0.3.0 branch is not a formal public release.
