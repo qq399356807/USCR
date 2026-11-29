@@ -7,6 +7,7 @@
 - Added assumptions register, decision log, limitations/risk register, and release policy.
 - Added theory glossary, core hypothesis decomposition, competing explanations, operationalization plan, research roadmap, explicit falsifiability protocol, and initial verified evidence matrix.
 - Added release-readiness register and parameter-sensitivity documentation.
+- Added an internal conceptual manuscript draft that separates ontological claims from functional modeling and measurement.
 - Added validation for nonpositive step counts and invalid model parameter ranges.
 - Added source revision field and explicit aggregation rule to the run manifest.
 - Aligned project metadata and README with the 0.3.0 development version.
