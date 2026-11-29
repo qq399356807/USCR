@@ -127,16 +127,16 @@ Dehaene, S., & Changeux, J.-P. (2011). Experimental and theoretical approaches t
 
 Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
 
-Lamme, V. A. F. (2006). Towards a true neural stance on consciousness. *Trends in Cognitive Sciences, 10*(11), 494–501. https://doi.org/10.1016/j.tics.2006.09.001
-
 Jimenez, M., Prieto, A., Hinojosa, J. A., & Montoro, P. R. (2025). Consciousness Under the Spotlight: The Problem of Measuring Subjective Experience. *Wiley Interdisciplinary Reviews: Cognitive Science, 16*(1), e1697. https://doi.org/10.1002/wcs.1697
 
 Kronemer, S. I., Bandettini, P. A., & Gonzalez-Castillo, J. (2025). Sleuthing subjectivity: a review of covert measures of consciousness. *Nature Reviews Neuroscience, 26*, 476–496. https://doi.org/10.1038/s41583-025-00934-1
+
+Lamme, V. A. F. (2006). Towards a true neural stance on consciousness. *Trends in Cognitive Sciences, 10*(11), 494–501. https://doi.org/10.1016/j.tics.2006.09.001
 
 Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4), 435–450. https://doi.org/10.2307/2183914
 
 Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
 
-Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience, 5*, 42. https://doi.org/10.1186/1471-2202-5-42
-
 Shani, I. (2015). Cosmopsychism: A Holistic Approach to the Metaphysics of Experience. *Philosophical Papers, 44*(3), 389–437. https://doi.org/10.1080/05568641.2015.1106709
+
+Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience, 5*, 42. https://doi.org/10.1186/1471-2202-5-42
