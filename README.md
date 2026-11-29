@@ -60,6 +60,15 @@ python -m unittest discover -s tests -v
 
 所有参数和情景均为说明性设计值，尚未通过经验数据拟合。重复模拟范围不是总体置信区间。模型不是临床工具、意识检测器，也不能作为意识死后延续与否的证据。
 
+## 理论、文献与操作化
+
+- [核心假说与边界](docs/theory/core-hypotheses.md)
+- [竞争性解释](docs/theory/competing-models.md)
+- [操作化与候选指标](docs/theory/operationalization.md)
+- [研究路线与阶段门槛](docs/experiments/research-roadmap.md)
+- [文献综述方法](docs/literature/review-methodology.md)
+- [初始证据矩阵与核验书目](docs/literature/evidence-matrix.md)
+
 ## 假设、治理与发布
 
 - [研究协议](docs/methodology/research-protocol.md)
