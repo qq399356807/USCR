@@ -36,6 +36,8 @@ The claim that consciousness-related properties are fundamental can take differe
 
 The proposal here does not yet choose among these options. It does not assert that every object is a subject, that fundamental particles have human-like experience, or that the universe forms one unified subject. Those are distinct claims and would require separate arguments. Shani (2015) offers one developed holistic cosmopsychist proposal, but a philosophical articulation of this kind is not empirical evidence for the view.
 
+At its present level of abstraction, H1 is not yet a distinct metaphysical position. It is best treated as an umbrella hypothesis family whose central question is whether a consciousness-related or proto-phenomenal aspect belongs to foundational reality and how local organization relates to individual forms of experience. This formulation overlaps with parts of cosmopsychism, panprotopsychism, neutral monism, and filter/realization proposals. Its potentially distinctive contribution is the explicit separation of a universe-level ontological claim from a system-level account of differentiation and functional access. That separation is a framework for comparison, not proof of theoretical novelty. A defensible novelty claim requires a broader review and a clearer set of commitments that distinguish H1 from existing positions.
+
 ## 3. The layered proposal
 
 The framework separates five claims.
