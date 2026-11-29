@@ -1,9 +1,12 @@
 # Release readiness register
 
-**Current target:** 0.6.0 development snapshot (measurement-scheme local-rank audit; executable model lineage remains 0.3.0)  
+**Current target:** 0.7.0 development snapshot (randomized parameter-sensitivity screen; executable model lineage remains 0.3.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v0.7 adds seeded randomized one-factor-at-a-time parameter-space trajectories and elementary-effect summaries for four synthetic scenarios.
+- [x] Added deterministic tests and CI smoke checks; the ±20% region remains illustrative and does not quantify empirical uncertainty or parameter identifiability.
 
 - [x] v0.6 adds analytic local-Jacobian rank comparisons for composite-only and independently augmented observation schemes.
 - [x] v0.6 documents the branch-specific local behavior and nondifferentiability of minimum aggregation.
@@ -60,5 +63,6 @@ The development history is intentionally stacked:
 4. PR #4 builds on the v0.3 branch and introduces v0.4 research-methodology documents.
 5. PR #5 builds on the v0.4 branch and introduces v0.5 identifiability and mathematical audit documents.
 6. PR #6 builds on the v0.5 branch and introduces v0.6 measurement-scheme local-rank analysis.
+7. PR #7 builds on the v0.6 branch and introduces v0.7 randomized parameter-sensitivity screening.
 
 The PRs remain open drafts. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.
