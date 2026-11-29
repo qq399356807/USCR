@@ -135,6 +135,17 @@ Deliverables:
 
 Gate: do not claim a distinct ontology until one candidate is selected, its bridge and individuation account are defended, and at least one risky consequence differs from the closest competitors. A filter metaphor is not a transmission mechanism. Programme A results cannot validate Programme B.
 
+## Stage 2J — Release blocker audit and publication gate
+**Status:** v1.4 blocker inventory completed; no formal release is authorized or technically ready.
+
+Deliverables:
+- current status of the stacked PR chain and exact-head CI validation;
+- separation of software release requirements from scientific manuscript publication requirements;
+- explicit rights/license, author/citation, integration, human re-authorship, review, and venue-policy gates;
+- a list of tasks that can be automated versus decisions requiring the responsible human maintainer/author.
+
+Gate: do not infer a license, author list, PR merge, version tag, or submission approval. A successful CI run is not a scientific validation or a formal release.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 
