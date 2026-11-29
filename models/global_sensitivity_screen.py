@@ -11,7 +11,7 @@ from dataclasses import replace
 from pathlib import Path
 from statistics import mean, pstdev
 
-from .presentation_model import DIMENSIONS, Parameters, run_trajectory
+from .presentation_model import MODEL_VERSION, Parameters, run_trajectory
 
 PARAMETERS = (
     "learning_rate", "recovery_rate", "damage_rate", "stress_memory",
@@ -30,7 +30,7 @@ def _metrics(final):
     }
 
 
-def analyze(steps=120, trajectories=20, seed=20261129, relative_range=0.2):
+def analyze(steps=120, trajectories=20, seed=20261129, relative_range=0.2, revision="unspecified"):
     if steps < 1 or trajectories < 2:
         raise ValueError("steps must be positive and trajectories must be at least 2")
     if not 0 < relative_range < 1:
@@ -78,12 +78,17 @@ def analyze(steps=120, trajectories=20, seed=20261129, relative_range=0.2):
             for metric in METRICS:
                 values = effects[(scenario, parameter, metric)]
                 rows.append({
+                    "model_version": MODEL_VERSION,
+                    "revision": revision,
+                    "seed": seed,
+                    "steps": steps,
                     "scenario": scenario,
                     "parameter": parameter,
                     "metric": metric,
                     "trajectories": len(values),
                     "range_low": bounds[parameter][0],
                     "range_high": bounds[parameter][1],
+                    "relative_range": relative_range,
                     "mu": mean(values),
                     "mu_star": mean(abs(x) for x in values),
                     "sigma": pstdev(values),
@@ -99,8 +104,9 @@ def main():
     parser.add_argument("--trajectories", type=int, default=20)
     parser.add_argument("--seed", type=int, default=20261129)
     parser.add_argument("--relative-range", type=float, default=0.2)
+    parser.add_argument("--revision", default="unspecified")
     args = parser.parse_args()
-    rows = analyze(args.steps, args.trajectories, args.seed, args.relative_range)
+    rows = analyze(args.steps, args.trajectories, args.seed, args.relative_range, args.revision)
     path = Path(args.out)
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as handle:
