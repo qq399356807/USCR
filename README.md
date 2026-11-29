@@ -63,6 +63,7 @@ python -m unittest discover -s tests -v
 
 ## 理论、文献与操作化
 
+- [术语定义](docs/theory/definitions.md)
 - [核心假说与边界](docs/theory/core-hypotheses.md)
 - [竞争性解释](docs/theory/competing-models.md)
 - [操作化与候选指标](docs/theory/operationalization.md)
