@@ -2,6 +2,8 @@
 
 **Checked:** 2026-11-29.
 **Status:** release preparation audit; no merge, tag, license, submission, or publication action performed.
+
+> **Historical snapshot — superseded for current repository status.** This v1.4 audit records the state at its original review point, before the later integration of PRs #1–#19. Its statements that PRs #1–#13 remain open/unmerged and that integration is incomplete are historical, not current. For present-day status, use [`release-readiness.md`](release-readiness.md). The original observations and decisions below are retained as an audit trail.
 **Purpose:** separate work that can be completed in the repository from decisions that require the responsible human maintainer/author.
 
 ## 1. Executive status
