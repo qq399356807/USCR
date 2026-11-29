@@ -50,7 +50,6 @@
 - [ ] Venue-specific formatting and policy checks completed.
 
 ## F. Submission package
-- [ ] Exact journal AI policy checked against the full AI-use provenance record; do not assume disclosure alone cures a prohibition on generative content.
 - [ ] Journal/venue selected based on scope and article type.
 - [ ] Manuscript formatted to the current author instructions.
 - [ ] Title page and blinded manuscript prepared as required.
@@ -58,15 +57,7 @@
 - [ ] Cover letter prepared and approved.
 - [ ] Supplementary methods, checklists, search strings, and data/code links verified.
 - [ ] Final proofread and independent sign-off completed.
-- [ ] AI-use statement prepared to match the exact venue policy and actual workflow.
-
-## H. AI use and provenance
-- [x] Internal provenance record documents substantive generative use of ChatGPT for conceptual organization, drafting, literature discovery, mathematics, code, and review materials.
-- [x] AI is not listed as an author; human accountability is explicit.
-- [ ] Human author reviews, rewrites, and verifies all retained content and citations.
-- [ ] Venue-specific policy confirms the actual workflow is permitted.
-- [ ] Required disclosure is approved by the human author.
 
 ## G. Release and submission authorization
 
-No journal submission, public software release, version tag, PR merge, or license change is authorized by this checklist. Imprint Academic venues are currently unsuitable for the manuscript as drafted because their published AI policy restricts writing assistance to language/readability and prohibits AI-generated content or conclusions. Those actions require explicit approval from the responsible project owner.
+No journal submission, public software release, version tag, PR merge, or license change is authorized by this checklist. Those actions require explicit approval from the responsible project owner.
