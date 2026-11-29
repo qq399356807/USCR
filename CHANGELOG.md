@@ -1,5 +1,12 @@
 # Changelog
 
+## Release candidate preparation — software 0.4.0 (not yet released)
+
+- Prepared the MIT license and `CITATION.cff` on a dedicated candidate branch, based on the maintainer-authorized baseline commit.
+- Declared the MIT license in package metadata and linked the license/citation files from the README.
+- This is release preparation only: the candidate requires CI, final review, and separate approval of its exact commit before merge to `main`, tagging, or publication.
+
+
 ## 1.9.0 — development (falsifiability and empirical-validation plan; no model/API change)
 
 - Added a claim-by-claim testability register for H1-A–H1-D and H2-A–H2-C, with rival explanations, discriminating-prediction requirements, and stop rules.
