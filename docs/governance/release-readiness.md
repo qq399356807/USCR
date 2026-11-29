@@ -1,9 +1,12 @@
 # Release readiness register
 
-**Current target:** 1.4.0 development snapshot (release blocker audit; executable model lineage remains 0.3.0)  
+**Current target:** 1.5.0 development snapshot (v0.4.0 access output; formal release still blocked by rights and authorship gates)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v1.5 adds per-dimension access A to model trajectories, CSV, summary JSON, and analysis outputs; package/model version is 0.4.0.
+- [x] v1.5 adds boundedness and output-schema tests; exact-head CI for this branch is pending.
 
 - [x] v1.4 distinguishes software reproducibility from scientific publication readiness and records the unresolved rights, authorship, integration, and review gates.
 
