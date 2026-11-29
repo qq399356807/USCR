@@ -49,6 +49,8 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: model-output-python-${{ matrix.python-version }}
-          path: outputs/
+          name: model-validation-python-${{ matrix.python-version }}
+          path: |
+            outputs/
+            dist/
           if-no-files-found: warn
