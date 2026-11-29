@@ -41,6 +41,8 @@ def analyze(steps=120, trajectories=20, seed=20261129, relative_range=0.2, revis
                getattr(baseline, name) * (1+relative_range))
         for name in PARAMETERS
     }
+    if bounds["stress_memory"][1] > 1.0:
+        raise ValueError("relative_range would place stress_memory above its allowed maximum")
     effects = {
         (scenario, parameter, metric): []
         for scenario in SCENARIOS for parameter in PARAMETERS for metric in METRICS
