@@ -8,9 +8,9 @@
 - [x] Latest verified `main` head: `ee0576df2d2c0e2d8f8ad77b408e5e13e28733dc`.
 - [x] Package metadata remains `0.4.0` and classifies the project as `Pre-Alpha`; research documentation is at v1.9.0. These are separate version tracks.
 - [x] MIT has been selected by the maintainer, and one author (Bai Yunpeng) has been confirmed. Selection is not a signed license grant or proof of rights ownership.
-- [ ] Copyright ownership and provenance of all repository code, prose, figures, data, and third-party materials remain to be verified by the rights holder.
-- [ ] No `LICENSE` or `CITATION.cff` is present on `main`; do not add an operative MIT license or copyright notice until rights are verified and the responsible person signs off.
-- [ ] No GitHub Release or release tag has been created. Formal public release remains unauthorized pending the rights/attribution gate.
+- [x] On 2026-11-29, the maintainer explicitly confirmed that repository code, prose, figures, and data are original or that the required rights for use, modification, and redistribution have been obtained.
+- [ ] The rights-holder confirmation is recorded, but the author's personal signature/date on the rights-and-attribution declaration is still pending. `LICENSE` and `CITATION.cff` must not be merged to `main` until that signature is supplied and checked.
+- [ ] No GitHub Release or release tag has been created. Formal public release remains unauthorized pending the author's signature and explicit release approval.
 
 **Current target:** Pre-Alpha software snapshot (package 0.4.0; research documentation v1.9.0)  
 **Status:** technically validated on the current main head; not yet cleared for formal public release.
