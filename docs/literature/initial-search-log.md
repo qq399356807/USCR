@@ -21,6 +21,8 @@
 - "Thomas Nagel 1974 What is it like to be a bat Philosophical Review DOI"
 - "David Chalmers 1995 Facing up to the problem of consciousness Journal of Consciousness Studies"
 - "Lamme 2006 Towards a true neural stance on consciousness DOI"
+- "William James brain transmission theory filter theory consciousness brain transmission theory philosophy"
+- "A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness"
 
 ## Source families consulted
 
