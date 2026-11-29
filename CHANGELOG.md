@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0 — development (randomized sensitivity screen; model API unchanged)
+
+- Added seeded randomized one-factor-at-a-time trajectories through the illustrative seven-parameter region.
+- Added signed mean, mean absolute elementary effect, and dispersion summaries across four synthetic scenarios and four output metrics.
+- Added deterministic tests and CI smoke checks.
+- Documented that the ±20% range is illustrative, the method is not a formal Sobol decomposition, and sensitivity does not establish identifiability or empirical uncertainty.
+
+
 ## 0.6.0 — development (measurement-scheme audit; model API unchanged)
 
 - Added an analytic local-Jacobian rank audit for observation schemes involving composite P and independently observed C/S/A factors.
