@@ -38,3 +38,12 @@ Even if all software gates pass, the central universe-level consciousness hypoth
 ## Governance note
 
 No license, maintainer identity, or legal ownership terms are inferred from the fact that the repository is public. These are explicit release decisions and must not be fabricated by automation.
+
+## Integration sequence
+
+The development history is intentionally stacked:
+1. PR #1 introduces v0.1 against `main`.
+2. PR #2 builds on the v0.1 branch and introduces v0.2.
+3. PR #3 builds on the v0.2 branch and introduces v0.3.
+
+The PRs remain open drafts. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.
