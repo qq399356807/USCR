@@ -96,7 +96,7 @@ The taxonomy and problem descriptions below are grounded in established philosop
 - Goff, P., Seager, W., & Allen-Hermanson, S. (2026). "Panpsychism." *The Stanford Encyclopedia of Philosophy*, Summer 2026 Edition. https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
 - Alter, T., & Pereboom, D. (2023). "Russellian Monism." *The Stanford Encyclopedia of Philosophy*, Fall 2023 Edition. https://plato.stanford.edu/archives/fall2023/entries/russellian-monism/
 - Stubenberg, L., & Wishon, D. (2023). "Neutral Monism." *The Stanford Encyclopedia of Philosophy*, Winter 2023 Edition. https://plato.stanford.edu/archives/win2023/entries/neutral-monism/
-- O'Connor, T., & Wong, H. Y. "Emergent Properties." *The Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/properties-emergent/
+- O’Connor, T. (2021). "Emergent Properties." *The Stanford Encyclopedia of Philosophy*, Winter 2021 Edition. https://plato.stanford.edu/archives/win2021/entries/properties-emergent/
 - Shani, I. (2015). "Cosmopsychism: A Holistic Approach to the Metaphysics of Experience." *Philosophical Papers, 44*(3), 389–437. https://doi.org/10.1080/05568641.2015.1106709
 - Miller, G. (2017). "Can Subjects Be Proper Parts of Subjects? The De-Combination Problem." *Ratio, 31*(2), 137–154. https://doi.org/10.1111/rati.12166
 - Rouleau, N., & Cimino, N. (2022). "A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness." *NeuroSci, 3*(3), 440–456. https://doi.org/10.3390/neurosci3030032
