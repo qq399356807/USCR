@@ -1,23 +1,18 @@
 # Release readiness register
 
-## Latest verification correction (2026-11-29)
+## Current release-candidate status (2026-11-29)
 
-- [x] PR #20 merged to `main` as `ee0576df2d2c0e2d8f8ad77b408e5e13e28733dc`; it adds finite-value and unit-interval validation to the synthetic identifiability audit, with regression tests.
-- [x] PR #20 CI passed on Python 3.10, 3.11, and 3.12: https://github.com/qq399356807/USCR/actions/runs/46252478816
-- [x] Post-merge `main` CI passed on Python 3.10, 3.11, and 3.12, including source/wheel builds, installed-wheel smoke tests, unit tests, all analysis smoke checks, and reproducibility-manifest checks: https://github.com/qq399356807/USCR/actions/runs/46252834029
-- [x] Latest verified `main` head: `ee0576df2d2c0e2d8f8ad77b408e5e13e28733dc`.
-- [x] Package metadata remains `0.4.0` and classifies the project as `Pre-Alpha`; research documentation is at v1.9.0. These are separate version tracks.
-- [x] MIT has been selected by the maintainer, and one author (Bai Yunpeng) has been confirmed. Selection is not a signed license grant or proof of rights ownership.
-- [x] On 2026-11-29, the maintainer explicitly confirmed that repository code, prose, figures, and data are original or that the required rights for use, modification, and redistribution have been obtained.
-- [x] A completed rights/attribution declaration was received on 2026-11-29; the uploaded Markdown has the author's name entered in the signature field and is dated 2026-11-29. This records receipt of the author's declaration, not independent legal authentication. The signed copy is retained outside the public repository.
-- [ ] No `LICENSE` or `CITATION.cff` is present on `main`; add them only after final review of the exact release candidate and explicit maintainer approval.
-- [ ] No GitHub Release or release tag has been created. Formal public release remains unauthorized pending explicit approval of the exact release candidate.
+- [x] The maintainer authorized release preparation against baseline commit `1a5abedddc61821ae54c199091d9f55488618f41` in a separate conversation confirmation on 2026-11-29.
+- [x] The public `main` branch was verified to point to that exact baseline when preparation began.
+- [x] A dedicated branch, `release/prepare-0.4.0-candidate`, was created from that exact commit.
+- [x] Prepared `LICENSE` (MIT), `CITATION.cff`, package license metadata, README links, and candidate changelog notes on that branch.
+- [ ] Run CI on the candidate and review the complete final diff.
+- [ ] Obtain the maintainer's explicit approval of the resulting exact candidate commit before merging to `main`, tagging, creating a GitHub Release, or publishing a package.
+- [ ] Confirm the intended release version and publication date at final review; package metadata currently remains `0.4.0` and classifies the project as `Pre-Alpha`.
 
-**Current target:** Pre-Alpha software snapshot (package 0.4.0; research documentation v1.9.0)  
-**Status:** technically validated on the current main head; not yet cleared for formal public release.
+**Authorization boundary:** The approval of baseline `1a5abedddc61821ae54c199091d9f55488618f41` authorizes preparation from that baseline only. It does not authorize the new candidate commit or any subsequent changes. The prepared license and citation files are currently confined to the candidate branch; no release tag, GitHub Release, package publication, or change to `main` has been made.
 
-**Current target:** 1.9.0 development snapshot (falsifiability and empirical-validation plan; executable model version 0.4.0)  
-**Status:** not yet approved for formal publication.
+**Scientific boundary:** The project remains an exploratory, non-empirically-validated functional model. CI and software checks do not establish empirical validity, consciousness, or the project's universe-level hypotheses.
 
 ## Completed in the development branch
 
@@ -115,7 +110,7 @@
 - [ ] Verify every README/document link and command from a clean checkout.
 - [ ] Run all documented commands with a fixed seed and archive the resulting outputs and manifest.
 - [x] The maintainer selected MIT and submitted a completed rights/attribution declaration dated 2026-11-29. The repository remains unlicensed until the exact release candidate is reviewed and explicitly approved.
-- [x] The maintainer confirmed one author, Bai Yunpeng, as first and corresponding author; [ ] verify final citation metadata and add `CITATION.cff` only after the required author details are approved.
+- [x] The maintainer confirmed one author, Bai Yunpeng, as first and corresponding author; `CITATION.cff` is prepared on the candidate branch and awaits candidate review.
 - [ ] Decide whether a software-only release is appropriate while empirical validation remains absent; if so, label it clearly as exploratory and not scientifically validated.
 - [ ] If publishing the conceptual paper, complete the [manuscript submission readiness checklist](../publication/manuscript-readiness.md), including full literature review, author metadata, venue formatting, and independent scholarly review.
 - [ ] Obtain final maintainer approval before merging, tagging, or publishing a release.
