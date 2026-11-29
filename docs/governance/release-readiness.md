@@ -112,26 +112,26 @@ Even if all software gates pass, the central universe-level consciousness hypoth
 
 No license, maintainer identity, or legal ownership terms are inferred from the fact that the repository is public. These are explicit release decisions and must not be fabricated by automation.
 
-## Integration sequence
+## Integration status
 
-The development history is intentionally stacked:
-1. PR #1 introduces v0.1 against `main`.
-2. PR #2 builds on the v0.1 branch and introduces v0.2.
-3. PR #3 builds on the v0.2 branch and introduces v0.3.
-4. PR #4 builds on the v0.3 branch and introduces v0.4 research-methodology documents.
-5. PR #5 builds on the v0.4 branch and introduces v0.5 identifiability and mathematical audit documents.
-6. PR #6 builds on the v0.5 branch and introduces v0.6 measurement-scheme local-rank analysis.
-7. PR #7 builds on the v0.6 branch and introduces v0.7 randomized parameter-sensitivity screening.
-8. PR #8 builds on the v0.7 branch and introduces v0.8 ontology comparison and bridge-principle analysis.
-9. PR #9 builds on the v0.8 branch and introduces v0.9 literature review protocol and templates.
-10. PR #10 builds on the v0.9 branch and introduces v1.0 internal publication review and submission checklist.
-11. PR #11 builds on the v1.0 branch and introduces v1.1 AI-use provenance and venue-policy audit.
-12. PR #12 builds on the v1.1 branch and introduces v1.2 evidence audit and research-question register.
-13. PR #13 builds on the v1.2 branch and introduces v1.3 ontology bridge audit and claim decomposition.
-14. PR #14 builds on the v1.3 branch and introduces v1.4 release blocker audit.
-15. PR #15 builds on the v1.4 branch and introduces v0.4.0 access output schema.
-16. PR #16 builds on the v1.5 branch and introduces v1.6 journal venue-fit ranking.
-17. PR #17 builds on the v1.6 branch and corrects the v1.7 Taylor & Francis AI-drafting policy assessment.
-18. PR #18 builds on the v1.7 branch and introduces v1.8 human-authorship handoff workbook.\n19. PR #19 builds on the v1.8 branch and introduces v1.9 independent falsifiability and empirical-validation plan.
+- [x] PR #1–#19 have been merged into `main` in dependency order using merge commits.
+- [x] The resulting integration commit `f295fd2d0d85eb193f769957ad959fde40ac1a6c` passed the full Python 3.10, 3.11, and 3.12 CI matrix: https://github.com/qq399356807/USCR/actions/runs/46248416160
+- [x] The v1.9 research design and its README, changelog, roadmap, and release-readiness updates are present on `main`.
+- [x] All 60 relative Markdown links in the integrated README resolve against the repository tree.
+- [ ] Re-run and record CI on the final documentation-synchronized `main` head.
+- [ ] Decide and add a software license; this is a legal/rights-holder decision and is intentionally not inferred.
+- [ ] Confirm maintainer/author identity, attribution, author order, affiliations, and `CITATION.cff`; these are not invented.
+- [ ] Complete the independent scoping review, empirical validation, and external scholarly review before making corresponding scientific or publication claims.
+- [ ] Complete human-authored manuscript and venue-specific authorship/AI declarations before journal submission.
 
-PRs #1–#19 remain open drafts and are unmerged. After the earlier layer is reviewed and integrated, later PR base branches must be retargeted to the updated integration branch and revalidated. Do not merge a later layer while its prerequisite branch is not integrated.
+## Separate release tracks
+
+### Exploratory software release
+The source tree is integrated and the CI matrix passes, but a public versioned software release remains blocked by the unresolved license/rights decision and attribution metadata. A release must retain the pre-alpha and non-validated status, and must not be described as a consciousness detector, clinical tool, or evidence for a universe-level ontology.
+
+### Scholarly publication
+The manuscript is not submission-ready. The existing AI-assisted draft must not be submitted as if it were independently human-authored. Human authors must independently develop and write the argument, verify every source, complete declarations, and obtain external scholarly review. No editor contact or journal submission has been made.
+
+## Final scientific boundary
+
+The functional simulator is a synthetic exploratory model, not an empirically validated measure of consciousness. H1/H2 universe-level claims remain speculative and empirically underdetermined. Software integration and CI success do not establish phenomenal consciousness, a cosmic subject, or post-mortem consciousness.
