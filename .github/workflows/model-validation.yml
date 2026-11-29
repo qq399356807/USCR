@@ -31,11 +31,11 @@ jobs:
           test -s outputs/run_manifest.json
           python -c "import json; d=json.load(open('outputs/run_manifest.json')); assert d['model_version'] == '0.3.0'; assert d['revision'] != 'unspecified'; assert d['aggregation_rule'] == 'product'"
       - name: Run sensitivity smoke test
-        run: python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 30
+        run: python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 30 --revision ${{ github.sha }}
       - name: Run nested model comparison smoke test
-        run: python -m models.model_comparison --out outputs/model_comparison.csv --steps 30
+        run: python -m models.model_comparison --out outputs/model_comparison.csv --steps 30 --revision ${{ github.sha }}
       - name: Run aggregation comparison smoke test
-        run: python -m models.aggregation_analysis --out outputs/aggregation_comparison.csv --steps 30
+        run: python -m models.aggregation_analysis --out outputs/aggregation_comparison.csv --steps 30 --revision ${{ github.sha }}
       - name: Upload simulation outputs
         if: always()
         uses: actions/upload-artifact@v4
