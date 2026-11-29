@@ -5,6 +5,7 @@
 - Added seeded randomized one-factor-at-a-time trajectories through the illustrative seven-parameter region.
 - Added signed mean, mean absolute elementary effect, and dispersion summaries across four synthetic scenarios and four output metrics.
 - Added deterministic tests and CI smoke checks.
+- Recorded model version, source revision, seed, step count, and parameter range in sensitivity output; rejected ranges that violate the stress-memory bound.
 - Documented that the ±20% range is illustrative, the method is not a formal Sobol decomposition, and sensitivity does not establish identifiability or empirical uncertainty.
 - Integrated v0.5–v0.7 mathematical-audit results and limits into the conceptual manuscript and Chinese abstract.
 - Expanded the evidence matrix and targeted search log with verified general methods references on structural/practical identifiability and observability.
