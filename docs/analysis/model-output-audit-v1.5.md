@@ -12,7 +12,7 @@ The step function now returns four dimension-level dictionaries:
 - capacity: $C_i$, the model's learned capacity reserve;
 - integrity: $S_i$, the model's supporting-structure reserve.
 
-The access value is still not stored as persistent state. It is recalculated at each time step and copied into that step's trajectory result. This makes the modeled access pathway inspectable without changing the state-transition equations.
+The access value is still not stored as persistent state. It is recalculated at each time step and copied into that step's trajectory result. Because the access equation depends on environmental inputs and parameters rather than the selected P aggregation rule, access trajectories are invariant across product, additive, and minimum aggregation for identical inputs and seeds. A regression test checks this invariant. This makes the modeled access pathway inspectable without changing the state-transition equations.
 
 ## 2. Output schema changes
 
