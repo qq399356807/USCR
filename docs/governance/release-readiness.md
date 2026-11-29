@@ -1,9 +1,11 @@
 # Release readiness register
 
-**Current target:** 1.7.0 development snapshot (corrective venue-policy review; executable model version 0.4.0)  
+**Current target:** 1.8.0 development snapshot (human authorship handoff; executable model version 0.4.0)  
 **Status:** not yet approved for formal publication.
 
 ## Completed in the development branch
+
+- [x] v1.8 provides a blank human-authorship and submission workbook; no human re-authorship is claimed complete.
 
 - [x] v1.7 corrects the Taylor & Francis policy interpretation: the current AI-drafted manuscript is not eligible as-is for Philosophical Psychology; human first-drafting/re-authorship is required.
 
