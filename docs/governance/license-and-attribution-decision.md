@@ -1,6 +1,6 @@
 # License, attribution, and citation decisions
 
-**Status:** MIT selected; formal application pending rights and provenance verification and the responsible author's signature.
+**Status:** MIT selected; maintainer confirmed rights/provenance on 2026-11-29; formal application pending the author's personal signature and date.
 
 ## 1. Maintainer decisions already confirmed
 
@@ -12,9 +12,11 @@
 - ORCID: not supplied.
 - Proposed copyright line, only if ownership is verified: `Copyright (c) 2026 Bai Yunpeng`.
 
-These are recorded decisions and proposed metadata. They do not by themselves establish legal ownership, complete a signature, or authorize adding an operative license or creating a public release.
+The maintainer explicitly confirmed on 2026-11-29 that repository code, prose, figures, and data are original or that the required rights for use, modification, and redistribution have been obtained. This is a recorded maintainer representation, not independent legal verification. The personal signature/date on the declaration and explicit release approval remain outstanding.
 
-## 2. Rights and provenance checks still required
+## 2. Rights and provenance confirmation recorded
+
+The maintainer has confirmed the repository-wide rights/provenance statement above. Retain the underlying source records and permissions where applicable. This confirmation has not been independently audited.
 
 Before adding `LICENSE` or a copyright notice, the responsible rights holder must verify:
 
@@ -28,12 +30,11 @@ The Python runtime dependencies are currently empty, but this does not establish
 
 ## 3. Formalization steps after verification
 
-1. The rights holder confirms the provenance and ownership facts above.
-2. The responsible author signs and dates the rights/attribution confirmation using the actual signing date.
-3. Add the MIT license text with the verified copyright holder and year.
-4. Add or finalize `CITATION.cff` using the confirmed author name, affiliation, contact, canonical project title, repository URL, and the actual release version/date when known.
-5. Re-run CI and review the exact release commit.
-6. Obtain explicit approval before creating a public GitHub Release or publishing a package.
+1. The responsible author personally signs and dates the rights/attribution confirmation using the actual signing date.
+2. Add the MIT license text with the confirmed copyright holder and year.
+3. Add or finalize `CITATION.cff` using the confirmed author name, affiliation, contact, canonical project title, repository URL, and the actual release version/date when known.
+4. Re-run CI and review the exact release commit.
+5. Obtain explicit approval before creating a public GitHub Release or publishing a package.
 
 No one should sign on the author's behalf. The signature field in the confirmation document must remain blank until the author personally signs.
 
