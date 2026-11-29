@@ -44,11 +44,11 @@ A parameter may be highly influential in this simulator yet impossible to estima
 ## 5. Reproducibility
 
 ```bash
-python -m models.global_sensitivity_screen --out outputs/global_sensitivity_screen.csv --steps 120 --trajectories 20 --seed 20261129 --relative-range 0.2
+python -m models.global_sensitivity_screen --out outputs/global_sensitivity_screen.csv --steps 120 --trajectories 20 --seed 20261129 --relative-range 0.2 --revision "$(git rev-parse HEAD)"
 python -m unittest discover -s tests -v
 ```
 
-The output is deterministic for a fixed code revision and seed. The script records the design range and interpretation in every row. It does not use empirical participant or clinical data.
+The output is deterministic for a fixed code revision and seed. Each row records the model version, source revision, seed, step count, parameter range, and interpretation. It does not use empirical participant or clinical data.
 
 ## 6. Next step
 
