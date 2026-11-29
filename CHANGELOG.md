@@ -1,11 +1,11 @@
 # Changelog
 
-## Release candidate preparation — software 0.4.0 (not yet released)
+## 0.4.0 — Pre-Alpha software release preparation (merged; GitHub Release not yet published)
 
-- Prepared the MIT license and `CITATION.cff` on a dedicated candidate branch, based on the maintainer-authorized baseline commit.
-- Declared the MIT license in package metadata and linked the license/citation files from the README.
-- This is release preparation only: the candidate requires CI, final review, and separate approval of its exact commit before merge to `main`, tagging, or publication.
-
+- Added the MIT license and `CITATION.cff`, declared the license in package metadata, and linked both files from the README.
+- Merged through PR #22. Merge commit: `d7f53cc1fccde4c933b8ca32d6bd7e8fb607290d`; candidate commit: `c03f326405ec16c7bbd5224e45fbed6b5a111288`.
+- Post-merge CI passed on Python 3.10, 3.11, and 3.12 (workflow run 46255240480).
+- This entry records repository integration, not a published Git tag, GitHub Release, or package upload. The project remains Pre-Alpha and has no empirical validation.
 
 ## 1.9.0 — development (falsifiability and empirical-validation plan; no model/API change)
 
