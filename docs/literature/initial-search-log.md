@@ -1,0 +1,44 @@
+# Initial literature search log
+
+**Search date:** 2026-11-29  
+**Search type:** targeted exploratory search; not a systematic review and not PRISMA-compliant.
+
+## Search questions
+
+1. How do contemporary consciousness theories differ in explanatory target and empirical commitment?
+2. What are the known difficulties in measuring subjective experience?
+3. How are panpsychism, cosmopsychism, and panprotopsychism distinguished?
+4. What are foundational sources for global workspace, integrated information, and recurrent-processing accounts?
+
+## Search strings used
+
+- "consciousness theories global neuronal workspace integrated information theory adversarial collaboration 2025"
+- "neural correlates of consciousness operational definitions measurement consciousness review 2024 2025"
+- "panpsychism cosmopsychism empirical testability philosophy consciousness theory review"
+- "Seth Bayne 2022 Theories of consciousness Nature Reviews Neuroscience DOI"
+- "Dehaene Changeux 2011 experimental and theoretical approaches to conscious processing DOI"
+- "Tononi 2004 An information integration theory of consciousness DOI"
+- "Thomas Nagel 1974 What is it like to be a bat Philosophical Review DOI"
+- "David Chalmers 1995 Facing up to the problem of consciousness Journal of Consciousness Studies"
+- "Lamme 2006 Towards a true neural stance on consciousness DOI"
+
+## Source families consulted
+
+- Publisher and journal pages (Nature, Wiley, Elsevier, Springer/BMC).
+- PubMed bibliographic records.
+- Stanford Encyclopedia of Philosophy author/citation pages and archived entry.
+- Author-hosted bibliographic pages for foundational philosophy papers.
+
+## Screening decisions
+
+Included sources were selected because they directly clarify at least one of: phenomenal subjectivity, consciousness theory taxonomy, empirical comparison, measurement limitations, or the metaphysics of panpsychism/cosmopsychism.
+
+Excluded or not yet screened:
+- papers that only mention consciousness without a direct conceptual or empirical contribution;
+- popular summaries where the original scholarly source was available;
+- sources whose bibliographic details could not be verified;
+- the large body of work on clinical disorders of consciousness, which is outside the present model's immediate scope.
+
+## Limitations of this search
+
+This search is a small foundation for a conceptual draft, not a complete field review. It does not establish prevalence of positions in the literature, rank theories by consensus, or show that the cited work supports the USCR ontological proposal. A formal submission requires broader database searches, documented screening criteria, and a balanced review of supportive, critical, and null findings.
