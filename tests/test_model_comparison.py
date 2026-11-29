@@ -14,7 +14,8 @@ class ModelComparisonTests(unittest.TestCase):
         self.assertEqual(a, b)
         self.assertEqual(len(a), 16)
         self.assertTrue(all(0 <= x["final_mean_presentation"] <= 1 for x in a))
-        self.assertTrue(all(x["model_version"] == "0.3.0" for x in a))
+        self.assertTrue(all(0 <= x["final_mean_access"] <= 1 for x in a))
+        self.assertTrue(all(x["model_version"] == "0.4.0" for x in a))
 
 if __name__ == "__main__":
     unittest.main()
