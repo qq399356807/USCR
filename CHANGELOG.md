@@ -8,7 +8,8 @@
 - Added theory glossary, core hypothesis decomposition, competing explanations, operationalization plan, research roadmap, explicit falsifiability protocol, and initial verified evidence matrix.
 - Added release-readiness register and parameter-sensitivity documentation.
 - Added an internal conceptual manuscript draft that separates ontological claims from functional modeling and measurement.
-- Added validation for nonpositive step counts and invalid model parameter ranges.
+- Added validation for nonpositive step counts, finite environment inputs, and valid model parameter ranges.
+- Added a versioned run-manifest schema and revision metadata across analysis outputs.
 - Added source revision field and explicit aggregation rule to the run manifest.
 - Aligned project metadata and README with the 0.3.0 development version.
 - Added source/wheel package build and installed-wheel smoke checks to CI.
