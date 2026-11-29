@@ -13,6 +13,8 @@
 - [x] Falsifiability and operationalization requirements stated.
 - [x] Initial bibliographic details checked against scholarly records and publisher/reference pages.
 - [x] v0.5–v0.7 mathematical audits integrated into the manuscript, with explicit limits on latent-factor identifiability, local-rank interpretation, and synthetic sensitivity screening.
+- [x] v0.8 ontological comparison matrix and bridge-principle/falsifiability audit integrated into the manuscript and Chinese abstract.
+- [x] Added publisher-verified references covering Russellian monism, neutral monism, and comparative non-physicalist theories.
 - [x] Added general methods references on structural/practical identifiability and observability; bibliographic metadata checked against publisher pages.
 - [x] No unsupported claim that the central hypothesis is empirically confirmed.
 
@@ -22,7 +24,7 @@
 - [ ] Target journal or preprint venue selected and its current author instructions checked.
 - [ ] Full systematic literature review completed; current bibliography is a small starting set.
 - [ ] Each claim and citation checked in the final manuscript context, including a critical check that historical transmission sources are not treated as empirical support.
-- [ ] Strengthen the argument for the proposal's distinct contribution relative to cosmopsychism, panprotopsychism, neutral monism, and filter/transmission hypotheses; avoid novelty claims without a systematic literature comparison.
+- [ ] Complete a broader critical literature review and determine whether any distinct contribution remains after comparison with cosmopsychism, panprotopsychism, Russellian monism, neutral monism, and filter/transmission hypotheses; no novelty claim is currently justified.
 - [ ] Manuscript word count, reference style, figures, tables, and supplementary materials adapted to the venue.
 - [ ] Funding, conflicts of interest, acknowledgements, and ethics statements completed or explicitly marked not applicable.
 - [ ] Software and data availability statement finalized.
