@@ -8,10 +8,10 @@ USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构
 
 ## 当前状态
 
-- 当前研究文档阶段：0.4.0（开发分支，尚非正式发布）
+- 当前研究文档阶段：0.5.0（模型可识别性审计）（开发分支，尚非正式发布）
 - 可执行模型与 Python 包：沿用 0.3.0 模型接口；本阶段不改变模型运行行为
 - 研究状态：概念与计算框架探索；尚无本项目自己的经验验证数据
-- 当前重点：测量操作化、理论比较、预注册规范、模型结构敏感性与可复现性
+- 当前重点：测量操作化、理论比较、预注册规范、模型可识别性、数学审计与可复现性
 
 ## 核心研究问题
 
@@ -46,7 +46,7 @@ USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构
 - [呈现聚合规则敏感性](docs/experiments/aggregation-sensitivity.md)
 - [参数敏感性分析](docs/experiments/parameter-sensitivity.md)
 
-v0.3 提供三种可选呈现聚合规则：乘法、加法平均、最小值瓶颈。默认保留乘法规则以兼容早期模型，但不将其视为自然定律。
+v0.3 提供三种可选呈现聚合规则：乘法、加法平均、最小值瓶颈。默认保留乘法规则以兼容早期模型，但不将其视为自然定律。v0.5 数学审计表明，仅凭一个标量呈现输出不能独立识别 C、S、A 三个潜变量；更换聚合规则也不会增加观测信息。
 
 ### 运行
 
@@ -63,6 +63,7 @@ python -m models.presentation_model --outdir outputs --replicates 100 --steps 12
 python -m models.aggregation_analysis --out outputs/aggregation_comparison.csv --steps 120 --revision "$(git rev-parse HEAD)"
 python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 120 --revision "$(git rev-parse HEAD)"
 python -m models.model_comparison --out outputs/model_comparison.csv --steps 120 --revision "$(git rev-parse HEAD)"
+python -m models.identifiability_audit --out outputs/identifiability_audit.json
 python -m unittest discover -s tests -v
 ~~~
 
@@ -80,6 +81,8 @@ python -m unittest discover -s tests -v
 - [竞争性解释](docs/theory/competing-models.md)
 - [操作化与候选指标](docs/theory/operationalization.md)
 - [v0.4 操作化矩阵](docs/experiments/operationalization-matrix-v0.4.md)
+- [v0.5 可识别性与数学审计](docs/analysis/identifiability-audit-v0.5.md)
+- [v0.5 聚合结构比较](docs/analysis/aggregation-structure-comparison-v0.5.md)
 - [理论比较协议](docs/methodology/theory-comparison-protocol-v0.4.md)
 - [预注册模板](docs/methodology/preregistration-template-v0.4.md)
 - [感知任务操作化示例](docs/methodology/worked-example-perception.md)
