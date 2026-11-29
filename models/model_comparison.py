@@ -25,6 +25,8 @@ def variants():
     }
 
 def compare(steps=120, seed=20261129):
+    if steps < 1:
+        raise ValueError("steps must be positive")
     rows = []
     for scenario in SCENARIOS:
         for name, params in variants().items():
