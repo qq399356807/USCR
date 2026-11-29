@@ -74,6 +74,11 @@ class Environment:
     curiosity: float = 0.35
     social_support: float = 0.4
 
+    def __post_init__(self):
+        values = (self.threat, self.curiosity, self.social_support)
+        if not all(math.isfinite(x) for x in values):
+            raise ValueError("environment inputs must be finite")
+
 
 def initial_state(seed=0):
     rng = random.Random(seed)
