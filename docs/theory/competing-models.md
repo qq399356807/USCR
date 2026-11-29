@@ -21,7 +21,7 @@ The philosophical literature distinguishes micropsychism from cosmopsychism, pan
 |---|---|---|---|
 | Global Neuronal Workspace Theory (GNWT) | Global availability / broadcasting of information and associated neural dynamics. | Timing, ignition/broadcast signatures, access and report-related predictions. | A universe-level consciousness basis. |
 | Integrated Information Theory (IIT) | Integrated causal structure and intrinsic cause-effect power of a system. | Predictions about system organization and integrated causal structure. | That all matter is conscious, or that cosmopsychism is true. |
-| Recurrent Processing Theory | Recurrent processing in sensory systems. | Local recurrent dynamics and perceptual experience predictions. | A complete ontology of consciousness. |
+| Recurrent Processing Theory | Recurrent processing in sensory systems (Lamme, 2006). | Local recurrent dynamics and perceptual experience predictions. | A complete ontology of consciousness. |
 | Higher-Order theories | Higher-order representations or awareness of first-order states. | Metacognitive and higher-order representation predictions. | That access, report, and phenomenal experience are identical. |
 | Predictive-processing approaches | Prediction, inference, and hierarchical model updating. | Perceptual inference and related functional mechanisms. | A unique solution to the hard problem or universal substrate claim. |
 
@@ -52,6 +52,9 @@ The universe-level proposal is a philosophical hypothesis, not a demonstrated ex
 
 ## References
 
+- Chalmers, D. J. (1995). Facing up to the problem of consciousness. *Journal of Consciousness Studies, 2*(3), 200–219.
 - Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature, 642*, 133–142. https://doi.org/10.1038/s41586-025-08888-1
 - Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
+- Lamme, V. A. F. (2006). Towards a true neural stance on consciousness. *Trends in Cognitive Sciences, 10*(11), 494–501. https://doi.org/10.1016/j.tics.2006.09.001
+- Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4), 435–450. https://doi.org/10.2307/2183914
 - Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
