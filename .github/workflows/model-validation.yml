@@ -31,6 +31,9 @@ jobs:
           python -m pip install --no-deps --target wheel-install dist/*.whl
           cd /tmp
           PYTHONPATH=$GITHUB_WORKSPACE/wheel-install python -m models.presentation_model --outdir $GITHUB_WORKSPACE/outputs/wheel-smoke --replicates 1 --steps 3 --revision ${{ github.sha }}
+          PYTHONPATH=$GITHUB_WORKSPACE/wheel-install python -m models.identifiability_audit --out $GITHUB_WORKSPACE/outputs/wheel-smoke/identifiability.json
+          PYTHONPATH=$GITHUB_WORKSPACE/wheel-install python -m models.measurement_scheme_audit --out $GITHUB_WORKSPACE/outputs/wheel-smoke/measurement-scheme.json
+          PYTHONPATH=$GITHUB_WORKSPACE/wheel-install python -m models.global_sensitivity_screen --out $GITHUB_WORKSPACE/outputs/wheel-smoke/global-sensitivity.csv --steps 3 --trajectories 2 --revision ${{ github.sha }}
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
       - name: Run smoke simulation
