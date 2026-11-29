@@ -9,6 +9,7 @@
 2. What are the known difficulties in measuring subjective experience?
 3. How are panpsychism, cosmopsychism, and panprotopsychism distinguished?
 4. What are foundational sources for global workspace, integrated information, and recurrent-processing accounts?
+5. How do recent adversarial collaborations and methodological critiques improve theory comparison?
 
 ## Search strings used
 
@@ -23,10 +24,13 @@
 - "Lamme 2006 Towards a true neural stance on consciousness DOI"
 - "William James brain transmission theory filter theory consciousness brain transmission theory philosophy"
 - "A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness"
+- "Integrated information and predictive processing theories of consciousness: An adversarial collaborative review"
+- "Unpacking the complexities of consciousness: Theories and reflections"
+- "Methodological issues in consciousness research: theory comparison, the role of empirical evidence, and a replication crisis"
 
 ## Source families consulted
 
-- Publisher and journal pages (Nature, Wiley, Elsevier, Springer/BMC).
+- Publisher and journal pages (Nature, Wiley, Elsevier, Springer/BMC, Frontiers).
 - PubMed bibliographic records.
 - Stanford Encyclopedia of Philosophy author/citation pages and archived entry.
 - Author-hosted bibliographic pages for foundational philosophy papers.
@@ -43,4 +47,4 @@ Excluded or not yet screened:
 
 ## Limitations of this search
 
-This search is a small foundation for a conceptual draft, not a complete field review. It does not establish prevalence of positions in the literature, rank theories by consensus, or show that the cited work supports the USCR ontological proposal. A formal submission requires broader database searches, documented screening criteria, and a balanced review of supportive, critical, and null findings.
+This search is a small foundation for a conceptual draft and v0.4 methodology update, not a complete field review. It does not establish prevalence of positions in the literature, rank theories by consensus, or show that the cited work supports the USCR ontological proposal. A formal submission requires broader database searches, documented screening criteria, and a balanced review of supportive, critical, and null findings.
