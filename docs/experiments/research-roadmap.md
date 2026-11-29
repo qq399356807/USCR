@@ -157,6 +157,17 @@ Deliverables:
 
 Gate: the exact candidate commit must pass CI and clean-install/output-schema tests. Exporting A improves simulator transparency but does not solve empirical construct validity or identify C/S/A from observations.
 
+## Stage 2L — Journal venue-fit and AI-policy review
+**Status:** v1.6 venue ranking completed; no journal selected and no submission authorized.
+
+Deliverables:
+- cross-publisher and journal-specific scope/policy comparison;
+- provisional ranking of venues by topical fit and AI-use conditions;
+- explicit human re-authorship, source verification, disclosure, and author-approval requirements;
+- approximate current manuscript word counts for later venue-specific formatting.
+
+Gate: select a journal only after the responsible human author approves the article's intellectual contribution and the exact current author instructions are checked. No editor contact or submission has occurred.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 
