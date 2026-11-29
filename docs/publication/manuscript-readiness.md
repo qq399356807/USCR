@@ -27,7 +27,8 @@
 - [ ] Author names, affiliations, corresponding author, and contribution statements confirmed.
 - [ ] Target journal or preprint venue selected and its current author instructions checked.
 - [ ] Execute the scoping review: database searches, deduplication, independent two-reviewer screening, extraction, and PRISMA reporting. The protocol exists, but the review is not yet completed; current bibliography remains a starting set.
-- [ ] Each claim and citation checked in the final manuscript context, including a critical check that historical transmission sources are not treated as empirical support.\n- [ ] Human author independently verifies and rewrites the v1.3 claim decomposition and bridge analysis, and confirms that the retained argument represents their own contribution.
+- [ ] Each claim and citation checked in the final manuscript context, including a critical check that historical transmission sources are not treated as empirical support.
+- [ ] Human author independently verifies and rewrites the v1.3 claim decomposition and bridge analysis, and confirms that the retained argument represents their own contribution.
 - [ ] Complete a broader critical literature review and determine whether any distinct contribution remains after comparison with cosmopsychism, panprotopsychism, Russellian monism, neutral monism, and filter/transmission hypotheses; no novelty claim is currently justified.
 - [ ] Manuscript word count, reference style, figures, tables, and supplementary materials adapted to the venue.
 - [ ] Funding, conflicts of interest, acknowledgements, and ethics statements completed or explicitly marked not applicable.
