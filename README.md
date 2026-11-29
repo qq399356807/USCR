@@ -70,6 +70,7 @@ python -m unittest discover -s tests -v
 ## 理论、文献与操作化
 
 - [概念框架论文草稿（内部审阅版）](docs/publication/conceptual-framework-manuscript.md)
+- [概念框架中文摘要](docs/publication/abstract-zh.md)
 - [论文投稿准备清单](docs/publication/manuscript-readiness.md)
 - [宇宙层级假说的可检验性与反证规则](docs/falsification/universe-level-hypothesis.md)
 - [术语定义](docs/theory/definitions.md)
