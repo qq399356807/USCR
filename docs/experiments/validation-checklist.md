@@ -9,6 +9,7 @@ This checklist defines what must be true before a model release is described as 
 - [ ] Build artifacts and reproducibility outputs are archived for the exact release commit.
 - [ ] CI is observed to complete successfully for the exact release commit.
 - [ ] Simulation output is deterministic for a fixed seed and configuration.
+- [ ] Per-dimension access, capacity, integrity, and presentation are all present in the v0.4.0 trajectory/CSV schema and bounded in [0,1].
 - [ ] Inputs are validated and outputs include run configuration, version, revision, and aggregation rule.
 - [ ] Main simulation, sensitivity analysis, nested comparison, and aggregation comparison complete from a clean checkout.
 - [ ] Sensitivity outputs and manifests are archived.
