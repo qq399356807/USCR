@@ -9,9 +9,9 @@ from dataclasses import replace
 from pathlib import Path
 from statistics import mean
 try:
-    from .presentation_model import Parameters, run_trajectory
+    from .presentation_model import MODEL_VERSION, Parameters, run_trajectory
 except ImportError:
-    from presentation_model import Parameters, run_trajectory
+    from presentation_model import MODEL_VERSION, Parameters, run_trajectory
 
 SCENARIOS = ("balanced", "acute_threat", "chronic_threat", "recovery_after_chronic")
 
@@ -24,13 +24,17 @@ def variants():
         "M3_full_three_layer": base,
     }
 
-def compare(steps=120, seed=20261129):
+def compare(steps=120, seed=20261129, revision="unspecified"):
+    if steps < 1:
+        raise ValueError("steps must be positive")
     rows = []
     for scenario in SCENARIOS:
         for name, params in variants().items():
             trajectory = run_trajectory(scenario, steps, seed, params)
             final = trajectory[-1]
             rows.append({
+                "model_version": MODEL_VERSION,
+                "revision": revision,
                 "scenario": scenario,
                 "model": name,
                 "steps": steps,
@@ -50,10 +54,11 @@ def main():
     parser.add_argument("--out", default="outputs/model_comparison.csv")
     parser.add_argument("--steps", type=int, default=120)
     parser.add_argument("--seed", type=int, default=20261129)
+    parser.add_argument("--revision", default="unspecified")
     args = parser.parse_args()
     if args.steps < 1:
         parser.error("--steps must be positive")
-    rows = compare(args.steps, args.seed)
+    rows = compare(args.steps, args.seed, args.revision)
     path = Path(args.out)
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as handle:

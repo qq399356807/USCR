@@ -1,6 +1,22 @@
 # Changelog
 
-## v0.2 development branch
+## 0.3.0 — development
+
+- Added explicit product, additive, and minimum presentation aggregation rules.
+- Added deterministic aggregation-rule comparison across the four synthetic scenarios.
+- Added assumptions register, decision log, limitations/risk register, and release policy.
+- Added theory glossary, core hypothesis decomposition, competing explanations, operationalization plan, research roadmap, explicit falsifiability protocol, and initial verified evidence matrix.
+- Added release-readiness register and parameter-sensitivity documentation.
+- Added an internal conceptual manuscript draft that separates ontological claims from functional modeling and measurement.
+- Added an initial literature search log to distinguish a targeted scan from a formal systematic review.
+- Added validation for nonpositive step counts, finite environment inputs, and valid model parameter ranges.
+- Added a versioned run-manifest schema and revision metadata across analysis outputs.
+- Added source revision field and explicit aggregation rule to the run manifest.
+- Aligned project metadata and README with the 0.3.0 development version.
+- Added source/wheel package build and installed-wheel smoke checks to CI.
+- Expanded CI pull-request branch filters and smoke tests for aggregation comparison.
+
+## 0.2.0 — development
 
 - Added deterministic one-at-a-time parameter sensitivity analysis.
 - Added four nested descriptive model variants.
@@ -9,7 +25,7 @@
 - Added run manifest output recording seed, scenario list, parameter values, dimensions, and run settings.
 - Added research governance, validation checklist, architecture notes, and contribution guidance.
 
-## v0.1
+## 0.1.0
 
 - Added six-dimension functional-presentation state-space model.
 - Added balanced, acute-threat, chronic-threat, and recovery schedules.
@@ -18,4 +34,4 @@
 
 ## Status
 
-Versions are exploratory software releases. No version is an empirically validated theory of consciousness.
+These are exploratory software development versions. No version is an empirically validated theory of consciousness. The 0.3.0 branch is not a formal public release.

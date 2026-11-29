@@ -15,9 +15,9 @@ Environment inputs are converted to a smoothed stress state. Stress and current 
 
 The feedback from presentation into learning is an explicit modeling choice. The model does not yet represent rich autobiographical memory, social network dynamics, development, sleep, physiology, or the full neural substrate.
 
-## Why three factors are multiplied
+## Alternative aggregation rules
 
-P = C * S * A is a deliberately transparent bottleneck assumption: a functional output is reduced if capacity, structural support, or momentary access is low. Other combinations (additive, minimum/bottleneck, interaction, or nonlinear forms) are plausible alternatives and should be compared before interpreting the product form as meaningful.
+The compatibility default is P = C * S * A, a deliberately strong bottleneck assumption. v0.3 also implements an additive mean and a minimum/bottleneck rule. These alternatives encode different assumptions about compensation and weakest-link constraints. Because presentation feeds back into the learning rule, changing aggregation can alter later capacity trajectories as well as the immediate proxy. The comparison script reports these differences under identical synthetic scenarios; it cannot establish which rule is empirically correct. The product rule remains a software default, not a natural law.
 
 ## Units and scales
 

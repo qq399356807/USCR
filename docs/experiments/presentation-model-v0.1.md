@@ -14,8 +14,8 @@ For individual j, dimension i, and discrete time t:
 
 - C(i,t) in [0,1]: learned/available capacity.
 - S(i,t) in [0,1]: structural integrity of the supporting medium.
-- F(t) in [0,1]: accumulated stress load.
-- E(t) in [0,1]: current threat exposure.
+- F(t) in [0,1]: smoothed accumulated stress-load proxy.
+- E(t) in [0,1]: current threat-exposure input; it is not a direct measure of subjective fear.
 - Q(t) in [0,1]: curiosity/exploration drive.
 - R(t) in [0,1]: social support.
 - A(i,t) in [0,1]: momentary accessibility.

@@ -2,96 +2,100 @@
 
 > 宇宙基础结构与意识属性形成研究
 
-USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构、环境及其相互作用是否能够形成新的系统结构与属性，并进一步检验其中某些属性是否符合明确的意识判据。
+USCR 是一个探索性、可证伪的跨学科研究项目，研究基础结构、环境及其相互作用是否可能形成新的系统结构与属性，并进一步讨论其中某些属性是否符合明确的意识判据。
 
 **项目立场：研究假说，而非宣称结论。** 本项目不预设宇宙基础结构本身就是意识，也不把复杂性、信息处理、刺激响应或自组织直接等同于意识。
 
-## 当前阶段
+## 当前状态
 
-- 项目版本：v0.1（假说登记与研究框架初始化）
-- 仓库状态：初始基线
-- 当前重点：概念操作化、竞争性解释、反证标准与文献核验
-- 研究原则：支持证据与反面证据并列记录；不自动合并重要修改
+- 当前开发版本：0.3.0（开发分支，尚非正式发布）
+- 研究状态：概念与计算框架探索；尚无本项目自己的经验验证数据
+- 当前重点：模型结构敏感性、可复现性、假设登记、竞争性解释与发布治理
 
 ## 核心研究问题
 
 1. 是否存在可跨不同物理系统描述的普遍基础结构？
-2. 基础结构与外部环境如何相互作用，是否会形成特定结构或“本属性环境”？
+2. 基础结构与外部环境如何相互作用，是否会形成特定结构或属性？
 3. 特定结构—环境组合是否会使新的系统属性出现？
 4. 若某种属性出现，哪些可检验判据能够判断它是否属于意识？
-5. 大脑是否为意识的必要条件，还是意识与现实交互的一种实现工具？
+5. 大脑是否为意识的必要条件，还是意识与现实交互的一种实现媒介？
 
 ## 非预设意识原则
 
-“意识”是研究者使用的概念分类。基础结构、环境、相互作用及其产生的结构，在得到充分定义和证据前均使用中性术语。只有在观察到某种属性后，才根据事先明确的判据讨论它是否符合意识定义。
+基础结构、环境、相互作用及其产生的结构，在得到充分定义和证据前均使用中性术语。只有在观察到某种属性后，才根据事先明确的判据讨论它是否符合意识定义。
 
 ## 研究纪律
 
-- 将用户提出的原始假说与后续科学解释、模型修订分开存档。
-- 同时检索支持、反对及竞争性理论，不进行确认偏误式文献搜集。
+- 将原始哲学假说、后续模型假设、模拟结果与经验结论分层记录。
+- 同时保留支持证据、反面证据及竞争性解释。
 - 区分行为复杂性、信息处理、环境响应、生命活动与主观体验。
-- 每项假说必须给出可观测预测、反例条件和失败标准。
+- 每项可检验假说必须给出可观测预测、反例条件和失败标准。
 - 不以“尚不能识别”作为免疫反证的理由。
 - 不因实验失败而临时增加未预先说明的隐藏条件。
-- 对动物研究优先采用非侵入式、伦理审查合规的方法。
-- 所有文献的作者、题名、期刊、年份及 DOI 均需核验后再纳入正式书目。
+- 涉及人类参与者的研究必须经过适当伦理审查、知情同意和风险保护。
+- 外部文献在核验作者、题名、出版信息和 DOI 后方可进入正式书目。
 
-## 目录
+## 数值模型：个体功能呈现代理
 
-- `docs/theory/core-hypotheses.md`：原始假说登记
-- `docs/theory/definitions.md`：术语与操作化定义
-- `docs/theory/competing-models.md`：竞争性解释
-- `docs/literature/review-methodology.md`：文献综述方法
-- `docs/literature/evidence-matrix.md`：证据矩阵
-- `docs/falsification/falsification-protocol.md`：反向验证协议
-- `docs/experiments/research-roadmap.md`：研究路线
-- `docs/experiments/simulation-design.md`：初步模拟设计
+模型把瞬时可及性、能力储备和支持结构分开，输出归一化的功能呈现代理值。它不模拟主观体验，不测量意识，也不检验宇宙意识基础假说。
 
-## 版本与治理
+- [模型说明与边界](docs/experiments/presentation-model-v0.1.md)
+- [模型架构](docs/architecture/model-architecture.md)
+- [嵌套模型比较](docs/experiments/model-comparison.md)
+- [呈现聚合规则敏感性](docs/experiments/aggregation-sensitivity.md)
+- [参数敏感性分析](docs/experiments/parameter-sensitivity.md)
 
-重要理论修改应先形成独立分支和变更说明，经审阅后再决定是否合并。原始假说不得被后续修订覆盖；证据支持、反面证据与未决问题分别维护。
+v0.3 提供三种可选呈现聚合规则：乘法、加法平均、最小值瓶颈。默认保留乘法规则以兼容早期模型，但不将其视为自然定律。
 
-## 声明
+### 运行
 
-本仓库是研究规划与假说开发项目，不代表相关假说已获科学共同体验证，也不构成意识问题的既定答案。
-
-## Numerical model: individual consciousness presentation v0.1
-
-An exploratory state-space simulation separates momentary accessibility, learned capacity, and supporting structural integrity. It includes synthetic balanced, acute-threat, chronic-threat, and recovery schedules. The model is deliberately phenomenological and does not claim to simulate subjective experience or test the cosmic-substrate hypothesis.
-
-- [Model documentation](docs/experiments/presentation-model-v0.1.md)
-- [Python simulator](models/presentation_model.py)
-- [Unit tests](tests/test_presentation_model.py)
-
-Run with Python 3.10+ (standard library only):
+Python 3.10+，运行时仅使用标准库。可从仓库根目录安装：
 
 ~~~bash
-python -m models.presentation_model --outdir outputs --replicates 100 --steps 120 --seed 20261129
+python -m pip install .
+~~~
+
+命令行运行示例：
+
+~~~bash
+python -m models.presentation_model --outdir outputs --replicates 100 --steps 120 --seed 20261129 --revision "$(git rev-parse HEAD)"
+python -m models.aggregation_analysis --out outputs/aggregation_comparison.csv --steps 120 --revision "$(git rev-parse HEAD)"
+python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 120 --revision "$(git rev-parse HEAD)"
+python -m models.model_comparison --out outputs/model_comparison.csv --steps 120 --revision "$(git rev-parse HEAD)"
 python -m unittest discover -s tests -v
 ~~~
 
-All parameters and scenarios in v0.1 are illustrative, not empirically fitted. The model is not a clinical tool, consciousness detector, or evidence for consciousness after death. Changes are isolated on branch model/consciousness-presentation-v0.1 for review.
+所有参数和情景均为说明性设计值，尚未通过经验数据拟合。重复模拟范围不是总体置信区间。模型不是临床工具、意识检测器，也不能作为意识死后延续与否的证据。
 
-## Model engineering and governance extension v0.2
+## 理论、文献与操作化
 
-The v0.2 development branch adds parameter sensitivity analysis, a research protocol, a validation acceptance checklist, Python project metadata, and GitHub Actions CI across Python 3.10–3.12.
+- [概念框架论文草稿（内部审阅版）](docs/publication/conceptual-framework-manuscript.md)
+- [概念框架中文摘要](docs/publication/abstract-zh.md)
+- [论文投稿准备清单](docs/publication/manuscript-readiness.md)
+- [宇宙层级假说的可检验性与反证规则](docs/falsification/universe-level-hypothesis.md)
+- [术语定义](docs/theory/definitions.md)
+- [理论到模型的桥接图](docs/theory/theory-to-model-bridge.md)
+- [核心假说与边界](docs/theory/core-hypotheses.md)
+- [竞争性解释](docs/theory/competing-models.md)
+- [操作化与候选指标](docs/theory/operationalization.md)
+- [研究路线与阶段门槛](docs/experiments/research-roadmap.md)
+- [文献综述方法](docs/literature/review-methodology.md)
+- [初始文献检索记录](docs/literature/initial-search-log.md)
+- [初始证据矩阵与核验书目](docs/literature/evidence-matrix.md)
 
-Run sensitivity diagnostics:
+## 假设、治理与发布
 
-~~~bash
-python -m models.sensitivity_analysis --out outputs/sensitivity.csv --steps 120
-python -m unittest discover -s tests -v
-~~~
+- [研究协议](docs/methodology/research-protocol.md)
+- [假设登记册](docs/governance/assumptions-register.md)
+- [模型决策日志](docs/governance/decision-log.md)
+- [限制与风险](docs/governance/limitations-and-risks.md)
+- [发布政策](docs/governance/release-policy.md)
+- [发布就绪清单](docs/governance/release-readiness.md)
+- [许可与署名待决事项](docs/governance/license-and-attribution-decision.md)
+- [验证清单](docs/experiments/validation-checklist.md)
+- [贡献规范](CONTRIBUTING.md)
+- [版本记录](CHANGELOG.md)
 
-The sensitivity perturbation is a software diagnostic only; ±20% is not an empirically justified uncertainty interval. See [research protocol](docs/methodology/research-protocol.md) and [validation checklist](docs/experiments/validation-checklist.md).
+## 发布原则
 
-Nested model variants (state-only, state+capacity, state+structure, full model) can be compared descriptively with `python -m models.model_comparison --out outputs/model_comparison.csv`. This is not empirical model selection; see [comparison protocol](docs/experiments/model-comparison.md).
-
-## Project standards
-
-- [Model architecture](docs/architecture/model-architecture.md)
-- [Research protocol and governance](docs/methodology/research-protocol.md)
-- [Validation acceptance checklist](docs/experiments/validation-checklist.md)
-- [Nested model comparison](docs/experiments/model-comparison.md)
-- [Contribution standards](CONTRIBUTING.md)
-- [Version history](CHANGELOG.md)
+软件测试通过只说明指定的软件属性得到验证，不代表模型具有经验效度，更不代表哲学假说得到证明。正式发布前必须核实 CI 结果、版本一致性、可复现命令、文档边界和变更记录。重要理论修改通过独立分支与审阅流程处理，不覆盖原始假说。
