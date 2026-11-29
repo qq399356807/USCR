@@ -12,6 +12,7 @@ A useful theory must be compared with alternatives that explain the same target 
 | Panprotopsychism | Fundamental reality has proto-phenomenal properties that are not themselves experiences but may ground experience. | Specify the nature of proto-phenomenal properties and how they entail experience. | A possible interpretation if the proposed universal basis is not itself conscious. |
 | Dualism | Mental and physical properties or substances are fundamentally distinct. | Explain causal interaction and integration with physical science. | A competitor if the proposed basis is non-physical and distinct from physical structure. |
 | Neutral monism / dual-aspect approaches | Mental and physical descriptions derive from, or express, a more basic neutral reality. | Explain the neutral basis and the relation between its aspects. | Potentially compatible with a foundational framework, but requires its own precise account. |
+| Transmission / filter accounts | A brain or local system may selectively constrain or transmit a more fundamental mind-related property rather than fully generate it. Historical versions appear in William James; modern variants propose more specific mechanisms. | Identify the transmitted property or signal, its source, a measurable coupling mechanism, and predictions that differ from ordinary sensory input and brain-generated dynamics. | A historical or speculative model family, not established neuroscience; it does not follow from brain–behavior correlations alone. |
 
 The philosophical literature distinguishes micropsychism from cosmopsychism, panpsychism from panprotopsychism, and constitutive from non-constitutive views. These distinctions matter: "consciousness is fundamental" does not by itself specify whether the universe is a subject, whether its parts are subjects, or whether fundamental properties are only proto-phenomenal.
 
@@ -27,13 +28,19 @@ The philosophical literature distinguishes micropsychism from cosmopsychism, pan
 
 These frameworks are families of theories, not one interchangeable model. Seth and Bayne (2022) review higher-order, global workspace, re-entry/predictive-processing, and integrated-information approaches, emphasizing that theories differ in what aspect of consciousness they explain and in their empirical commitments. Their predictions and scope differ, and their empirical implementations may be revised independently of their philosophical interpretations.
 
-## 3. Evidence should not be treated as a simple winner-take-all verdict
+## 3. Transmission and filter proposals require a separate test
+
+The user's medium/filter intuition has historical analogues in William James's discussion of permissive or transmissive brain function. Later proposals have suggested more specific transmission mechanisms, including electromagnetic hypotheses. These accounts are distinct from cosmopsychism: cosmopsychism is an ontological claim about the universe-level whole, whereas transmission/filter accounts propose a relation between a broader property or signal and local systems. Neither entails the other.
+
+The existence of a historical proposal or a modern hypothesis paper is not evidence that the brain receives a nonlocal consciousness signal. Any empirical version would need to identify the signal independently, measure the coupling, rule out known sensory and neural pathways, and make preregistered predictions that can fail. The current USCR simulator includes no such signal and tests no transmission mechanism.
+
+## 4. Evidence should not be treated as a simple winner-take-all verdict
 
 A large adversarial collaboration published in 2025 directly compared preregistered predictions from GNWT and IIT. The study reported findings that aligned with some predictions while challenging key claims of both theories. This is a useful model of theory testing: specify divergent predictions before data collection, use theory-neutral methods, and report both supportive and adverse results.
 
 The result does not establish that either framework is wholly true or false, and it does not adjudicate universe-level metaphysical views.
 
-## 4. Required comparison protocol for USCR
+## 5. Required comparison protocol for USCR
 
 For every future USCR claim:
 
@@ -45,16 +52,18 @@ For every future USCR claim:
 6. Report null, ambiguous, and adverse outcomes.
 7. Do not rescue a theory by changing its meaning after the result.
 
-## 5. Current conclusion
+## 6. Current conclusion
 
 The universe-level proposal is a philosophical hypothesis, not a demonstrated extension of GNWT, IIT, or any other neuroscientific theory. The functional simulator is a separate engineering exercise and currently has no empirical basis for choosing among these ontologies.
 
 
 ## References
 
+- Hawkins, S. L. (2011). William James, Gustav Fechner, and Early Psychophysics. *Frontiers in Physiology, 2*, 68. https://doi.org/10.3389/fphys.2011.00068
 - Chalmers, D. J. (1995). Facing up to the problem of consciousness. *Journal of Consciousness Studies, 2*(3), 200–219.
 - Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature, 642*, 133–142. https://doi.org/10.1038/s41586-025-08888-1
 - Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
 - Lamme, V. A. F. (2006). Towards a true neural stance on consciousness. *Trends in Cognitive Sciences, 10*(11), 494–501. https://doi.org/10.1016/j.tics.2006.09.001
 - Nagel, T. (1974). What is it like to be a bat? *The Philosophical Review, 83*(4), 435–450. https://doi.org/10.2307/2183914
+- Rouleau, N., & Cimino, N. (2022). A Transmissive Theory of Brain Function: Implications for Health, Disease, and Consciousness. *NeuroSci, 3*(3), 440–456. https://doi.org/10.3390/neurosci3030032
 - Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
