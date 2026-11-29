@@ -15,6 +15,7 @@ from typing import Dict
 
 DIMENSIONS = ("perception", "memory", "emotion", "relation", "self_model", "abstraction")
 AGGREGATION_RULES = ("product", "additive", "minimum")
+MODEL_VERSION = "0.3.0"
 
 
 def clamp(x, lo=0.0, hi=1.0):
@@ -173,6 +174,7 @@ def main():
     parser.add_argument("--steps", type=int, default=120)
     parser.add_argument("--seed", type=int, default=20261129)
     parser.add_argument("--aggregation", choices=AGGREGATION_RULES, default="product")
+    parser.add_argument("--revision", default="unspecified")
     args = parser.parse_args()
     if args.replicates < 1 or args.steps < 1:
         parser.error("replicates and steps must be positive")
@@ -187,7 +189,7 @@ def main():
     (outdir / "presentation_model_summary.json").write_text(
         json.dumps(summaries, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     manifest = {
-        "model_version": "0.3.0", "seed": args.seed, "steps": args.steps,
+        "model_version": MODEL_VERSION, "revision": args.revision, "seed": args.seed, "steps": args.steps,
         "replicates_per_scenario": args.replicates,
         "parameters": asdict(Parameters()),
         "aggregation_rule": args.aggregation,
