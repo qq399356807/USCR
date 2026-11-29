@@ -1,16 +1,25 @@
-"""Exploratory numerical model of individual consciousness presentation.
+"""Exploratory numerical model of individual functional presentation.
+
 Run: python -m models.presentation_model --outdir outputs --replicates 100
 """
 from __future__ import annotations
-import argparse, csv, json, math, random
+
+import argparse
+import csv
+import json
+import math
+import random
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Dict
 
 DIMENSIONS = ("perception", "memory", "emotion", "relation", "self_model", "abstraction")
+AGGREGATION_RULES = ("product", "additive", "minimum")
+
 
 def clamp(x, lo=0.0, hi=1.0):
     return max(lo, min(hi, x))
+
 
 def sigmoid(x):
     if x >= 0:
@@ -18,6 +27,19 @@ def sigmoid(x):
         return 1.0 / (1.0 + z)
     z = math.exp(x)
     return z / (1.0 + z)
+
+
+def aggregate_presentation(capacity, integrity, access, rule="product"):
+    """Combine three normalized factors under an explicit structural assumption."""
+    values = (clamp(capacity), clamp(integrity), clamp(access))
+    if rule == "product":
+        return values[0] * values[1] * values[2]
+    if rule == "additive":
+        return sum(values) / 3.0
+    if rule == "minimum":
+        return min(values)
+    raise ValueError(f"Unknown aggregation rule: {rule}")
+
 
 @dataclass(frozen=True)
 class Parameters:
@@ -29,11 +51,13 @@ class Parameters:
     curiosity_gain: float = 0.65
     social_gain: float = 0.35
 
+
 @dataclass
 class State:
     capacity: Dict[str, float]
     integrity: Dict[str, float]
     stress: float = 0.0
+
 
 @dataclass(frozen=True)
 class Environment:
@@ -41,12 +65,14 @@ class Environment:
     curiosity: float = 0.35
     social_support: float = 0.4
 
+
 def initial_state(seed=0):
     rng = random.Random(seed)
     return State(
         {d: clamp(0.62 + rng.uniform(-0.025, 0.025)) for d in DIMENSIONS},
         {d: clamp(0.94 + rng.uniform(-0.015, 0.015)) for d in DIMENSIONS},
     )
+
 
 def environment_for(scenario, t):
     if scenario == "balanced":
@@ -63,7 +89,10 @@ def environment_for(scenario, t):
     support = 0.25 if scenario == "chronic_threat" else 0.45
     return Environment(threat, curiosity, support)
 
-def step(state, env, t, params=Parameters()):
+
+def step(state, env, t, params=Parameters(), aggregation="product"):
+    if aggregation not in AGGREGATION_RULES:
+        raise ValueError(f"Unknown aggregation rule: {aggregation}")
     threat, curiosity, support = map(clamp, (env.threat, env.curiosity, env.social_support))
     state.stress = clamp(params.stress_memory * state.stress +
                          (1.0 - params.stress_memory) * threat)
@@ -75,7 +104,9 @@ def step(state, env, t, params=Parameters()):
                  + params.curiosity_gain * curiosity * (0.85 + 0.04 * index)
                  + params.social_gain * support * social_weight)
         access = sigmoid(drive)
-        value = clamp(state.capacity[d] * state.integrity[d] * access)
+        value = aggregate_presentation(
+            state.capacity[d], state.integrity[d], access, aggregation
+        )
         presentation[d] = value
         learning = (params.learning_rate * (0.25 + curiosity + 0.5 * support)
                     * (1.0 - state.capacity[d]) * (0.25 + value))
@@ -90,16 +121,30 @@ def step(state, env, t, params=Parameters()):
         "integrity": state.integrity.copy()
     }
 
-def run_trajectory(scenario, steps=120, seed=0, params=Parameters()):
-    state = initial_state(seed)
-    return [step(state, environment_for(scenario, t), t, params) for t in range(steps)]
 
-def simulate(replicates=100, steps=120, seed=20261129, params=Parameters()):
+def run_trajectory(scenario, steps=120, seed=0, params=Parameters(), aggregation="product"):
+    if steps < 1:
+        raise ValueError("steps must be positive")
+    if aggregation not in AGGREGATION_RULES:
+        raise ValueError(f"Unknown aggregation rule: {aggregation}")
+    state = initial_state(seed)
+    return [
+        step(state, environment_for(scenario, t), t, params, aggregation)
+        for t in range(steps)
+    ]
+
+
+def simulate(replicates=100, steps=120, seed=20261129, params=Parameters(),
+             aggregation="product"):
+    if replicates < 1 or steps < 1:
+        raise ValueError("replicates and steps must be positive")
     scenarios = ("balanced", "acute_threat", "chronic_threat", "recovery_after_chronic")
     rows, summaries = [], []
     for si, scenario in enumerate(scenarios):
-        trajectories = [run_trajectory(scenario, steps, seed + si * 100000 + r, params)
-                        for r in range(replicates)]
+        trajectories = [
+            run_trajectory(scenario, steps, seed + si * 100000 + r, params, aggregation)
+            for r in range(replicates)
+        ]
         for rep, trajectory in enumerate(trajectories):
             for result in trajectory:
                 row = {"scenario": scenario, "replicate": rep, "time": result["time"],
@@ -110,7 +155,8 @@ def simulate(replicates=100, steps=120, seed=20261129, params=Parameters()):
                 row["presentation_mean"] = sum(result["presentation"].values()) / len(DIMENSIONS)
                 rows.append(row)
         finals = [trajectory[-1] for trajectory in trajectories]
-        summary = {"scenario": scenario, "replicates": replicates, "steps": steps}
+        summary = {"scenario": scenario, "replicates": replicates, "steps": steps,
+                   "aggregation": aggregation}
         for group in ("presentation", "capacity", "integrity"):
             vals = [sum(x[group].values()) / len(DIMENSIONS) for x in finals]
             summary["final_" + group + "_mean"] = sum(vals) / len(vals)
@@ -119,18 +165,21 @@ def simulate(replicates=100, steps=120, seed=20261129, params=Parameters()):
         summaries.append(summary)
     return rows, summaries
 
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--outdir", default="outputs")
     parser.add_argument("--replicates", type=int, default=100)
     parser.add_argument("--steps", type=int, default=120)
     parser.add_argument("--seed", type=int, default=20261129)
+    parser.add_argument("--aggregation", choices=AGGREGATION_RULES, default="product")
     args = parser.parse_args()
     if args.replicates < 1 or args.steps < 1:
         parser.error("replicates and steps must be positive")
     outdir = Path(args.outdir)
     outdir.mkdir(parents=True, exist_ok=True)
-    rows, summaries = simulate(args.replicates, args.steps, args.seed)
+    rows, summaries = simulate(args.replicates, args.steps, args.seed,
+                               aggregation=args.aggregation)
     with (outdir / "presentation_model_timeseries.csv").open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0]))
         writer.writeheader()
@@ -138,9 +187,10 @@ def main():
     (outdir / "presentation_model_summary.json").write_text(
         json.dumps(summaries, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     manifest = {
-        "model_version": "0.1", "seed": args.seed, "steps": args.steps,
+        "model_version": "0.3.0", "seed": args.seed, "steps": args.steps,
         "replicates_per_scenario": args.replicates,
         "parameters": asdict(Parameters()),
+        "aggregation_rule": args.aggregation,
         "scenarios": ["balanced", "acute_threat", "chronic_threat", "recovery_after_chronic"],
         "dimensions": list(DIMENSIONS),
         "interpretation": "synthetic exploratory simulation; not empirical evidence",
@@ -148,6 +198,7 @@ def main():
     (outdir / "run_manifest.json").write_text(
         json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(summaries, indent=2, ensure_ascii=False))
+
 
 if __name__ == "__main__":
     main()
