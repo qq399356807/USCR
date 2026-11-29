@@ -113,6 +113,17 @@ Deliverables:
 
 Gate: human author must verify, revise, and take responsibility for all retained content. Do not submit to a venue whose policy prohibits the actual generative workflow. Disclosure alone does not override a prohibition.
 
+## Stage 2H — Evidence audit and research-question convergence
+**Status:** v1.2 targeted evidence audit and question register completed; this is not a completed scoping review.
+
+Deliverables:
+- source-level audit distinguishing primary experiments, reviews, methodological analyses, and reporting standards;
+- explicit separation of observation, construct inference, functional proxy, phenomenal claim, and ontology;
+- two independent research programmes for functional measurement and universe-level ontology;
+- documented failure criteria and a targeted-search log.
+
+Gate: no empirical result from a functional/neural study is used as evidence for a universe-level consciousness ontology without a separately justified bridge argument. Complete database searching, independent screening, and extraction before claiming a scoping review.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 
