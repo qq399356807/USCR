@@ -56,7 +56,7 @@ These claims are logically separable. Evidence for a functional effect under H4 
 
 Physicalist emergence holds that experience arises when non-conscious physical systems reach the relevant organization or dynamics. Panpsychism and panprotopsychism locate mental or proto-mental properties at a fundamental level, while cosmopsychism gives priority to a universe-level whole. Dualist and neutral-monist accounts offer further alternatives.
 
-At the mechanistic level, global neuronal workspace, integrated information, recurrent processing, higher-order, and predictive-processing frameworks address different aspects of conscious processing and its neural or computational implementation. They should not be collapsed into one competing model.
+At the mechanistic level, global neuronal workspace, integrated information, recurrent processing, higher-order, and predictive-processing frameworks address different aspects of conscious processing and its neural or computational implementation. Seth and Bayne (2022) review these major families and emphasize that their explanatory targets and empirical commitments differ. GNWT and IIT also have distinct foundational formulations (Dehaene & Changeux, 2011; Tononi, 2004). They should not be collapsed into one competing model.
 
 A large preregistered adversarial collaboration directly compared selected predictions from global neuronal workspace theory and integrated information theory. It reported results that aligned with some predictions while challenging important claims of both frameworks (Cogitate Consortium et al., 2025). This demonstrates the value of specifying divergent predictions in advance; it does not establish a complete winner, and it does not test a universe-level metaphysical thesis.
 
@@ -121,10 +121,16 @@ Until that work is completed, the functional model should be understood as a tra
 
 Cogitate Consortium, Ferrante, O., Gorska-Klimowska, U., et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature, 642*, 133–142. https://doi.org/10.1038/s41586-025-08888-1
 
+Dehaene, S., & Changeux, J.-P. (2011). Experimental and theoretical approaches to conscious processing. *Neuron, 70*(2), 200–227. https://doi.org/10.1016/j.neuron.2011.03.018
+
 Goff, P., Seager, W., & Allen-Hermanson, S. (2026). Panpsychism. In *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition), E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/archives/sum2026/entries/panpsychism/
 
 Jimenez, M., Prieto, A., Hinojosa, J. A., & Montoro, P. R. (2025). Consciousness Under the Spotlight: The Problem of Measuring Subjective Experience. *Wiley Interdisciplinary Reviews: Cognitive Science, 16*(1), e1697. https://doi.org/10.1002/wcs.1697
 
 Kronemer, S. I., Bandettini, P. A., & Gonzalez-Castillo, J. (2025). Sleuthing subjectivity: a review of covert measures of consciousness. *Nature Reviews Neuroscience, 26*, 476–496. https://doi.org/10.1038/s41583-025-00934-1
+
+Seth, A. K., & Bayne, T. (2022). Theories of consciousness. *Nature Reviews Neuroscience, 23*(7), 439–452. https://doi.org/10.1038/s41583-022-00587-4
+
+Tononi, G. (2004). An information integration theory of consciousness. *BMC Neuroscience, 5*, 42. https://doi.org/10.1186/1471-2202-5-42
 
 Shani, I. (2015). Cosmopsychism: A Holistic Approach to the Metaphysics of Experience. *Philosophical Papers, 44*(3), 389–437. https://doi.org/10.1080/05568641.2015.1106709
