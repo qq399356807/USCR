@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0 — development (release blocker audit; no model/API change)
+
+- Added a release blocker audit separating reproducible software release requirements from scientific manuscript publication requirements.
+- Recorded the current PR integration, package version, pre-alpha status, missing license/CITATION metadata, unresolved authorship, and uncompleted literature/external-review requirements.
+- Explicitly reserved license choice, author attribution, PR integration, tagging, and submission for the responsible human maintainer/author.
+
 ## 1.2.0 — development (evidence audit and research-question register; model API unchanged)
 
 - Added a targeted evidence audit separating empirical primary studies, reviews, methodological analyses, and reporting standards.
