@@ -138,6 +138,10 @@ python -m unittest discover -s tests -v
 - [贡献规范](CONTRIBUTING.md)
 - [版本记录](CHANGELOG.md)
 
+## License and citation
+
+The software is distributed under the MIT License; see [LICENSE](LICENSE). Citation metadata is provided in [CITATION.cff](CITATION.cff). The package remains Pre-Alpha (0.4.0), and a reproducible software release does not imply empirical validation of the model or the project's broader hypotheses.
+
 ## 发布原则
 
 软件测试通过只说明指定的软件属性得到验证，不代表模型具有经验效度，更不代表哲学假说得到证明。正式发布前必须核实 CI 结果、版本一致性、可复现命令、文档边界和变更记录。重要理论修改通过独立分支与审阅流程处理，不覆盖原始假说。
