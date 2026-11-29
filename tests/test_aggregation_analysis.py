@@ -14,7 +14,8 @@ class AggregationAnalysisTests(unittest.TestCase):
             {"product", "additive", "minimum"},
         )
         self.assertTrue(all(0 <= row["final_mean_presentation"] <= 1 for row in first))
-        self.assertTrue(all(row["model_version"] == "0.3.0" for row in first))
+        self.assertTrue(all(0 <= row["final_mean_access"] <= 1 for row in first))
+        self.assertTrue(all(row["model_version"] == "0.4.0" for row in first))
 
     def test_invalid_steps_are_rejected(self):
         with self.assertRaises(ValueError):
