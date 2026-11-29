@@ -8,6 +8,7 @@
 - Added a theory-comparison protocol that aligns explananda, distinguishes explanatory levels, and grades claim-specific evidence.
 - Expanded the evidence matrix with 2025 theory-comparison methodology and the 2026 IIT / neurorepresentationalism / active-inference adversarial collaboration review.
 - Updated the research roadmap to distinguish completed operationalization planning from empirical studies that have not begun.
+- This is a research-documentation milestone; the executable model API and package metadata remain on the v0.3 lineage until a separately validated software change is warranted.
 
 ## 0.3.0 — development
 
