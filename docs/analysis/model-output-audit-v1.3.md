@@ -94,7 +94,7 @@ This matters for interpretation:
 - For product aggregation, A could be algebraically recovered from simulated P, C, and S when C and S are nonzero. Such recovery uses the model's known synthetic states and is not evidence that A can be independently measured in people.
 - For minimum aggregation, P may not identify A when another factor is the minimum. The aggregation-specific identifiability caveat remains important.
 
-The phrase "all three factors are reported separately" should therefore not be used to describe the current output files. The precise statement is: C and S are exported; A is calculated transiently; P is exported as the aggregate.
+The phrase "all three factors are reported separately" in the original v0.1 model note overstates the current v0.3.0 export schema. That historical note is retained for version traceability, but it must not be read as a claim about the present CSV output. The precise statement is: C and S are exported; A is calculated transiently; P is exported as the aggregate.
 
 ## 4. Synthetic environment schedules
 
