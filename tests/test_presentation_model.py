@@ -1,5 +1,5 @@
 import unittest
-from models.presentation_model import DIMENSIONS, Environment, initial_state, run_trajectory, step
+from models.presentation_model import DIMENSIONS, Environment, initial_state, run_trajectory, simulate, step
 
 class PresentationModelTests(unittest.TestCase):
     def test_all_state_variables_remain_bounded(self):
@@ -9,8 +9,15 @@ class PresentationModelTests(unittest.TestCase):
             self.assertTrue(0 <= state.stress <= 1)
             for d in DIMENSIONS:
                 self.assertTrue(0 <= result["presentation"][d] <= 1)
+                self.assertTrue(0 <= result["access"][d] <= 1)
                 self.assertTrue(0 <= result["capacity"][d] <= 1)
                 self.assertTrue(0 <= result["integrity"][d] <= 1)
+
+    def test_access_is_exported_in_simulation_rows_and_summaries(self):
+        rows, summaries = simulate(replicates=1, steps=2, seed=11)
+        self.assertIn("access_perception", rows[0])
+        self.assertIn("final_access_mean", summaries[0])
+        self.assertTrue(0 <= rows[0]["access_perception"] <= 1)
 
     def test_reproducibility(self):
         self.assertEqual(run_trajectory("chronic_threat", 30, 123),
