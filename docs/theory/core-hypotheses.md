@@ -28,7 +28,7 @@ Two interpretations must be kept separate:
 1. **Causal enabling interpretation:** physical organization creates or enables the relevant properties.
 2. **Filter / realization interpretation:** a more fundamental property is expressed through, or constrained by, local organization.
 
-These interpretations can yield the same behavioral predictions in some cases while making different ontological claims. The existing model only explores functional constraints; it does not decide between these interpretations.
+These interpretations can yield the same behavioral predictions in some cases while making different ontological claims. A transmission/filter account has historical analogues in William James's writing, while modern variants propose more specific mechanisms; the existence of these proposals does not establish them. The existing model only explores functional constraints; it does not decide between productive, permissive, or transmissive interpretations.
 
 ### H3 — Functional differentiation
 
