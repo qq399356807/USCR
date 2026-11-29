@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0 — development (AI provenance and venue policy audit; model API unchanged)
+
+- Added a transparent provenance record documenting substantive ChatGPT assistance in conceptual organization, drafting, literature discovery, mathematical reasoning, and code generation.
+- Audited official journal policies and identified an incompatibility between the current manuscript workflow and Imprint Academic's language-only AI-writing policy.
+- Added venue-specific AI compliance gates; disclosure alone is not treated as curing a policy prohibition.
+- Updated the internal critical review, submission checklist, manuscript readiness, and roadmap.
+
+
 ## 1.0.0 — development (internal publication review; model API unchanged)
 
 - Added an internal critical review that identifies unresolved ontology, bridge-principle, novelty, measurement, and literature-review issues.
