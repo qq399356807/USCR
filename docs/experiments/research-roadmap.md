@@ -146,6 +146,17 @@ Deliverables:
 
 Gate: do not infer a license, author list, PR merge, version tag, or submission approval. A successful CI run is not a scientific validation or a formal release.
 
+## Stage 2K — Access output observability in the simulator
+**Status:** v1.5 adds per-dimension access output and bumps the package/model to 0.4.0; exact-head CI is pending.
+
+Deliverables:
+- access A included in each trajectory result, CSV, and summary JSON;
+- access included in sensitivity and aggregation analysis metrics;
+- boundedness and output-schema regression tests;
+- versioned implementation/output audit distinguishing simulated access from validated empirical measurement.
+
+Gate: the exact candidate commit must pass CI and clean-install/output-schema tests. Exporting A improves simulator transparency but does not solve empirical construct validity or identify C/S/A from observations.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 
