@@ -6,7 +6,7 @@
 - [x] Verified the documentation-synchronized main head `18c37b6ab67c027e0e66415e848dbbd775dfd252` passed Python 3.10, 3.11, and 3.12 in CI run [46248531290](https://github.com/qq399356807/USCR/actions/runs/46248531290).
 - [x] Rechecked repository contents: neither `LICENSE` nor `CITATION.cff` exists on `main`; no license or author metadata has been inferred.
 - [x] Confirmed package metadata remains `0.4.0` and classifies the project as `Pre-Alpha`; this is consistent with an exploratory, non-validated development snapshot, not a stable release.
-- [ ] A new CI run is required after this register-only commit; do not treat the preceding run as validation of a commit that did not yet exist.
+- [x] The register-only correction commit `3a9648e8f4c1999cab70bfc3a779e6d47563a1f2` passed the Python 3.10, 3.11, and 3.12 matrix in CI run [46248839688](https://github.com/qq399356807/USCR/actions/runs/46248839688). Future pushes to `main` trigger the same workflow.
 
 
 **Current target:** 1.9.0 development snapshot (falsifiability and empirical-validation plan; executable model version 0.4.0)  
@@ -123,7 +123,7 @@ No license, maintainer identity, or legal ownership terms are inferred from the 
 
 ## Integration status
 
-**Verified main head at this update:** `18c37b6ab67c027e0e66415e848dbbd775dfd252` (the readiness-register correction itself will create the next commit).
+**Verified implementation head:** `18c37b6ab67c027e0e66415e848dbbd775dfd252`; **register correction commit:** `3a9648e8f4c1999cab70bfc3a779e6d47563a1f2` (CI passed as recorded above).
 
 - [x] PR #1–#19 have been merged into `main` in dependency order using merge commits.
 - [x] The resulting integration commit `f295fd2d0d85eb193f769957ad959fde40ac1a6c` passed the full Python 3.10, 3.11, and 3.12 CI matrix: https://github.com/qq399356807/USCR/actions/runs/46248416160
