@@ -63,6 +63,7 @@ python -m unittest discover -s tests -v
 
 ## 理论、文献与操作化
 
+- [宇宙层级假说的可检验性与反证规则](docs/falsification/universe-level-hypothesis.md)
 - [术语定义](docs/theory/definitions.md)
 - [核心假说与边界](docs/theory/core-hypotheses.md)
 - [竞争性解释](docs/theory/competing-models.md)
