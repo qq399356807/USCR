@@ -26,3 +26,8 @@ All state variables are normalized to [0,1]. Time is an abstract discrete step, 
 ## What this architecture cannot infer
 
 It cannot infer qualia, selfhood as a metaphysical substance, the existence of a cosmic consciousness field, or consciousness after the end of an individual's biological activity. It only explores the behavior of a chosen functional proxy under specified equations.
+
+
+## Executable implementation and output boundary
+
+The current v0.3.0 source computes dimension-specific access values internally, aggregates them with capacity and integrity, and exports presentation, capacity, and integrity. It does not export the per-dimension access series. The exact update order, coefficients, synthetic environment schedules, and output implications are documented in the [v1.3 executable model/output audit](../analysis/model-output-audit-v1.3.md). This distinction is important: a variable used internally by a simulator is not automatically an observed or independently measurable variable.

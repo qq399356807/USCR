@@ -10,6 +10,8 @@ This proposal contains several logically distinct claims. They must not be treat
 
 ## 2. Decomposed claims
 
+The v1.3 register further splits the former umbrella H1 into H1-A (fundamental phenomenal property), H1-B (proto-phenomenal/categorical property), H1-C (cosmic subject), and H1-D (neutral or dual-aspect base). The former broad H2 is split into H2-A (constitutive realization), H2-B (filter/transmission), and H2-C (cosmic individuation). These variants are not interchangeable. See [v1.3 claim decomposition](claim-decomposition-v1.3.md) and [v1.3 ontology/bridge audit](ontology-bridge-audit-v1.3.md).
+
 ### H1 — Universe-level ontological basis
 
 There may be a consciousness-related or proto-phenomenal aspect at the foundational level of reality.

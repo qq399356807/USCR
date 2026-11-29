@@ -124,6 +124,17 @@ Deliverables:
 
 Gate: no empirical result from a functional/neural study is used as evidence for a universe-level consciousness ontology without a separately justified bridge argument. Complete database searching, independent screening, and extraction before claiming a scoping review.
 
+## Stage 2I — Ontology and bridge decomposition
+**Status:** v1.3 comparative audit and claim register completed; no ontology or bridge principle selected.
+
+Deliverables:
+- comparison of physicalist emergence, panpsychism, cosmopsychism, panprotopsychism, Russellian monism, neutral monism, dual-aspect views, dualism, and filter/transmission proposals;
+- explicit separation of fundamental bearer, property type, dependence relation, and subject-individuation problem;
+- decomposition of the umbrella hypothesis into independently assessable ontology, bridge, functional, and construct claims;
+- requirements for explanatory surplus, rival-discriminating consequences, and predeclared failure conditions.
+
+Gate: do not claim a distinct ontology until one candidate is selected, its bridge and individuation account are defended, and at least one risky consequence differs from the closest competitors. A filter metaphor is not a transmission mechanism. Programme A results cannot validate Programme B.
+
 ## Stage 4 — Low-risk empirical pilot
 **Status:** not started. The v0.5 audit shows why the current composite output cannot identify all three latent factors without independent measurements.
 

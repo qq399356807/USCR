@@ -14,6 +14,7 @@
 - [x] Initial bibliographic details checked against scholarly records and publisher/reference pages.
 - [x] v0.5–v0.7 mathematical audits integrated into the manuscript, with explicit limits on latent-factor identifiability, local-rank interpretation, and synthetic sensitivity screening.
 - [x] v0.8 ontological comparison matrix and bridge-principle/falsifiability audit integrated into the manuscript and Chinese abstract.
+- [x] v1.3 decomposes the umbrella ontology into H1-A–H1-D and bridge candidates into H2-A–H2-C; the manuscript and Chinese abstract distinguish these from functional claims H3–H5.
 - [x] Added publisher-verified references covering Russellian monism, neutral monism, and comparative non-physicalist theories.
 - [x] Prepared a scoping-review protocol with eligibility criteria, search strategy, screening/extraction templates, and PRISMA-ScR/PRISMA-S reporting requirements.
 - [x] Completed an internal critical review and journal-neutral submission checklist; these identify unresolved issues and do not constitute external peer review.
@@ -26,7 +27,7 @@
 - [ ] Author names, affiliations, corresponding author, and contribution statements confirmed.
 - [ ] Target journal or preprint venue selected and its current author instructions checked.
 - [ ] Execute the scoping review: database searches, deduplication, independent two-reviewer screening, extraction, and PRISMA reporting. The protocol exists, but the review is not yet completed; current bibliography remains a starting set.
-- [ ] Each claim and citation checked in the final manuscript context, including a critical check that historical transmission sources are not treated as empirical support.
+- [ ] Each claim and citation checked in the final manuscript context, including a critical check that historical transmission sources are not treated as empirical support.\n- [ ] Human author independently verifies and rewrites the v1.3 claim decomposition and bridge analysis, and confirms that the retained argument represents their own contribution.
 - [ ] Complete a broader critical literature review and determine whether any distinct contribution remains after comparison with cosmopsychism, panprotopsychism, Russellian monism, neutral monism, and filter/transmission hypotheses; no novelty claim is currently justified.
 - [ ] Manuscript word count, reference style, figures, tables, and supplementary materials adapted to the venue.
 - [ ] Funding, conflicts of interest, acknowledgements, and ethics statements completed or explicitly marked not applicable.
